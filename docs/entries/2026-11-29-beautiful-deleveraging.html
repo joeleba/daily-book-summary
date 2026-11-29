@@ -1,0 +1,898 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-style="economist">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A &#x27;beautiful deleveraging&#x27; balances austerity with money printing — Daily Book Ideas</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%93%9A%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <style>
+    .container { max-width: 960px; margin: 0 auto; }
+
+    :root {
+      color-scheme: light;
+      --econ-red: #e3120b;
+      --econ-red-soft: rgba(227, 18, 11, 0.08);
+      --econ-blue: #1d4f73;
+      --bg-color: #f8f6f1;
+      --text-color: #141414;
+      --muted-color: #5c5852;
+      --card-bg: #ffffff;
+      --border-color: #ddd8ce;
+      --header-bg: #f1ede4;
+      --details-bg: #faf8f4;
+      --input-bg: #ffffff;
+      --input-border: #c9c3b8;
+      --link-color: #1d4f73;
+      --code-bg: #efeae0;
+      --highlight-ring: #e3120b;
+      --highlight-bg: #fffaf9;
+      --verified-bg: #ebf5ee;
+      --verified-fg: #1b5e34;
+      --chart-grid: #e3ded4;
+      --chart-bench: #8a949e;
+      --serif-font: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif;
+      --sans-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    html[data-theme="dark"] {
+      color-scheme: dark;
+      --econ-red: #f03a33;
+      --econ-red-soft: rgba(240, 58, 51, 0.14);
+      --econ-blue: #6aa7cf;
+      --bg-color: #121316;
+      --text-color: #ece9e2;
+      --muted-color: #a39f97;
+      --card-bg: #191b1f;
+      --border-color: #2b2e35;
+      --header-bg: #21242b;
+      --details-bg: #16181c;
+      --input-bg: #15171b;
+      --input-border: #3a3e48;
+      --link-color: #6aa7cf;
+      --code-bg: #23262e;
+      --highlight-ring: #f03a33;
+      --highlight-bg: rgba(240, 58, 51, 0.07);
+      --verified-bg: rgba(46, 160, 67, 0.18);
+      --verified-fg: #85e0a3;
+      --chart-grid: #2c3038;
+      --chart-bench: #6e7781;
+    }
+
+    /* Financial Times (FT) Editorial Theme — Light (Iconic Salmon Paper & Claret) */
+    html[data-style="ft"] {
+      --econ-red: #990f3d;
+      --econ-red-soft: rgba(153, 15, 61, 0.10);
+      --econ-blue: #0d7680;
+      --bg-color: #fff1e5;
+      --text-color: #1a1816;
+      --muted-color: #66605c;
+      --card-bg: #fff7f0;
+      --border-color: #e6d0bd;
+      --header-bg: #f2dfce;
+      --details-bg: #fceee1;
+      --input-bg: #fffaf5;
+      --input-border: #d9bfa9;
+      --link-color: #0d7680;
+      --code-bg: #f2dfce;
+      --highlight-ring: #990f3d;
+      --highlight-bg: #ffece0;
+      --verified-bg: #e3f0ea;
+      --verified-fg: #0b5d4b;
+      --chart-grid: #e3ccb8;
+      --chart-bench: #9e8f84;
+      --serif-font: "Playfair Display", Georgia, "Times New Roman", serif;
+      --sans-font: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --body-serif-font: "Source Serif 4", Georgia, "Times New Roman", serif;
+    }
+
+    html[data-style="ft"] .masthead-title {
+      font-weight: 800;
+      letter-spacing: -0.015em;
+    }
+    html[data-style="ft"] .post-title {
+      font-weight: 700;
+      font-size: 19px;
+      letter-spacing: -0.01em;
+    }
+    html[data-style="ft"] .markdown-body .md-p,
+    html[data-style="ft"] .markdown-body .md-ul {
+      font-family: var(--body-serif-font);
+      font-size: 15px;
+      line-height: 1.68;
+    }
+    html[data-style="ft"] .quote-block {
+      font-family: var(--serif-font);
+      font-size: 15.5px;
+    }
+
+    /* Financial Times (FT) Editorial Theme — Dark (Deep Espresso & Claret) */
+    html[data-style="ft"][data-theme="dark"] {
+      --econ-red: #e05a84;
+      --econ-red-soft: rgba(224, 90, 132, 0.16);
+      --econ-blue: #4db6c0;
+      --bg-color: #181311;
+      --text-color: #f3e8df;
+      --muted-color: #b5a497;
+      --card-bg: #221b18;
+      --border-color: #3a2f2a;
+      --header-bg: #2c231f;
+      --details-bg: #1d1714;
+      --input-bg: #1b1513;
+      --input-border: #4a3c36;
+      --link-color: #4db6c0;
+      --code-bg: #2e2420;
+      --highlight-ring: #e05a84;
+      --highlight-bg: rgba(224, 90, 132, 0.08);
+      --verified-bg: rgba(77, 182, 192, 0.18);
+      --verified-fg: #8ce0e8;
+      --chart-grid: #3b302b;
+      --chart-bench: #8a7b72;
+    }
+
+    .style-switch {
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid var(--border-color);
+      border-radius: 2px;
+      overflow: hidden;
+      background-color: var(--header-bg);
+    }
+    .style-switch-btn {
+      padding: 5px 9px;
+      border: 0;
+      background: transparent;
+      color: var(--muted-color);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .style-switch-btn:hover {
+      color: var(--text-color);
+    }
+    .style-switch-btn.active {
+      background-color: var(--econ-red);
+      color: #ffffff;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      font-family: var(--sans-font);
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      margin: 0;
+      padding: 0;
+      font-size: 14px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      border-top: 4px solid var(--econ-red);
+      padding: 20px 22px 48px;
+      min-height: 100vh;
+    }
+
+    h1, h2, h3, h4, h5, p { margin: 0; }
+    .hidden { display: none !important; }
+    .flex { display: flex; }
+    .flex-wrap { flex-wrap: wrap; }
+    .flex-1 { flex: 1 1 0%; }
+    .items-center { align-items: center; }
+    .items-start { align-items: flex-start; }
+    .justify-between { justify-content: space-between; }
+    .justify-end { justify-content: flex-end; }
+    .gap-1 { gap: 0.25rem; }
+    .gap-1-5 { gap: 0.375rem; }
+    .gap-2 { gap: 0.5rem; }
+    .gap-3 { gap: 0.75rem; }
+    .min-w-0 { min-width: 0; }
+    .shrink-0 { flex-shrink: 0; }
+    .font-mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .muted-text { color: var(--muted-color); }
+    .grid-1 { display: grid; grid-template-columns: 1fr; gap: 0.85rem; }
+
+    a { color: var(--link-color); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    :focus-visible {
+      outline: 2px solid var(--econ-red);
+      outline-offset: 2px;
+    }
+
+    code {
+      background-color: var(--code-bg);
+      color: var(--text-color);
+      padding: 1px 5px;
+      border-radius: 2px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.86em;
+    }
+
+    .masthead {
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--text-color);
+      margin-bottom: 14px;
+    }
+    .econ-brand-pill {
+      display: inline-block;
+      background-color: var(--econ-red);
+      color: #ffffff;
+      font-family: var(--serif-font);
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 2px;
+    }
+    .masthead-title {
+      font-family: var(--serif-font);
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+
+    .stat-strip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 3px 9px;
+      border-radius: 2px;
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      font-size: 12px;
+    }
+    .stat-item strong { font-weight: 700; }
+
+    .toolbar {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 2px;
+      padding: 9px 12px;
+      margin-bottom: 10px;
+    }
+
+    input[type="text"] {
+      padding: 6px 10px;
+      border: 1px solid var(--input-border);
+      border-radius: 2px;
+      font-size: 13px;
+      background-color: var(--input-bg);
+      color: var(--text-color);
+    }
+    input[type="text"]:focus {
+      border-color: var(--econ-red);
+      outline: none;
+    }
+
+    .action-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 10px;
+      border-radius: 2px;
+      font-size: 12px;
+      font-weight: 600;
+      background-color: var(--header-bg);
+      border: 1px solid var(--border-color);
+      color: var(--text-color);
+      cursor: pointer;
+    }
+    .action-btn:hover {
+      border-color: var(--econ-red);
+      color: var(--econ-red);
+      text-decoration: none;
+    }
+
+    .hash-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 8px;
+      border-radius: 2px;
+      font-size: 11.5px;
+      font-weight: 600;
+      background-color: var(--header-bg);
+      border: 1px solid var(--border-color);
+      color: var(--econ-red);
+    }
+
+    .toast-pill {
+      padding: 3px 8px;
+      border-radius: 2px;
+      font-size: 11.5px;
+      font-weight: 600;
+      background-color: var(--verified-bg);
+      color: var(--verified-fg);
+    }
+
+    .tag-filter-section {
+      margin-bottom: 14px;
+    }
+
+    .tag-toggle-btn {
+      display: none;
+      width: 100%;
+      align-items: center;
+      justify-content: space-between;
+      padding: 7px 12px;
+      border-radius: 2px;
+      font-size: 12.5px;
+      font-weight: 600;
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      color: var(--text-color);
+      cursor: pointer;
+    }
+    .tag-toggle-btn:hover {
+      border-color: var(--econ-red);
+    }
+    .tag-toggle-active {
+      color: var(--econ-red);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12px;
+    }
+    .tag-toggle-chevron {
+      display: inline-block;
+      color: var(--muted-color);
+      transition: transform 0.15s ease;
+    }
+    .tag-filter-section.open .tag-toggle-chevron {
+      transform: rotate(180deg);
+    }
+
+    .tag-filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    @media (max-width: 640px) {
+      body {
+        padding: 14px 14px 40px;
+      }
+      .tag-toggle-btn {
+        display: flex;
+      }
+      .tag-filter-section:not(.open) .tag-filter-bar {
+        display: none;
+      }
+      .tag-filter-section.open .tag-filter-bar {
+        margin-top: 8px;
+      }
+    }
+
+    .tag-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 2px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      color: var(--muted-color);
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+    }
+    .tag-pill:hover {
+      border-color: var(--econ-red);
+      color: var(--text-color);
+    }
+    .tag-pill.active {
+      background-color: var(--econ-red-soft);
+      color: var(--econ-red);
+      border-color: var(--econ-red);
+    }
+    .pill-count {
+      font-size: 11px;
+      padding: 0 5px;
+      border-radius: 2px;
+      background-color: var(--header-bg);
+      color: var(--muted-color);
+    }
+    .tag-pill.active .pill-count {
+      color: var(--econ-red);
+      font-weight: 700;
+    }
+
+    .wiki-card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-top: 2px solid var(--text-color);
+      border-radius: 2px;
+      padding: 15px 18px;
+    }
+    .wiki-card.row-highlight {
+      background-color: var(--highlight-bg);
+      border-top-color: var(--econ-red);
+      outline: 2px solid var(--econ-red);
+      outline-offset: -2px;
+    }
+
+    .post-header { cursor: pointer; }
+    .post-header.static-header { cursor: default; }
+    .kicker-line {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--econ-red);
+      margin-bottom: 4px;
+      padding-left: 22px;
+    }
+    .static-header .kicker-line,
+    .static-header .post-subline,
+    .static-header .post-tags-row {
+      padding-left: 0;
+    }
+    .post-title {
+      font-family: var(--serif-font);
+      font-weight: 700;
+      font-size: 18px;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+    }
+    .post-subline {
+      font-size: 13px;
+      margin-top: 4px;
+      padding-left: 22px;
+    }
+    .post-tags-row {
+      margin-top: 8px;
+      padding-left: 22px;
+    }
+    .post-meta-right {
+      font-size: 11.5px;
+      line-height: 1.4;
+      text-align: right;
+    }
+    .post-word-count {
+      font-size: 11px;
+      opacity: 0.8;
+      margin-top: 2px;
+    }
+
+    .chevron-wrap {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 14px;
+      height: 14px;
+      color: var(--econ-red);
+      transition: transform 0.15s ease;
+      flex-shrink: 0;
+    }
+    .chevron-wrap.open { transform: rotate(90deg); }
+    .chevron-svg { width: 14px; height: 14px; }
+
+    .category-tag {
+      font-size: 11px;
+      padding: 1px 7px;
+      border-radius: 2px;
+      background-color: var(--header-bg);
+      color: var(--muted-color);
+      border: 1px solid var(--border-color);
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .category-tag:hover {
+      border-color: var(--econ-red);
+      color: var(--econ-red);
+      text-decoration: none;
+    }
+
+    .verified-chip {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 2px;
+      background-color: var(--verified-bg);
+      color: var(--verified-fg);
+    }
+
+    .more-pill {
+      display: inline-block;
+      padding: 1px 6px;
+      border-radius: 2px;
+      font-size: 11px;
+      color: var(--muted-color);
+      background-color: var(--header-bg);
+      border: 1px solid var(--border-color);
+      cursor: pointer;
+    }
+    .more-pill:hover {
+      border-color: var(--econ-red);
+      color: var(--econ-red);
+      text-decoration: none;
+    }
+
+    .post-body {
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border-color);
+    }
+
+    .markdown-body {
+      font-size: 14px;
+      line-height: 1.6;
+      color: var(--text-color);
+    }
+    .markdown-body .md-h2, .md-h2 {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--econ-red);
+      margin: 0 0 5px 0;
+    }
+    .markdown-body .md-p { margin: 0; }
+    .markdown-body .md-p + .md-p, .md-p + .md-p,
+    .markdown-body .md-p + .md-ul, .markdown-body .md-ul + .md-p { margin-top: 9px; }
+    .markdown-body .md-ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+    .markdown-body .md-ul li {
+      margin: 0;
+    }
+    .markdown-body .md-ul li + li {
+      margin-top: 6px;
+    }
+    .markdown-body .md-ul li::marker {
+      color: var(--econ-red);
+    }
+    .idea-section { margin-bottom: 14px; }
+
+    .idea-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    @media (min-width: 720px) {
+      .idea-grid { grid-template-columns: 1fr 1fr; }
+    }
+    .idea-box {
+      padding: 12px 14px;
+      border-radius: 2px;
+      background-color: var(--details-bg);
+      border: 1px solid var(--border-color);
+      border-top-width: 2.5px;
+    }
+    .idea-box-for { border-top-color: var(--econ-blue); }
+    .idea-box-for .md-h2 { color: var(--econ-blue); }
+    .idea-box-against { border-top-color: var(--econ-red); }
+
+    .quote-block {
+      margin: 0 0 12px 0;
+      padding: 12px 16px;
+      border-left: 3px solid var(--econ-red);
+      background-color: var(--details-bg);
+      font-family: var(--serif-font);
+      font-size: 15px;
+      line-height: 1.5;
+      font-style: italic;
+    }
+    .quote-block footer {
+      margin-top: 6px;
+      font-family: var(--sans-font);
+      font-style: normal;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted-color);
+    }
+
+    /* Economist Graphic Detail Chart */
+    .econ-chart-box {
+      margin: 0 0 16px 0;
+      padding: 14px 16px 12px;
+      background-color: var(--details-bg);
+      border: 1px solid var(--border-color);
+      border-top: 2px solid var(--text-color);
+    }
+    .econ-chart-bar {
+      width: 28px;
+      height: 4px;
+      background-color: var(--econ-red);
+      margin-bottom: 8px;
+    }
+    .chart-title {
+      font-family: var(--sans-font);
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--text-color);
+      line-height: 1.25;
+    }
+    .chart-subtitle {
+      font-size: 12px;
+      color: var(--muted-color);
+      margin-top: 2px;
+      margin-bottom: 10px;
+    }
+    .chart-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 8px;
+      font-size: 11.5px;
+      color: var(--muted-color);
+    }
+    .chart-legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .chart-legend-swatch {
+      width: 14px;
+      height: 3px;
+      display: inline-block;
+    }
+    .chart-svg-wrap {
+      width: 100%;
+      overflow-x: auto;
+    }
+    .econ-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .chart-grid {
+      stroke: var(--chart-grid);
+      stroke-width: 1;
+      stroke-dasharray: 2 2;
+    }
+    .chart-axis {
+      stroke: var(--muted-color);
+      stroke-width: 1;
+    }
+    .chart-tick {
+      fill: var(--muted-color);
+      font-size: 10.5px;
+      font-family: var(--sans-font);
+    }
+    .chart-label {
+      fill: var(--text-color);
+      font-size: 11.5px;
+      font-weight: 500;
+      font-family: var(--sans-font);
+    }
+    .chart-val {
+      fill: var(--text-color);
+      font-size: 11.5px;
+      font-weight: 700;
+      font-family: var(--sans-font);
+    }
+    .chart-bar-primary { fill: var(--econ-red); }
+    .chart-bar-bench { fill: var(--chart-bench); }
+    .chart-line-primary { stroke: var(--econ-red); stroke-width: 2.5; fill: none; }
+    .chart-line-secondary { stroke: var(--econ-blue); stroke-width: 2; fill: none; }
+    .chart-dot-primary { fill: var(--econ-red); }
+    .chart-dot-secondary { fill: var(--econ-blue); }
+    .chart-source {
+      margin-top: 6px;
+      font-size: 11px;
+      color: var(--muted-color);
+    }
+
+    .post-footer { padding-top: 6px; }
+    .empty-state {
+      padding: 28px 16px;
+      text-align: center;
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      color: var(--muted-color);
+    }
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="masthead flex flex-wrap justify-between items-center gap-3">
+      <div>
+        <div class="flex items-center gap-2 flex-wrap" style="margin-bottom: 5px;">
+          <span class="econ-brand-pill">Reading Brief</span>
+          <a href="../index.html" class="action-btn">← All Daily Book Ideas</a>
+        </div>
+        <h1 class="masthead-title">Daily Book Ideas</h1>
+      </div>
+      <div class="flex items-center gap-2 flex-wrap">
+        <div class="style-switch" role="group" aria-label="Editorial theme">
+          <button type="button" id="styleBtnEconomist" class="style-switch-btn active" aria-pressed="true" onclick="setStyle('economist')">Economist</button>
+          <button type="button" id="styleBtnFt" class="style-switch-btn" aria-pressed="false" onclick="setStyle('ft')">FT</button>
+        </div>
+        <button type="button" class="action-btn" onclick="copyShareLink()" title="Copy entry link">Copy Link</button>
+        <div id="copyToast" class="hidden toast-pill" role="status" aria-live="polite">Copied!</div>
+        <button type="button" id="themeToggleBtn" class="action-btn" onclick="toggleTheme()">Dark Mode</button>
+      </div>
+    </header>
+
+    <main class="grid-1">
+      <article class="wiki-card">
+        <div class="flex items-start justify-between gap-3 post-header static-header">
+          <div class="min-w-0 flex-1">
+            <div class="kicker-line">MACROECONOMICS · READER PICK · 2018</div>
+            <h2 class="post-title">A &#x27;beautiful deleveraging&#x27; balances austerity with money printing</h2>
+            <div class="post-subline muted-text">
+              <span><strong>Principles for Navigating Big Debt Crises</strong> · Ray Dalio</span>
+            </div>
+            <div class="flex items-center gap-1-5 flex-wrap post-tags-row">
+              <a class="category-tag" href="../index.html#tag=macroeconomics">#macroeconomics</a> <a class="category-tag" href="../index.html#tag=debt-cycles">#debt-cycles</a> <a class="category-tag" href="../index.html#tag=monetary-policy">#monetary-policy</a> <a class="category-tag" href="../index.html#tag=economic-history">#economic-history</a> <a class="category-tag" href="../index.html#tag=reader-pick">#reader-pick</a>
+            </div>
+          </div>
+          <div class="muted-text shrink-0 post-meta-right">
+            <div class="font-mono">2026-11-29</div>
+            <div class="post-word-count">680 words</div>
+          </div>
+        </div>
+        <div id="body-2026-11-29-beautiful-deleveraging" class="markdown-body post-body">
+          <div class="idea-section">
+            <h4 class="md-h2">Core Idea</h4>
+            <p class="md-p">Every major debt crisis splits dinner tables into two camps: austerity hawks who insist we must &quot;take the medicine&quot; and cut spending, versus doves who say central banks should simply print money. Drawing on 48 major debt crises across a century, Bridgewater founder Ray Dalio argues in Principles for Navigating Big Debt Crises that both camps miss the real game. When debt-to-income ratios hit a breaking point and interest rates hit zero, policymakers have only four levers—and the secret is balancing them to engineer a &quot;beautiful deleveraging&quot;:</p>
+<ul class="md-ul">
+              <li><strong>Austerity (spending cuts):</strong> Governments, firms, and households slash spending to pay down debt. Deflationary—and self-defeating if overused, because one person&#x27;s spending is another&#x27;s income, causing incomes to fall faster than debts.</li>
+              <li><strong>Debt defaults and restructurings:</strong> Writing down or forgiving unpayable loans clears bad balance sheets. Deflationary—it wipes out creditors&#x27; wealth and can trigger cascading bank runs if left unchecked.</li>
+              <li><strong>Wealth redistribution:</strong> Transferring resources from &quot;haves&quot; to &quot;have-nots&quot; via higher taxes or targeted fiscal support eases social strain, though political friction limits how much it can solve alone.</li>
+              <li><strong>Printing money and monetizing debt:</strong> Central banks buy financial assets and government bonds to inject liquidity. Inflationary—the only stimulative lever, provided it offsets deflation without wrecking faith in the currency.</li>
+            </ul>
+<p class="md-p">A deleveraging turns &quot;beautiful&quot; when policymakers pair deflationary debt reduction with just enough money printing to push nominal income growth above the nominal interest rate—shrinking debt burdens while keeping real growth positive and inflation tame.</p>
+          </div>
+          <figure class="econ-chart-box">
+            <div class="econ-chart-bar"></div>
+            <h5 class="chart-title">Breaking the gold peg flipped depression into recovery</h5>
+            <p class="chart-subtitle">U.S. annual real GDP growth through the 1930s deleveraging (%)</p>
+            
+            <div class="chart-svg-wrap">
+              <svg viewBox="0 0 680 230" class="econ-svg" role="img" aria-label="Breaking the gold peg flipped depression into recovery">
+<line x1="54.0" y1="198.0" x2="656.0" y2="198.0" class="chart-grid"></line>
+<text x="46.0" y="201.5" text-anchor="end" class="chart-tick">-15%</text>
+<line x1="54.0" y1="167.7" x2="656.0" y2="167.7" class="chart-grid"></line>
+<text x="46.0" y="171.2" text-anchor="end" class="chart-tick">-10%</text>
+<line x1="54.0" y1="137.3" x2="656.0" y2="137.3" class="chart-grid"></line>
+<text x="46.0" y="140.8" text-anchor="end" class="chart-tick">-5%</text>
+<line x1="54.0" y1="107.0" x2="656.0" y2="107.0" class="chart-grid"></line>
+<text x="46.0" y="110.5" text-anchor="end" class="chart-tick">0%</text>
+<line x1="54.0" y1="76.7" x2="656.0" y2="76.7" class="chart-grid"></line>
+<text x="46.0" y="80.2" text-anchor="end" class="chart-tick">5%</text>
+<line x1="54.0" y1="46.3" x2="656.0" y2="46.3" class="chart-grid"></line>
+<text x="46.0" y="49.8" text-anchor="end" class="chart-tick">10%</text>
+<line x1="54.0" y1="16.0" x2="656.0" y2="16.0" class="chart-grid"></line>
+<text x="46.0" y="19.5" text-anchor="end" class="chart-tick">15%</text>
+<line x1="54.0" y1="198.0" x2="656.0" y2="198.0" class="chart-axis"></line>
+<text x="54.0" y="216.0" text-anchor="middle" class="chart-tick">1930</text>
+<text x="129.2" y="216.0" text-anchor="middle" class="chart-tick">1931</text>
+<text x="204.5" y="216.0" text-anchor="middle" class="chart-tick">1932</text>
+<text x="279.8" y="216.0" text-anchor="middle" class="chart-tick">1933</text>
+<text x="355.0" y="216.0" text-anchor="middle" class="chart-tick">1934</text>
+<text x="430.2" y="216.0" text-anchor="middle" class="chart-tick">1935</text>
+<text x="505.5" y="216.0" text-anchor="middle" class="chart-tick">1936</text>
+<text x="580.8" y="216.0" text-anchor="middle" class="chart-tick">1937</text>
+<text x="656.0" y="216.0" text-anchor="middle" class="chart-tick">1938</text>
+<polyline points="54.0,158.6 129.2,145.8 204.5,185.3 279.8,114.3 355.0,41.5 430.2,53.0 505.5,28.7 580.8,76.1 656.0,127.0" class="chart-line-primary"></polyline>
+<circle cx="54.0" cy="158.6" r="3.2" class="chart-dot-primary"></circle>
+<circle cx="129.2" cy="145.8" r="3.2" class="chart-dot-primary"></circle>
+<circle cx="204.5" cy="185.3" r="3.2" class="chart-dot-primary"></circle>
+<circle cx="279.8" cy="114.3" r="3.2" class="chart-dot-primary"></circle>
+<circle cx="355.0" cy="41.5" r="3.2" class="chart-dot-primary"></circle>
+<circle cx="430.2" cy="53.0" r="3.2" class="chart-dot-primary"></circle>
+<circle cx="505.5" cy="28.7" r="3.2" class="chart-dot-primary"></circle>
+<circle cx="580.8" cy="76.1" r="3.2" class="chart-dot-primary"></circle>
+<circle cx="656.0" cy="127.0" r="3.2" class="chart-dot-primary"></circle>
+</svg>
+            </div>
+            <div class="chart-source">Source: Ray Dalio, Principles for Navigating Big Debt Crises (Sep 2018), Part 2; U.S. Bureau of Economic Analysis (BEA)</div>
+          </figure>
+          <div class="idea-section">
+            <h4 class="md-h2">Example from the Book</h4>
+            <p class="md-p">In Part 2 (&quot;US Debt Crisis and Adjustment (1928–1937)&quot;), Dalio spotlights March 1933 as history&#x27;s sharpest pivot from an ugly deflationary spiral into a beautiful deleveraging. Between 1929 and 1932, chained to the gold standard, the U.S. could not freely print money to cushion bank failures: the Dow Jones Industrial Average plunged 89%, real GDP shrank 8.5% (1930), 6.4% (1931), and 12.9% (1932), and unemployment approached 25%.</p>
+<p class="md-p">Days after taking office on March 4, 1933, President Franklin D. Roosevelt declared a national bank holiday (March 6) to halt runs and audit banks, then suspended dollar-to-gold convertibility—culminating in the January 1934 Gold Reserve Act, which revalued gold from $20.67 to $35 an ounce (a ~41% dollar devaluation against gold). Freed to print money alongside debt restructurings and fiscal support, the economy surged: real GDP grew +10.8% in 1934, +8.9% in 1935, and +12.9% in 1936, while unemployment fell to roughly 17%. Yet when the Fed and Treasury tightened prematurely in 1936–1937—doubling bank reserve requirements—stocks fell roughly 50% and real GDP relapsed to -3.3% in 1938, proving how razor-thin the balance is.</p>
+          </div>
+          <div class="idea-grid">
+            <div class="idea-box idea-box-for">
+              <h4 class="md-h2">Argue For</h4>
+              <p class="md-p">Treating debt crises as recurring mechanical templates—rather than moral fables about thrift versus profligacy—explains modern divergences cleanly. After the 2008 crash, Ben Bernanke&#x27;s Federal Reserve cut rates to near zero, launched quantitative easing, and paired liquidity with bank recapitalizations, helping the U.S. engineer a managed deleveraging and a steady recovery. By contrast, Eurozone periphery nations such as Greece, Spain, and Italy lacked sovereign currency control; unable to print or devalue independently, they were forced into bruising austerity and years of high unemployment.</p>
+<p class="md-p">For investors and executives, Dalio&#x27;s rule of thumb cuts straight through alarmism: printing money does not automatically spark hyperinflation when it merely fills a massive deflationary hole created by disappearing credit.</p>
+            </div>
+            <div class="idea-box idea-box-against">
+              <h4 class="md-h2">Argue Against</h4>
+              <p class="md-p">The &quot;beautiful deleveraging&quot; playbook leans heavily on reserve-currency privilege. Nations borrowing in their own widely trusted currency can print to offset deflation; countries with heavy foreign-currency debts or weak institutional credibility cannot. As Dalio&#x27;s own Part 2 case study of Weimar Germany (1923) shows, printing money to pay gold- and foreign-currency-denominated war reparations triggered an ugly inflationary deleveraging that annihilated the mark.</p>
+<p class="md-p">Even for reserve-currency issuers, calibration is treacherous in real time. Quantitative easing lifts stocks and real estate far faster than wages, widening wealth inequality and fueling political populism. Worse, exiting stimulus is notoriously hard: tighten too early and you risk a 1937-style relapse; wait too long and temporary liquidity spills into entrenched inflation.</p>
+            </div>
+          </div>
+          <blockquote class="quote-block">
+            <p>“In this happy scenario, debt-to-income ratios decline at the same time that economic activity and financial asset prices improve, gradually bringing the nominal growth rate of incomes back above the nominal interest rate.”</p>
+            <footer>— Ray Dalio, Principles for Navigating Big Debt Crises (2018), Part 1</footer>
+          </blockquote>
+          <div class="post-footer flex items-center justify-end gap-2 muted-text">
+            <span class="font-mono" style="font-size: 11px;">#2026-11-29-beautiful-deleveraging</span>
+          </div>
+        </div>
+      </article>
+    </main>
+  </div>
+  <script>
+    function getCookie(name) {
+      try {
+        var prefix = encodeURIComponent(name) + '=';
+        var parts = document.cookie ? document.cookie.split(';') : [];
+        for (var i = 0; i < parts.length; i++) {
+          var c = parts[i].trim();
+          if (c.indexOf(prefix) === 0) {
+            return decodeURIComponent(c.slice(prefix.length));
+          }
+        }
+      } catch (e) {}
+      return null;
+    }
+    function setCookie(name, value) {
+      try {
+        document.cookie =
+          encodeURIComponent(name) + '=' + encodeURIComponent(value) +
+          '; max-age=31536000; path=/; SameSite=Lax';
+      } catch (e) {}
+    }
+    function getPref(k) {
+      var fromCookie = getCookie(k);
+      if (fromCookie !== null) return fromCookie;
+      try { return window.localStorage.getItem(k); } catch (e) { return null; }
+    }
+    function setPref(k, v) {
+      setCookie(k, v);
+      try { window.localStorage.setItem(k, v); } catch (e) {}
+    }
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      var btn = document.getElementById('themeToggleBtn');
+      if (btn) btn.textContent = theme === 'dark' ? 'Light Mode' : 'Dark Mode';
+    }
+    function toggleTheme() {
+      var cur = document.documentElement.getAttribute('data-theme') || 'light';
+      var next = cur === 'dark' ? 'light' : 'dark';
+      applyTheme(next);
+      setPref('book_ideas_theme', next);
+    }
+    function applyStyle(style) {
+      var normalized = style === 'ft' ? 'ft' : 'economist';
+      document.documentElement.setAttribute('data-style', normalized);
+      var econBtn = document.getElementById('styleBtnEconomist');
+      var ftBtn = document.getElementById('styleBtnFt');
+      if (econBtn) {
+        econBtn.classList.toggle('active', normalized === 'economist');
+        econBtn.setAttribute('aria-pressed', normalized === 'economist' ? 'true' : 'false');
+      }
+      if (ftBtn) {
+        ftBtn.classList.toggle('active', normalized === 'ft');
+        ftBtn.setAttribute('aria-pressed', normalized === 'ft' ? 'true' : 'false');
+      }
+    }
+    function setStyle(style) {
+      applyStyle(style);
+      setPref('book_ideas_style', style === 'ft' ? 'ft' : 'economist');
+    }
+    function copyShareLink() {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(window.location.href).then(function() {
+          var toast = document.getElementById('copyToast');
+          if (!toast) return;
+          toast.classList.remove('hidden');
+          setTimeout(function() { toast.classList.add('hidden'); }, 1600);
+        }).catch(function() {});
+      }
+    }
+    (function init() {
+      var savedTheme = getPref('book_ideas_theme');
+      if (savedTheme === 'dark' || savedTheme === 'light') applyTheme(savedTheme);
+      var savedStyle = getPref('book_ideas_style');
+      applyStyle(savedStyle === 'ft' ? 'ft' : 'economist');
+    })();
+
+  </script>
+</body>
+</html>
