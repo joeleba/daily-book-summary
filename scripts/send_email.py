@@ -1,17 +1,18 @@
 #!/usr/bin/env python3
-"""Send a Daily Book Ideas digest entry via Buttondown API or Gmail SMTP.
+"""Send a Daily Book Ideas digest entry via Gmail SMTP.
 
 Reads posts.json from the repository root, renders the selected (or latest)
-post as an editorial HTML + plain-text email, and delivers it via:
-  1. Buttondown API (preferred when BUTTONDOWN_API_KEY is set), or
-  2. Gmail SMTP with an App Password (fallback, or when --to is passed).
+post as an editorial HTML + plain-text email, and delivers it via Gmail SMTP.
+When BUTTONDOWN_API_KEY is set, active subscribers are fetched automatically
+from Buttondown (GET /v1/subscribers?type=regular) and merged with any
+DIGEST_RECIPIENTS.
 
 Environment variables:
-  BUTTONDOWN_API_KEY  Buttondown API key (preferred delivery method)
-  GMAIL_ADDRESS       Sender Gmail address (fallback SMTP)
-  GMAIL_APP_PASSWORD  16-character Google App Password (fallback SMTP)
-  DIGEST_RECIPIENTS   Comma- or newline-separated recipient emails (fallback SMTP;
-                      optional, defaults to GMAIL_ADDRESS)
+  GMAIL_ADDRESS       Sender Gmail address (required unless --dry-run)
+  GMAIL_APP_PASSWORD  16-character Google App Password (required unless --dry-run)
+  BUTTONDOWN_API_KEY  Optional Buttondown API key to sync active subscribers
+  DIGEST_RECIPIENTS   Optional comma- or newline-separated extra recipients
+                      (falls back to GMAIL_ADDRESS if no other recipients exist)
   SITE_BASE_URL       Public site base URL for "Read on web" links
                       (default: https://joeleba.github.io/daily-book-summary)
 """
@@ -35,6 +36,7 @@ from typing import Any
 ROOT = Path(__file__).resolve().parent.parent
 POSTS_JSON = ROOT / "posts.json"
 DEFAULT_SITE_URL = "https://joeleba.github.io/daily-book-summary"
+DEFAULT_UNSUBSCRIBE_URL = "https://buttondown.com/gnaig/unsubscribe"
 
 
 def esc(value: Any) -> str:
@@ -404,6 +406,11 @@ def render_email_html(post: dict[str, Any], site_base_url: str) -> str:
               </table>
             </td>
           </tr>
+          <tr>
+            <td align="center" style="padding-top:14px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;font-size:11px;color:#66605c;">
+              <a href="{esc(DEFAULT_UNSUBSCRIBE_URL)}" style="color:#66605c;text-decoration:underline;">Unsubscribe</a>
+            </td>
+          </tr>
         </table>
       </td>
     </tr>
@@ -439,7 +446,7 @@ def render_email_text(post: dict[str, Any], site_base_url: str) -> str:
     if quote:
         quote_source = str(post.get("quote_source") or "").strip()
         lines.extend(["", f'"{quote}"', f"— {quote_source}" if quote_source else ""])
-    lines.extend(["", f"Read on web: {entry_url}", f"Archive: {base}/"])
+    lines.extend(["", f"Read on web: {entry_url}", f"Archive: {base}/", f"Unsubscribe: {DEFAULT_UNSUBSCRIBE_URL}"])
     return "\n".join(lines).strip() + "\n"
 
 
@@ -448,68 +455,52 @@ def parse_recipients(raw: str) -> list[str]:
     return [p.strip() for p in parts if p.strip() and "@" in p]
 
 
-def extract_inner_html(full_html: str) -> str:
-    """Extract inner body HTML (without outer html/body tags or hidden preheader) for Buttondown."""
-    m = re.search(r"<body[^>]*>(.*)</body>", full_html, flags=re.DOTALL | re.IGNORECASE)
-    inner = m.group(1).strip() if m else full_html.strip()
-    inner = re.sub(
-        r'^\s*<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:transparent;">.*?</div>\s*',
-        "",
-        inner,
-        count=1,
-        flags=re.DOTALL,
-    )
-    return inner.strip()
+def fetch_buttondown_subscribers(api_key: str) -> list[str]:
+    """Fetch active ('regular') subscriber emails from Buttondown API."""
+    emails: list[str] = []
+    next_url: str | None = "https://api.buttondown.com/v1/subscribers?type=regular"
+    while next_url:
+        req = urllib.request.Request(
+            next_url,
+            headers={
+                "Authorization": f"Token {api_key}",
+                "Accept": "application/json",
+                "User-Agent": "daily-book-summary/1.0",
+            },
+            method="GET",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as exc:
+            detail = exc.read().decode("utf-8", errors="replace")
+            raise RuntimeError(f"Buttondown API error ({exc.code}): {detail}") from exc
+
+        for sub in data.get("results") or []:
+            addr = str(sub.get("email_address") or "").strip()
+            if addr and "@" in addr:
+                emails.append(addr)
+        next_url = data.get("next") or None
+    return emails
 
 
-def send_via_buttondown(
-    *,
-    api_key: str,
-    subject: str,
-    html_body: str,
-    description: str,
-    canonical_url: str,
-    draft: bool = False,
-) -> dict[str, Any]:
-    inner_html = extract_inner_html(html_body)
-    payload = {
-        "subject": subject,
-        "body": f"<!-- buttondown-editor-mode: plaintext -->\n{inner_html}",
-        "status": "draft" if draft else "about_to_send",
-        "description": description,
-        "canonical_url": canonical_url,
-    }
-    req = urllib.request.Request(
-        "https://api.buttondown.com/v1/emails",
-        data=json.dumps(payload).encode("utf-8"),
-        headers={
-            "Authorization": f"Token {api_key}",
-            "Content-Type": "application/json",
-            "User-Agent": "daily-book-summary/1.0",
-        },
-        method="POST",
-    )
-    try:
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            return json.loads(resp.read().decode("utf-8"))
-    except urllib.error.HTTPError as exc:
-        detail = exc.read().decode("utf-8", errors="replace")
-        raise RuntimeError(f"Buttondown API error ({exc.code}): {detail}") from exc
+def dedupe_emails(emails: list[str]) -> list[str]:
+    seen: set[str] = set()
+    out: list[str] = []
+    for addr in emails:
+        key = addr.strip().lower()
+        if key and key not in seen:
+            seen.add(key)
+            out.append(addr.strip())
+    return out
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Send a Daily Book Ideas email via Buttondown or Gmail SMTP.")
+    parser = argparse.ArgumentParser(description="Send a Daily Book Ideas email via Gmail SMTP.")
     parser.add_argument("--post-id", help="Specific post id from posts.json (defaults to latest).")
     parser.add_argument("--date", help="Prefer a post matching YYYY-MM-DD (falls back to latest).")
-    parser.add_argument("--to", help="Override recipient email(s), comma-separated (uses Gmail SMTP).")
+    parser.add_argument("--to", help="Override recipient email(s), comma-separated.")
     parser.add_argument("--subject-prefix", default="", help="Optional prefix for the email subject.")
-    parser.add_argument(
-        "--provider",
-        choices=("auto", "buttondown", "gmail"),
-        default="auto",
-        help="Delivery backend (default: auto — uses Buttondown if BUTTONDOWN_API_KEY is set, else Gmail SMTP).",
-    )
-    parser.add_argument("--draft", action="store_true", help="Create a Buttondown draft instead of sending immediately.")
     parser.add_argument("--dry-run", action="store_true", help="Render email and print summary without sending.")
     parser.add_argument("--out-html", help="Optional path to write rendered HTML when testing.")
     args = parser.parse_args()
@@ -530,54 +521,37 @@ def main() -> int:
     html_body = render_email_html(post, site_url)
     text_body = render_email_text(post, site_url)
 
-    post_id = str(post.get("id") or "")
-    safe_id = re.sub(r"[^a-zA-Z0-9._-]", "-", post_id)
-    entry_url = f"{site_url.rstrip('/')}/entries/{safe_id}.html"
-    preheader = strip_inline_markdown(" ".join(split_paragraphs(str(post.get("core_idea") or ""))))[:160]
-
     if args.out_html:
         Path(args.out_html).write_text(html_body, encoding="utf-8")
 
+    gmail_user = os.environ.get("GMAIL_ADDRESS", "").strip()
+    gmail_pass = os.environ.get("GMAIL_APP_PASSWORD", "").strip()
     buttondown_key = os.environ.get("BUTTONDOWN_API_KEY", "").strip()
-    use_buttondown = (
-        args.provider == "buttondown"
-        or (args.provider == "auto" and bool(buttondown_key) and not args.to)
-    )
+
+    if args.to:
+        recipients = dedupe_emails(parse_recipients(args.to))
+    else:
+        combined: list[str] = []
+        if buttondown_key:
+            bd_subs = fetch_buttondown_subscribers(buttondown_key)
+            print(f"Fetched {len(bd_subs)} active subscriber(s) from Buttondown.")
+            combined.extend(bd_subs)
+        combined.extend(parse_recipients(os.environ.get("DIGEST_RECIPIENTS", "")))
+        if not combined and gmail_user:
+            combined.append(gmail_user)
+        recipients = dedupe_emails(combined)
 
     if args.dry_run:
-        provider_label = "buttondown" if use_buttondown else "gmail"
-        print(f"[dry-run] Provider: {provider_label}" + (" (draft)" if (use_buttondown and args.draft) else ""))
         print(f"[dry-run] Selected post: {post.get('id')}")
         print(f"[dry-run] Subject: {subject}")
+        print(f"[dry-run] Recipients ({len(recipients)}): {', '.join(recipients) if recipients else '(none)'}")
         print(f"[dry-run] HTML bytes: {len(html_body)}, text bytes: {len(text_body)}")
         return 0
 
-    if use_buttondown:
-        if not buttondown_key:
-            print("Error: BUTTONDOWN_API_KEY is not set.", file=sys.stderr)
-            return 1
-        result = send_via_buttondown(
-            api_key=buttondown_key,
-            subject=subject,
-            html_body=html_body,
-            description=preheader,
-            canonical_url=entry_url,
-            draft=args.draft,
-        )
-        status = result.get("status", "unknown")
-        email_id = result.get("id", "")
-        action = "Created Buttondown draft" if args.draft else "Queued Buttondown email"
-        print(f"{action} for '{post.get('id')}' (id={email_id}, status={status}).")
-        return 0
-
-    gmail_user = os.environ.get("GMAIL_ADDRESS", "").strip()
-    gmail_pass = os.environ.get("GMAIL_APP_PASSWORD", "").strip()
     if not gmail_user or not gmail_pass:
-        print("Neither BUTTONDOWN_API_KEY nor GMAIL_ADDRESS/GMAIL_APP_PASSWORD is set; skipping email send.")
+        print("GMAIL_ADDRESS or GMAIL_APP_PASSWORD is not set; skipping email send.")
         return 0
 
-    raw_recipients = args.to or os.environ.get("DIGEST_RECIPIENTS", "").strip() or gmail_user
-    recipients = parse_recipients(raw_recipients)
     if not recipients:
         print("No valid recipient email addresses found; skipping email send.")
         return 0
