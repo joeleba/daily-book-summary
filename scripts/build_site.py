@@ -23,6 +23,7 @@ POSTS_JSON = ROOT / "posts.json"
 DOCS_DIR = ROOT / "docs"
 ENTRIES_DIR = DOCS_DIR / "entries"
 SUBSCRIBE_URL = "https://buttondown.com/gnaig"
+SUBSCRIBE_EMBED_URL = "https://buttondown.com/api/emails/embed-subscribe/gnaig"
 
 FAVICON = (
     "data:image/svg+xml,"
@@ -281,7 +282,8 @@ CSS = """\
       margin-bottom: 10px;
     }
 
-    input[type="text"] {
+    input[type="text"],
+    input[type="email"] {
       padding: 6px 10px;
       border: 1px solid var(--input-border);
       border-radius: 2px;
@@ -289,7 +291,8 @@ CSS = """\
       background-color: var(--input-bg);
       color: var(--text-color);
     }
-    input[type="text"]:focus {
+    input[type="text"]:focus,
+    input[type="email"]:focus {
       border-color: var(--econ-red);
       outline: none;
     }
@@ -330,6 +333,39 @@ CSS = """\
       opacity: 0.9;
       color: #ffffff;
       text-decoration: none;
+    }
+
+    .subscribe-panel {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-left: 3px solid var(--econ-red);
+      border-radius: 2px;
+      padding: 12px 14px;
+      margin-bottom: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 16px;
+    }
+    .subscribe-panel-copy {
+      font-size: 13px;
+      line-height: 1.45;
+      color: var(--text-color);
+    }
+    .subscribe-panel-copy strong {
+      font-family: var(--serif-font);
+      font-size: 14.5px;
+    }
+    .subscribe-form {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .subscribe-form input[type="email"] {
+      width: 230px;
+      max-width: 100%;
     }
 
     .hash-badge {
@@ -966,6 +1002,19 @@ INDEX_SCRIPT = """\
       updateHashBadge('#' + raw);
     }
 
+    function toggleSubscribePanel() {
+      var panel = document.getElementById('subscribePanel');
+      var btn = document.getElementById('subscribeToggleBtn');
+      if (!panel) return;
+      var willOpen = panel.classList.contains('hidden');
+      panel.classList.toggle('hidden', !willOpen);
+      if (btn) btn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+      if (willOpen) {
+        var input = document.getElementById('subscribeEmail');
+        if (input) input.focus();
+      }
+    }
+
     (function init() {
       var savedTheme = getPref('book_ideas_theme');
       if (savedTheme === 'dark' || savedTheme === 'light') applyTheme(savedTheme);
@@ -1043,6 +1092,18 @@ ENTRY_SCRIPT = """\
           toast.classList.remove('hidden');
           setTimeout(function() { toast.classList.add('hidden'); }, 1600);
         }).catch(function() {});
+      }
+    }
+    function toggleSubscribePanel() {
+      var panel = document.getElementById('subscribePanel');
+      var btn = document.getElementById('subscribeToggleBtn');
+      if (!panel) return;
+      var willOpen = panel.classList.contains('hidden');
+      panel.classList.toggle('hidden', !willOpen);
+      if (btn) btn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+      if (willOpen) {
+        var input = document.getElementById('subscribeEmail');
+        if (input) input.focus();
       }
     }
     (function init() {
@@ -1513,9 +1574,21 @@ def render_standalone_entry(post: dict[str, Any]) -> str:
         <button type="button" class="action-btn" onclick="copyShareLink()" title="Copy entry link">Copy Link</button>
         <div id="copyToast" class="hidden toast-pill" role="status" aria-live="polite">Copied!</div>
         <button type="button" id="themeToggleBtn" class="action-btn" onclick="toggleTheme()">Dark Mode</button>
-        <a href="{SUBSCRIBE_URL}" target="_blank" rel="noopener noreferrer" class="subscribe-btn" title="Get the daily book idea by email">Subscribe</a>
+        <button type="button" id="subscribeToggleBtn" class="subscribe-btn" aria-expanded="false" aria-controls="subscribePanel" onclick="toggleSubscribePanel()">Subscribe</button>
       </div>
     </header>
+
+    <section id="subscribePanel" class="subscribe-panel hidden" aria-label="Subscribe by email">
+      <div class="subscribe-panel-copy">
+        <strong>Get the daily book idea by email</strong>
+        <div class="muted-text">One distilled, fact-checked brief every morning at 06:30 CET. Free, one-click unsubscribe.</div>
+      </div>
+      <form class="subscribe-form" action="{SUBSCRIBE_EMBED_URL}" method="post" target="_blank">
+        <input id="subscribeEmail" type="email" name="email" required placeholder="you@example.com" aria-label="Email address">
+        <input type="hidden" value="1" name="embed">
+        <button type="submit" class="subscribe-btn">Subscribe</button>
+      </form>
+    </section>
 
     <main class="grid-1">
       <article class="wiki-card">
@@ -1643,9 +1716,21 @@ def render_index(data: dict[str, Any]) -> str:
         <button type="button" class="action-btn" onclick="copyShareLink()" title="Copy current filtered link">Copy Link</button>
         <div id="copyToast" class="hidden toast-pill" role="status" aria-live="polite">Copied!</div>
         <button type="button" id="themeToggleBtn" class="action-btn" onclick="toggleTheme()">Dark Mode</button>
-        <a href="{SUBSCRIBE_URL}" target="_blank" rel="noopener noreferrer" class="subscribe-btn" title="Get the daily book idea by email">Subscribe</a>
+        <button type="button" id="subscribeToggleBtn" class="subscribe-btn" aria-expanded="false" aria-controls="subscribePanel" onclick="toggleSubscribePanel()">Subscribe</button>
       </div>
     </header>
+
+    <section id="subscribePanel" class="subscribe-panel hidden" aria-label="Subscribe by email">
+      <div class="subscribe-panel-copy">
+        <strong>Get the daily book idea by email</strong>
+        <div class="muted-text">One distilled, fact-checked brief every morning at 06:30 CET. Free, one-click unsubscribe.</div>
+      </div>
+      <form class="subscribe-form" action="{SUBSCRIBE_EMBED_URL}" method="post" target="_blank">
+        <input id="subscribeEmail" type="email" name="email" required placeholder="you@example.com" aria-label="Email address">
+        <input type="hidden" value="1" name="embed">
+        <button type="submit" class="subscribe-btn">Subscribe</button>
+      </form>
+    </section>
 
     <!-- Search & Controls -->
     <div class="toolbar flex flex-wrap items-center justify-between gap-2">
