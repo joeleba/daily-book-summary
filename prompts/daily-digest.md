@@ -13,7 +13,7 @@ Prepare today's morning book-idea digest (< 1,000 words) and save it to `posts.j
      - **Core idea**: sharp framing/hook + plain-English thesis someone can explain in 2–3 sentences (plus concise `- **Label:** ...` bullets if the core idea centers on an acronym or multi-part framework).
      - **Concrete example**: ONE vivid, retellable example from the book that substantiates the idea.
      - **Argument for**: the strongest supporting case.
-     - **Argument against**: the sharpest counterargument/limit to show nuance.
+     - **Argument against**: the sharpest counterargument/limit to show nuance. If the author already anticipates or addresses that objection in the book, explicitly cite their response rather than presenting the critique as a blind spot, and evaluate why the author's rebuttal holds up or falls short.
      - **Takeaway quote**: ONE verbatim quote from the book that is BOTH directly tied to the core idea AND genuinely quotable—punchy and memorable enough to say aloud to an audience.
 
 3. **Optional Chart (Less Is More)**
