@@ -22,6 +22,7 @@ ROOT = Path(__file__).resolve().parent.parent
 POSTS_JSON = ROOT / "posts.json"
 DOCS_DIR = ROOT / "docs"
 ENTRIES_DIR = DOCS_DIR / "entries"
+SUBSCRIBE_URL = "https://buttondown.com/gnaig"
 
 FAVICON = (
     "data:image/svg+xml,"
@@ -309,6 +310,25 @@ CSS = """\
     .action-btn:hover {
       border-color: var(--econ-red);
       color: var(--econ-red);
+      text-decoration: none;
+    }
+
+    .subscribe-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 11px;
+      border-radius: 2px;
+      font-size: 12px;
+      font-weight: 700;
+      background-color: var(--econ-red);
+      border: 1px solid var(--econ-red);
+      color: #ffffff;
+      cursor: pointer;
+    }
+    .subscribe-btn:hover {
+      opacity: 0.9;
+      color: #ffffff;
       text-decoration: none;
     }
 
@@ -1493,6 +1513,7 @@ def render_standalone_entry(post: dict[str, Any]) -> str:
         <button type="button" class="action-btn" onclick="copyShareLink()" title="Copy entry link">Copy Link</button>
         <div id="copyToast" class="hidden toast-pill" role="status" aria-live="polite">Copied!</div>
         <button type="button" id="themeToggleBtn" class="action-btn" onclick="toggleTheme()">Dark Mode</button>
+        <a href="{SUBSCRIBE_URL}" target="_blank" rel="noopener noreferrer" class="subscribe-btn" title="Get the daily book idea by email">Subscribe</a>
       </div>
     </header>
 
@@ -1622,6 +1643,7 @@ def render_index(data: dict[str, Any]) -> str:
         <button type="button" class="action-btn" onclick="copyShareLink()" title="Copy current filtered link">Copy Link</button>
         <div id="copyToast" class="hidden toast-pill" role="status" aria-live="polite">Copied!</div>
         <button type="button" id="themeToggleBtn" class="action-btn" onclick="toggleTheme()">Dark Mode</button>
+        <a href="{SUBSCRIBE_URL}" target="_blank" rel="noopener noreferrer" class="subscribe-btn" title="Get the daily book idea by email">Subscribe</a>
       </div>
     </header>
 
