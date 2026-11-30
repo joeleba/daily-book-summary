@@ -1008,7 +1008,10 @@ INDEX_SCRIPT = """\
       if (!panel) return;
       var willOpen = panel.classList.contains('hidden');
       panel.classList.toggle('hidden', !willOpen);
-      if (btn) btn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+      if (btn) {
+        btn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+        btn.textContent = willOpen ? 'Close' : 'Email Digest';
+      }
       if (willOpen) {
         var input = document.getElementById('subscribeEmail');
         if (input) input.focus();
@@ -1100,7 +1103,10 @@ ENTRY_SCRIPT = """\
       if (!panel) return;
       var willOpen = panel.classList.contains('hidden');
       panel.classList.toggle('hidden', !willOpen);
-      if (btn) btn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+      if (btn) {
+        btn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+        btn.textContent = willOpen ? 'Close' : 'Email Digest';
+      }
       if (willOpen) {
         var input = document.getElementById('subscribeEmail');
         if (input) input.focus();
@@ -1574,7 +1580,7 @@ def render_standalone_entry(post: dict[str, Any]) -> str:
         <button type="button" class="action-btn" onclick="copyShareLink()" title="Copy entry link">Copy Link</button>
         <div id="copyToast" class="hidden toast-pill" role="status" aria-live="polite">Copied!</div>
         <button type="button" id="themeToggleBtn" class="action-btn" onclick="toggleTheme()">Dark Mode</button>
-        <button type="button" id="subscribeToggleBtn" class="subscribe-btn" aria-expanded="false" aria-controls="subscribePanel" onclick="toggleSubscribePanel()">Subscribe</button>
+        <button type="button" id="subscribeToggleBtn" class="action-btn" aria-expanded="false" aria-controls="subscribePanel" onclick="toggleSubscribePanel()">Email Digest</button>
       </div>
     </header>
 
@@ -1716,7 +1722,7 @@ def render_index(data: dict[str, Any]) -> str:
         <button type="button" class="action-btn" onclick="copyShareLink()" title="Copy current filtered link">Copy Link</button>
         <div id="copyToast" class="hidden toast-pill" role="status" aria-live="polite">Copied!</div>
         <button type="button" id="themeToggleBtn" class="action-btn" onclick="toggleTheme()">Dark Mode</button>
-        <button type="button" id="subscribeToggleBtn" class="subscribe-btn" aria-expanded="false" aria-controls="subscribePanel" onclick="toggleSubscribePanel()">Subscribe</button>
+        <button type="button" id="subscribeToggleBtn" class="action-btn" aria-expanded="false" aria-controls="subscribePanel" onclick="toggleSubscribePanel()">Email Digest</button>
       </div>
     </header>
 
