@@ -757,17 +757,17 @@
         <div class="flex items-center gap-2 flex-wrap" style="margin-bottom: 5px;">
           <span class="econ-brand-pill">Reading Brief</span>
           <div class="stat-strip" aria-label="Reading log counts">
-            <span class="stat-item">Posts <strong id="hdrPostsCount">10</strong></span>
+            <span class="stat-item">Posts <strong id="hdrPostsCount">11</strong></span>
             <span class="muted-text">·</span>
-            <span class="stat-item">Books <strong>10</strong></span>
+            <span class="stat-item">Books <strong>11</strong></span>
             <span class="muted-text">·</span>
-            <span class="stat-item">Tags <strong>34</strong></span>
+            <span class="stat-item">Tags <strong>37</strong></span>
 
           </div>
         </div>
         <h1 class="masthead-title">Daily Book Ideas</h1>
         <div style="font-size: 12.5px; margin-top: 3px;" class="muted-text">
-          One distilled book idea every day · updated <code>2026-11-30</code>
+          One distilled book idea every day · updated <code>2026-12-01</code>
         </div>
       </div>
       <div class="flex items-center gap-2 flex-wrap">
@@ -801,7 +801,7 @@
         <button type="button" class="action-btn" onclick="expandCollapseAll(false)">Collapse All</button>
         <button type="button" class="action-btn" onclick="resetFilters()">Reset</button>
       </div>
-      <div id="visibleCountLabel" class="muted-text" style="font-size: 12px;">Showing 10 of 10</div>
+      <div id="visibleCountLabel" class="muted-text" style="font-size: 12px;">Showing 11 of 11</div>
     </div>
 
     <!-- Hashtag Filter Bar (collapsible on mobile) -->
@@ -810,21 +810,22 @@
         <span class="flex items-center gap-2">
           <span>Filter by tag</span>
           <span id="tagToggleActive" class="tag-toggle-active">#all</span>
-          <span class="pill-count">34</span>
+          <span class="pill-count">37</span>
         </span>
         <span class="tag-toggle-chevron" aria-hidden="true">▾</span>
       </button>
       <div id="tagFilterBar" class="tag-filter-bar" role="group" aria-label="Filter by hashtag">
         <button type="button" class="tag-pill active" data-tag="all" onclick="setTagFilter('all')">
-          #all <span class="pill-count">10</span>
+          #all <span class="pill-count">11</span>
         </button>
       <button type="button" class="tag-pill" data-tag="#geopolitics" onclick="setTagFilter(this.getAttribute('data-tag'))">#geopolitics <span class="pill-count">5</span></button>
       <button type="button" class="tag-pill" data-tag="#macroeconomics" onclick="setTagFilter(this.getAttribute('data-tag'))">#macroeconomics <span class="pill-count">5</span></button>
       <button type="button" class="tag-pill" data-tag="#reader-pick" onclick="setTagFilter(this.getAttribute('data-tag'))">#reader-pick <span class="pill-count">4</span></button>
+      <button type="button" class="tag-pill" data-tag="#leadership" onclick="setTagFilter(this.getAttribute('data-tag'))">#leadership <span class="pill-count">3</span></button>
       <button type="button" class="tag-pill" data-tag="#strategy" onclick="setTagFilter(this.getAttribute('data-tag'))">#strategy <span class="pill-count">3</span></button>
       <button type="button" class="tag-pill" data-tag="#communication" onclick="setTagFilter(this.getAttribute('data-tag'))">#communication <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#economic-history" onclick="setTagFilter(this.getAttribute('data-tag'))">#economic-history <span class="pill-count">2</span></button>
-      <button type="button" class="tag-pill" data-tag="#leadership" onclick="setTagFilter(this.getAttribute('data-tag'))">#leadership <span class="pill-count">2</span></button>
+      <button type="button" class="tag-pill" data-tag="#innovation" onclick="setTagFilter(this.getAttribute('data-tag'))">#innovation <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#arbitrage" onclick="setTagFilter(this.getAttribute('data-tag'))">#arbitrage <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#behavioral-psychology" onclick="setTagFilter(this.getAttribute('data-tag'))">#behavioral-psychology <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#business-strategy" onclick="setTagFilter(this.getAttribute('data-tag'))">#business-strategy <span class="pill-count">1</span></button>
@@ -837,16 +838,18 @@
       <button type="button" class="tag-pill" data-tag="#ft-2021-shortlist" onclick="setTagFilter(this.getAttribute('data-tag'))">#ft-2021-shortlist <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#ft-2022-winner" onclick="setTagFilter(this.getAttribute('data-tag'))">#ft-2022-winner <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#ft-2023-shortlist" onclick="setTagFilter(this.getAttribute('data-tag'))">#ft-2023-shortlist <span class="pill-count">1</span></button>
+      <button type="button" class="tag-pill" data-tag="#ft-2023-winner" onclick="setTagFilter(this.getAttribute('data-tag'))">#ft-2023-winner <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#ft-2025-shortlist" onclick="setTagFilter(this.getAttribute('data-tag'))">#ft-2025-shortlist <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#generalists" onclick="setTagFilter(this.getAttribute('data-tag'))">#generalists <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#infrastructure" onclick="setTagFilter(this.getAttribute('data-tag'))">#infrastructure <span class="pill-count">1</span></button>
-      <button type="button" class="tag-pill" data-tag="#innovation" onclick="setTagFilter(this.getAttribute('data-tag'))">#innovation <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#institutions" onclick="setTagFilter(this.getAttribute('data-tag'))">#institutions <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#modularity" onclick="setTagFilter(this.getAttribute('data-tag'))">#modularity <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#monetary-policy" onclick="setTagFilter(this.getAttribute('data-tag'))">#monetary-policy <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#negotiation" onclick="setTagFilter(this.getAttribute('data-tag'))">#negotiation <span class="pill-count">1</span></button>
+      <button type="button" class="tag-pill" data-tag="#org-design" onclick="setTagFilter(this.getAttribute('data-tag'))">#org-design <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#problem-solving" onclick="setTagFilter(this.getAttribute('data-tag'))">#problem-solving <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#project-management" onclick="setTagFilter(this.getAttribute('data-tag'))">#project-management <span class="pill-count">1</span></button>
+      <button type="button" class="tag-pill" data-tag="#psychological-safety" onclick="setTagFilter(this.getAttribute('data-tag'))">#psychological-safety <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#reserve-currencies" onclick="setTagFilter(this.getAttribute('data-tag'))">#reserve-currencies <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#risk" onclick="setTagFilter(this.getAttribute('data-tag'))">#risk <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#semiconductors" onclick="setTagFilter(this.getAttribute('data-tag'))">#semiconductors <span class="pill-count">1</span></button>
@@ -857,6 +860,101 @@
 
     <!-- Posts Feed -->
     <main id="postsContainer" class="grid-1">
+      <article id="post-2026-12-01-right-kind-of-wrong" class="wiki-card post-card" data-post-id="2026-12-01-right-kind-of-wrong" data-tags="#leadership,#org-design,#psychological-safety,#innovation,#ft-2023-winner" data-book="Right Kind of Wrong: The Science of Failing Well" data-search="2026-12-01 stop celebrating all failure—separate basic errors from intelligent bets right kind of wrong: the science of failing well amy c. edmondson ft 2023 winner #leadership #org-design #psychological-safety #innovation #ft-2023-winner silicon valley&#x27;s &quot;fail fast, fail often&quot; mantra sounds bold at a tech conference—until a surgeon skips a checklist or a bank wires $900 million by accident. in right kind of wrong, harvard business school professor amy c. edmondson argues that both corporate extremes—zero-tolerance perfectionism and indiscriminate failure worship—make the same mistake: lumping wildly different setbacks into one bucket.
+
+to fail well, leaders must first separate three distinct failure archetypes:
+
+- **basic failures:** single-cause, preventable errors in familiar territory—caused by inattention, fatigue, or skipping known steps—that waste resources and teach nothing new.
+- **complex failures:** multi-causal &quot;perfect storms&quot; in familiar systems, where several small, individually minor glitches align unexpectedly into a major breakdown.
+- **intelligent failures:** the &quot;right kind of wrong&quot;—undesired outcomes in uncharted territory that generate valuable new knowledge.
+
+only intelligent failures deserve celebration, and edmondson holds them to four strict criteria:
+
+- **new territory:** no reliable playbook or prior answer exists.
+- **valued goal:** the attempt pursues a meaningful opportunity, not reckless curiosity.
+- **hypothesis-driven:** it rests on prior research and sound reasoning, not a blind guess.
+- **right-sized:** the test is kept as small as possible while still yielding real insight. in chapter 2 (&quot;eureka!&quot;), edmondson illustrates intelligent failure through alimta (pemetrexed), a chemotherapy compound developed by eli lilly in the late 1990s. after years of research, alimta hit a wall in clinical trials: it showed anti-tumor promise, yet triggered severe, sometimes life-threatening toxicity that normally kills a drug candidate on the spot.
+
+rather than burying the setback as a dead end, eli lilly scientist and statistician dr. clet niyikiza and his colleagues treated the failed trial as vital evidence. scouring the patient data, niyikiza spotted a hidden pattern: the worst toxicity clustered in patients with elevated markers of folic acid and vitamin b12 deficiency. the flaw wasn&#x27;t the molecule—it was nutrient depletion in vulnerable patients. amending the protocol to add cheap folic acid and b12 supplements slashed toxicity without blunting cancer-fighting efficacy. rescued from failure, alimta won fda approval in 2004 and grew into a blockbuster generating over $2 billion in peak annual sales. distinguishing failure types resolves a core management dilemma: how to encourage bold exploration without excusing sloppiness. when organizations punish every miss indiscriminately, employees hide small glitches until they compound into complex disasters. conversely, blanket &quot;fail fast&quot; slogans blur away avoidable basic blunders—like citibank&#x27;s august 2020 error (featured in chapter 3), when operators left required checkboxes unchecked in legacy loan software and accidentally wired roughly $900 million instead of $7.8 million in interest to revlon lenders.
+
+separating process quality from outcome also matches how frontier r&amp;d actually works. in pharmaceuticals or moonshot labs like alphabet&#x27;s x, high failure rates are mathematically unavoidable; rewarding rigorous hypotheses and candid post-mortems accelerates discovery while cutting sunk-cost waste. the sharpest pushback from operating executives is that celebrating failure—and emphasizing psychological safety—softens performance standards and gives underperformers cover to rebrand sloppy execution as &quot;intelligent experiments.&quot;
+
+edmondson directly anticipates this objection across her work—developing the distinction in the fearless organization and reinforcing it in right kind of wrong. psychological safety and high accountability, she argues, are independent axes, not opposites: high safety with low standards breeds a complacent &quot;comfort zone,&quot; whereas high safety with high standards creates the &quot;learning zone,&quot; where leaders welcome intelligent bets yet hold teams strictly accountable for preventable basic errors.
+
+that line is crisp on paper, yet far messier in practice. in real time, the boundary between a &quot;thoughtful hypothesis&quot; and a &quot;preventable oversight&quot; is often blurry and fiercely contested once a bet blows up. moreover, as edmondson herself cautions, pro-failure slogans and rituals easily turn performative unless leaders back them with real trust—and actually reward people who surface bad news at promotion time, not just on stage. the failure craze—the &#x27;fail fast, fail often&#x27; culture that wants us to embrace failure seemingly indiscriminately—takes inspiration from the intelligent failures inherent to innovation but risks glossing over the vast and varied failure landscape, which also includes basic and complex failure.">
+        <div class="flex items-start justify-between gap-3 post-header" tabindex="0" role="button" aria-expanded="true" aria-controls="body-2026-12-01-right-kind-of-wrong" onclick="togglePost(this.closest('.post-card').getAttribute('data-post-id'))" onkeydown="handlePostKeydown(event, this.closest('.post-card').getAttribute('data-post-id'))">
+          <div class="min-w-0 flex-1">
+            <div class="kicker-line">LEADERSHIP · FT 2023 WINNER</div>
+            <div class="flex items-center gap-2">
+              <span id="arrow-2026-12-01-right-kind-of-wrong" class="chevron-wrap open">
+                <svg class="chevron-svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"></path>
+                </svg>
+              </span>
+              <h2 class="post-title">Stop celebrating all failure—separate basic errors from intelligent bets</h2>
+            </div>
+            <div class="post-subline muted-text">
+              <span><strong>Right Kind of Wrong: The Science of Failing Well</strong> · Amy C. Edmondson</span>
+            </div>
+            <div class="flex items-center gap-1-5 flex-wrap post-tags-row" onclick="event.stopPropagation()">
+              <button type="button" class="category-tag" data-tag="#leadership" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #leadership">#leadership</button> <button type="button" class="category-tag" data-tag="#org-design" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #org-design">#org-design</button> <button type="button" class="category-tag" data-tag="#psychological-safety" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #psychological-safety">#psychological-safety</button> <button type="button" class="category-tag" data-tag="#innovation" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #innovation">#innovation</button> <button type="button" class="category-tag" data-tag="#ft-2023-winner" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #ft-2023-winner">#ft-2023-winner</button>
+            </div>
+          </div>
+          <div class="muted-text shrink-0 post-meta-right" onclick="event.stopPropagation()">
+            <div class="flex items-center justify-end gap-1">
+              <span class="font-mono">2026-12-01</span>
+              <a class="more-pill" href="entries/2026-12-01-right-kind-of-wrong.html" title="Open standalone entry page">Entry ↗</a>
+              <button type="button" class="more-pill" onclick="copyPostHashLink(this.closest('.post-card').getAttribute('data-post-id'), event)" title="Copy deep link (#post=2026-12-01-right-kind-of-wrong)">#</button>
+            </div>
+            <div class="post-word-count">656 words</div>
+          </div>
+        </div>
+        <div id="body-2026-12-01-right-kind-of-wrong" class="markdown-body post-body">
+          <div class="idea-section">
+            <h4 class="md-h2">Core Idea</h4>
+            <p class="md-p">Silicon Valley&#x27;s &quot;fail fast, fail often&quot; mantra sounds bold at a tech conference—until a surgeon skips a checklist or a bank wires $900 million by accident. In Right Kind of Wrong, Harvard Business School professor Amy C. Edmondson argues that both corporate extremes—zero-tolerance perfectionism and indiscriminate failure worship—make the same mistake: lumping wildly different setbacks into one bucket.</p>
+<p class="md-p">To fail well, leaders must first separate three distinct failure archetypes:</p>
+<ul class="md-ul">
+              <li><strong>Basic failures:</strong> Single-cause, preventable errors in familiar territory—caused by inattention, fatigue, or skipping known steps—that waste resources and teach nothing new.</li>
+              <li><strong>Complex failures:</strong> Multi-causal &quot;perfect storms&quot; in familiar systems, where several small, individually minor glitches align unexpectedly into a major breakdown.</li>
+              <li><strong>Intelligent failures:</strong> The &quot;right kind of wrong&quot;—undesired outcomes in uncharted territory that generate valuable new knowledge.</li>
+            </ul>
+<p class="md-p">Only intelligent failures deserve celebration, and Edmondson holds them to four strict criteria:</p>
+<ul class="md-ul">
+              <li><strong>New territory:</strong> No reliable playbook or prior answer exists.</li>
+              <li><strong>Valued goal:</strong> The attempt pursues a meaningful opportunity, not reckless curiosity.</li>
+              <li><strong>Hypothesis-driven:</strong> It rests on prior research and sound reasoning, not a blind guess.</li>
+              <li><strong>Right-sized:</strong> The test is kept as small as possible while still yielding real insight.</li>
+            </ul>
+          </div>
+
+          <div class="idea-section">
+            <h4 class="md-h2">Example from the Book</h4>
+            <p class="md-p">In Chapter 2 (&quot;Eureka!&quot;), Edmondson illustrates intelligent failure through Alimta (pemetrexed), a chemotherapy compound developed by Eli Lilly in the late 1990s. After years of research, Alimta hit a wall in clinical trials: it showed anti-tumor promise, yet triggered severe, sometimes life-threatening toxicity that normally kills a drug candidate on the spot.</p>
+<p class="md-p">Rather than burying the setback as a dead end, Eli Lilly scientist and statistician Dr. Clet Niyikiza and his colleagues treated the failed trial as vital evidence. Scouring the patient data, Niyikiza spotted a hidden pattern: the worst toxicity clustered in patients with elevated markers of folic acid and vitamin B12 deficiency. The flaw wasn&#x27;t the molecule—it was nutrient depletion in vulnerable patients. Amending the protocol to add cheap folic acid and B12 supplements slashed toxicity without blunting cancer-fighting efficacy. Rescued from failure, Alimta won FDA approval in 2004 and grew into a blockbuster generating over $2 billion in peak annual sales.</p>
+          </div>
+          <div class="idea-grid">
+            <div class="idea-box idea-box-for">
+              <h4 class="md-h2">Argue For</h4>
+              <p class="md-p">Distinguishing failure types resolves a core management dilemma: how to encourage bold exploration without excusing sloppiness. When organizations punish every miss indiscriminately, employees hide small glitches until they compound into complex disasters. Conversely, blanket &quot;fail fast&quot; slogans blur away avoidable basic blunders—like Citibank&#x27;s August 2020 error (featured in Chapter 3), when operators left required checkboxes unchecked in legacy loan software and accidentally wired roughly $900 million instead of $7.8 million in interest to Revlon lenders.</p>
+<p class="md-p">Separating process quality from outcome also matches how frontier R&amp;D actually works. In pharmaceuticals or moonshot labs like Alphabet&#x27;s X, high failure rates are mathematically unavoidable; rewarding rigorous hypotheses and candid post-mortems accelerates discovery while cutting sunk-cost waste.</p>
+            </div>
+            <div class="idea-box idea-box-against">
+              <h4 class="md-h2">Argue Against</h4>
+              <p class="md-p">The sharpest pushback from operating executives is that celebrating failure—and emphasizing psychological safety—softens performance standards and gives underperformers cover to rebrand sloppy execution as &quot;intelligent experiments.&quot;</p>
+<p class="md-p">Edmondson directly anticipates this objection across her work—developing the distinction in The Fearless Organization and reinforcing it in Right Kind of Wrong. Psychological safety and high accountability, she argues, are independent axes, not opposites: high safety with low standards breeds a complacent &quot;comfort zone,&quot; whereas high safety with high standards creates the &quot;learning zone,&quot; where leaders welcome intelligent bets yet hold teams strictly accountable for preventable basic errors.</p>
+<p class="md-p">That line is crisp on paper, yet far messier in practice. In real time, the boundary between a &quot;thoughtful hypothesis&quot; and a &quot;preventable oversight&quot; is often blurry and fiercely contested once a bet blows up. Moreover, as Edmondson herself cautions, pro-failure slogans and rituals easily turn performative unless leaders back them with real trust—and actually reward people who surface bad news at promotion time, not just on stage.</p>
+            </div>
+          </div>
+          <blockquote class="quote-block">
+            <p>“The failure craze—the &#x27;fail fast, fail often&#x27; culture that wants us to embrace failure seemingly indiscriminately—takes inspiration from the intelligent failures inherent to innovation but risks glossing over the vast and varied failure landscape, which also includes basic and complex failure.”</p>
+            <footer>— Amy C. Edmondson, Right Kind of Wrong (2023), Introduction</footer>
+          </blockquote>
+          <div class="post-footer flex items-center justify-end gap-2 muted-text">
+            <span class="font-mono" style="font-size: 11px;">#2026-12-01-right-kind-of-wrong</span>
+          </div>
+        </div>
+      </article>
       <article id="post-2026-11-30-reserve-currency-lagging-indicator" class="wiki-card post-card" data-post-id="2026-11-30-reserve-currency-lagging-indicator" data-tags="#geopolitics,#macroeconomics,#economic-history,#reserve-currencies,#reader-pick" data-book="Principles for Dealing with the Changing World Order: Why Nations Succeed and Fail" data-search="2026-11-30 reserve currency status is the last pillar of empire to fall principles for dealing with the changing world order: why nations succeed and fail ray dalio reader pick · 2021 #geopolitics #macroeconomics #economic-history #reserve-currencies #reader-pick at most dinner tables, people assume a superpower is safe as long as the world still uses its money. in principles for dealing with the changing world order, bridgewater founder ray dalio studies 500 years of rising and falling empires—from the dutch and british to the united states and china—and draws the opposite lesson: reserve currency status is a lagging indicator. it is the last pillar of national power to rise, and the very last to fall.
 
 dalio tracks nations through a roughly 250-year &quot;big cycle&quot; driven by upstream fundamentals—education, innovation, competitiveness, output, trade, and military strength—long before currencies reflect the shift:
@@ -880,11 +978,11 @@ the british empire reinforced the exact same sequence a century later. the unite
 more pointedly, reserve currencies do not vanish in a vacuum. the guilder yielded to london, and sterling yielded to new york; today, china retains strict capital controls and lacks an independent judiciary, while the eurozone lacks a unified safe asset.
 
 dalio counters that capital need not move to a rival fiat currency—it can rotate into **gold** (or a hard-money-anchored reset). yet even by dalio&#x27;s own definition, a reserve currency must be both a **storehold of wealth** and a **medium of exchange**. gold excels at the first, carrying no counterparty risk and gaining share in central-bank reserves, but falters at the second: it pays no yield, cannot replicate the liquidity and settlement depth of u.s. treasuries for global trade and crisis collateral, and—as dalio himself notes via franklin d. roosevelt&#x27;s 1933 gold restrictions—has historically been restricted or outlawed by governments when it threatens fiat control. gold can therefore erode the dollar&#x27;s store-of-value share without cleanly replacing it as the world&#x27;s financial plumbing. however, having a reserve currency typically sows the seeds of a country ceasing to be a reserve currency country. that is because it allows the country to borrow more than it could otherwise afford to borrow, and the creation of lots of money and credit to service the debt debases the value of the currency and causes the loss of its status as a reserve currency.">
-        <div class="flex items-start justify-between gap-3 post-header" tabindex="0" role="button" aria-expanded="true" aria-controls="body-2026-11-30-reserve-currency-lagging-indicator" onclick="togglePost(this.closest('.post-card').getAttribute('data-post-id'))" onkeydown="handlePostKeydown(event, this.closest('.post-card').getAttribute('data-post-id'))">
+        <div class="flex items-start justify-between gap-3 post-header" tabindex="0" role="button" aria-expanded="false" aria-controls="body-2026-11-30-reserve-currency-lagging-indicator" onclick="togglePost(this.closest('.post-card').getAttribute('data-post-id'))" onkeydown="handlePostKeydown(event, this.closest('.post-card').getAttribute('data-post-id'))">
           <div class="min-w-0 flex-1">
             <div class="kicker-line">GEOPOLITICS · READER PICK · 2021</div>
             <div class="flex items-center gap-2">
-              <span id="arrow-2026-11-30-reserve-currency-lagging-indicator" class="chevron-wrap open">
+              <span id="arrow-2026-11-30-reserve-currency-lagging-indicator" class="chevron-wrap">
                 <svg class="chevron-svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
                   <path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"></path>
                 </svg>
@@ -907,7 +1005,7 @@ dalio counters that capital need not move to a rival fiat currency—it can rota
             <div class="post-word-count">873 words</div>
           </div>
         </div>
-        <div id="body-2026-11-30-reserve-currency-lagging-indicator" class="markdown-body post-body">
+        <div id="body-2026-11-30-reserve-currency-lagging-indicator" class="hidden markdown-body post-body">
           <div class="idea-section">
             <h4 class="md-h2">Core Idea</h4>
             <p class="md-p">At most dinner tables, people assume a superpower is safe as long as the world still uses its money. In Principles for Dealing with the Changing World Order, Bridgewater founder Ray Dalio studies 500 years of rising and falling empires—from the Dutch and British to the United States and China—and draws the opposite lesson: reserve currency status is a lagging indicator. It is the last pillar of national power to rise, and the very last to fall.</p>
