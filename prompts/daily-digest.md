@@ -3,7 +3,18 @@ Prepare today's morning book-idea digest (< 1,000 words) and save it to `posts.j
 1. **Book & Topic Selection**
    - Read `posts.json` first. If `queue` has an entry matching today (or an undated next request), prioritize that book/topic and remove the fulfilled item from `queue` when saving.
    - Never repeat an idea already in `posts`, and track progress through multi-idea books.
-   - Otherwise, pick from **Financial Times Business Book of the Year** winners and shortlists, favoring topics pertinent to smart peer discussions: tech leadership, corporate strategy, leadership & org design, negotiation, capital allocation/finance, macroeconomics, global geopolitics, and behavioral economics, decision science, & cognitive/social psychology (research-backed frameworks on human judgment and behavior, not prescriptive self-help).
+   - Otherwise, **cycle through these 6 topic buckets in order** so consecutive days always feel fresh (inspect the recent entries in `posts.json` and pick the next topic in the cycle—or the least-recently covered bucket if the sequence was interrupted by a `queue` item; never repeat the same bucket back-to-back unless explicitly queued):
+     1. **AI & Tech Trends** — AI, frontier tech shifts, tech leadership, and how emerging technology reshapes businesses, labor, and the future economy.
+     2. **Macroeconomics** — Debt cycles, monetary/fiscal policy, markets, and economic history.
+     3. **Corporate** — Corporate strategy, leadership & org design, and capital allocation / finance (rotate across these three sub-angles on successive Corporate turns).
+     4. **Global Geopolitics** — Great-power competition, trade, industrial policy, energy, and supply chains.
+     5. **Behavioral Science & Decision-Making** — Behavioral economics, decision science, and cognitive/social psychology (research-backed frameworks on human judgment and behavior, not prescriptive self-help).
+     6. **Negotiation & Persuasion** — Negotiation, dealmaking, persuasion, and high-stakes communication.
+   - Draw books from these curated pools (and vary sources across runs):
+     - **Financial Times Business Book of the Year** (winners and shortlists)
+     - **The Economist Books of the Year** (nonfiction across business, economics, technology, politics, history, and science)
+     - **The New York Times** (**10 Best Books of the Year — Nonfiction** and **Notable Books — Nonfiction**)
+     - *(For narrower buckets like Negotiation & Persuasion where annual award lists have fewer titles, research-backed or canonical classics are also eligible.)*
 
 2. **Drafting the Summary (500–800 words; hard cap 1,000 words)**
    - Pick 1 compelling unseen idea for today.
@@ -24,4 +35,4 @@ Prepare today's morning book-idea digest (< 1,000 words) and save it to `posts.j
    - Spin up a subagent to critically fact-check every factual claim, date, figure (including chart numbers/sources), book attribution, and exact quote wording via web search. Fix any inaccuracies before saving.
 
 5. **Save**
-   - Update `posts.json`: set `updated_at` to today (`YYYY-MM-DD`), remove any fulfilled item from `queue`, and append the new post (`id`: `YYYY-MM-DD-<short-slug>`, `date`, `title`, `book`, `author`, `award` — FT award if applicable or `"Reader Pick · <Year>"` for queued non-FT books, `tags` as `#lowercase-slug`, `core_idea`, optional `chart`, `example`, `argument_for`, `argument_against`, `quote`, `quote_source`, `fact_checked: true`).
+   - Update `posts.json`: set `updated_at` to today (`YYYY-MM-DD`), remove any fulfilled item from `queue`, and append the new post (`id`: `YYYY-MM-DD-<short-slug>`, `date`, `title`, `book`, `author`, `award` — e.g. `"FT <Year> Winner"`, `"FT <Year> Shortlist"`, `"Economist <Year> Book of the Year"`, `"NYT <Year> Best Book"`, `"NYT <Year> Notable Book"`, or `"Reader Pick · <Year>"` for queued / non-list classics, `tags` as `#lowercase-slug`, `core_idea`, optional `chart`, `example`, `argument_for`, `argument_against`, `quote`, `quote_source`, `fact_checked: true`).
