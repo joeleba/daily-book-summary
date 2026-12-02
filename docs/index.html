@@ -757,17 +757,17 @@
         <div class="flex items-center gap-2 flex-wrap" style="margin-bottom: 5px;">
           <span class="econ-brand-pill">Reading Brief</span>
           <div class="stat-strip" aria-label="Reading log counts">
-            <span class="stat-item">Posts <strong id="hdrPostsCount">11</strong></span>
+            <span class="stat-item">Posts <strong id="hdrPostsCount">12</strong></span>
             <span class="muted-text">·</span>
-            <span class="stat-item">Books <strong>11</strong></span>
+            <span class="stat-item">Books <strong>12</strong></span>
             <span class="muted-text">·</span>
-            <span class="stat-item">Tags <strong>37</strong></span>
+            <span class="stat-item">Tags <strong>40</strong></span>
 
           </div>
         </div>
         <h1 class="masthead-title">Daily Book Ideas</h1>
         <div style="font-size: 12.5px; margin-top: 3px;" class="muted-text">
-          One distilled book idea every day · updated <code>2026-12-01</code>
+          One distilled book idea every day · updated <code>2026-12-02</code>
         </div>
       </div>
       <div class="flex items-center gap-2 flex-wrap">
@@ -801,7 +801,7 @@
         <button type="button" class="action-btn" onclick="expandCollapseAll(false)">Collapse All</button>
         <button type="button" class="action-btn" onclick="resetFilters()">Reset</button>
       </div>
-      <div id="visibleCountLabel" class="muted-text" style="font-size: 12px;">Showing 11 of 11</div>
+      <div id="visibleCountLabel" class="muted-text" style="font-size: 12px;">Showing 12 of 12</div>
     </div>
 
     <!-- Hashtag Filter Bar (collapsible on mobile) -->
@@ -810,19 +810,19 @@
         <span class="flex items-center gap-2">
           <span>Filter by tag</span>
           <span id="tagToggleActive" class="tag-toggle-active">#all</span>
-          <span class="pill-count">37</span>
+          <span class="pill-count">40</span>
         </span>
         <span class="tag-toggle-chevron" aria-hidden="true">▾</span>
       </button>
       <div id="tagFilterBar" class="tag-filter-bar" role="group" aria-label="Filter by hashtag">
         <button type="button" class="tag-pill active" data-tag="all" onclick="setTagFilter('all')">
-          #all <span class="pill-count">11</span>
+          #all <span class="pill-count">12</span>
         </button>
       <button type="button" class="tag-pill" data-tag="#geopolitics" onclick="setTagFilter(this.getAttribute('data-tag'))">#geopolitics <span class="pill-count">5</span></button>
       <button type="button" class="tag-pill" data-tag="#macroeconomics" onclick="setTagFilter(this.getAttribute('data-tag'))">#macroeconomics <span class="pill-count">5</span></button>
+      <button type="button" class="tag-pill" data-tag="#leadership" onclick="setTagFilter(this.getAttribute('data-tag'))">#leadership <span class="pill-count">4</span></button>
       <button type="button" class="tag-pill" data-tag="#reader-pick" onclick="setTagFilter(this.getAttribute('data-tag'))">#reader-pick <span class="pill-count">4</span></button>
-      <button type="button" class="tag-pill" data-tag="#leadership" onclick="setTagFilter(this.getAttribute('data-tag'))">#leadership <span class="pill-count">3</span></button>
-      <button type="button" class="tag-pill" data-tag="#strategy" onclick="setTagFilter(this.getAttribute('data-tag'))">#strategy <span class="pill-count">3</span></button>
+      <button type="button" class="tag-pill" data-tag="#strategy" onclick="setTagFilter(this.getAttribute('data-tag'))">#strategy <span class="pill-count">4</span></button>
       <button type="button" class="tag-pill" data-tag="#communication" onclick="setTagFilter(this.getAttribute('data-tag'))">#communication <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#economic-history" onclick="setTagFilter(this.getAttribute('data-tag'))">#economic-history <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#innovation" onclick="setTagFilter(this.getAttribute('data-tag'))">#innovation <span class="pill-count">2</span></button>
@@ -831,8 +831,11 @@
       <button type="button" class="tag-pill" data-tag="#business-strategy" onclick="setTagFilter(this.getAttribute('data-tag'))">#business-strategy <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#cognitive-bias" onclick="setTagFilter(this.getAttribute('data-tag'))">#cognitive-bias <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#commodities" onclick="setTagFilter(this.getAttribute('data-tag'))">#commodities <span class="pill-count">1</span></button>
+      <button type="button" class="tag-pill" data-tag="#corporate-strategy" onclick="setTagFilter(this.getAttribute('data-tag'))">#corporate-strategy <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#debt-cycles" onclick="setTagFilter(this.getAttribute('data-tag'))">#debt-cycles <span class="pill-count">1</span></button>
+      <button type="button" class="tag-pill" data-tag="#decision-making" onclick="setTagFilter(this.getAttribute('data-tag'))">#decision-making <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#decision-science" onclick="setTagFilter(this.getAttribute('data-tag'))">#decision-science <span class="pill-count">1</span></button>
+      <button type="button" class="tag-pill" data-tag="#ft-2011-shortlist" onclick="setTagFilter(this.getAttribute('data-tag'))">#ft-2011-shortlist <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#ft-2012-shortlist" onclick="setTagFilter(this.getAttribute('data-tag'))">#ft-2012-shortlist <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#ft-2019-shortlist" onclick="setTagFilter(this.getAttribute('data-tag'))">#ft-2019-shortlist <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#ft-2021-shortlist" onclick="setTagFilter(this.getAttribute('data-tag'))">#ft-2021-shortlist <span class="pill-count">1</span></button>
@@ -860,6 +863,90 @@
 
     <!-- Posts Feed -->
     <main id="postsContainer" class="grid-1">
+      <article id="post-2026-12-02-good-strategy-kernel" class="wiki-card post-card" data-post-id="2026-12-02-good-strategy-kernel" data-tags="#strategy,#corporate-strategy,#leadership,#decision-making,#ft-2011-shortlist" data-book="Good Strategy Bad Strategy: The Difference and Why It Matters" data-search="2026-12-02 most corporate &#x27;strategy&#x27; is just ambition dressed up in fluff good strategy bad strategy: the difference and why it matters richard p. rumelt ft 2011 shortlist #strategy #corporate-strategy #leadership #decision-making #ft-2011-shortlist walk into almost any corporate offsite and you will hear &quot;strategy&quot; used to mean ambition—&quot;grow revenue 20%,&quot; &quot;delight customers,&quot; or &quot;be the industry leader.&quot; in good strategy bad strategy, ucla anderson strategy professor richard rumelt argues that most corporate plans aren&#x27;t merely weak strategies; they are bad strategy—the active avoidance of hard choices, disguised as financial goals, buzzword-heavy &quot;fluff,&quot; or sprawling wish lists that try to please every department at once.
+
+real strategy is not a statement of desire; it is a response to a specific obstacle. rumelt argues that every good strategy—whether in business or warfare—rests on a simple three-part structure he calls the kernel:
+
+- **diagnosis:** a plain-english explanation that simplifies messy reality by naming the single most critical challenge or bottleneck blocking progress.
+- **guiding policy:** an overall approach chosen to overcome that obstacle—acting like guardrails that channel effort and explicitly rule out distractions without dictating every detail.
+- **coherent actions:** a tightly coordinated set of steps, policies, and resource commitments that reinforce one another rather than pulling in opposite directions. in chapter 1 (&quot;good strategy is unexpected&quot;), rumelt anchors this contrast in steve jobs&#x27;s september 1997 return to apple—a company then roughly two months from bankruptcy. rather than unveiling an inspiring vision to crush microsoft and intel&#x27;s &quot;wintel&quot; monopoly, jobs started with a brutal diagnosis: apple was a bleeding niche player drowning in bloated product lines and unwinnable battles.
+
+his guiding policy was ruthless subtraction—shrinking apple back to a survivable core—backed by coherent actions. jobs slashed apple&#x27;s sprawling lineup of fifteen desktop computer models down to one, killed off printers and extraneous peripherals, streamlined distribution, and persuaded microsoft to invest $150 million in apple (leveraging bill gates&#x27;s antitrust concerns with the u.s. department of justice).
+
+by the summer of 1998, apple had stabilized, yet still held less than 4% of the pc market. rumelt personally asked jobs what his long-term strategy was, given wintel&#x27;s seemingly unbreakable network effects. jobs didn&#x27;t boast about conquering pcs; he smiled and replied, &quot;i am going to wait for the next big thing.&quot; by refusing to burn capital on an unwinnable front, apple kept its powder dry for the ipod, itunes, and the iphone. separating real strategy from goal-setting exposes why so many smart organizations spin their wheels. setting a target like &quot;double enterprise sales&quot; tells teams what leaders want, not how to overcome the competitor, distribution bottleneck, or cost structure standing in the way. worse, when executives dodge tough trade-offs to keep every vp happy, resources get peanut-buttered across competing initiatives that cancel one another out.
+
+the kernel forces intellectual honesty. a sharp diagnosis makes hidden assumptions falsifiable, a clear guiding policy gives frontline teams permission to say &quot;no&quot; to shiny distractions, and coherent actions turn scarce resources into concentrated leverage. in competitive markets, saying what you will not do is often where strategic power begins. the sharpest pushback—associated with management theorist henry mintzberg&#x27;s work on &quot;emergent strategy&quot; and echoed across silicon valley—is that rumelt&#x27;s kernel leans too heavily on top-down design. in fast-shifting or nascent markets, nobody can write a neat upfront diagnosis of a landscape that hasn&#x27;t formed yet; locking an organization into one guiding policy too early can choke off bottom-up experiments that stumble onto the real breakthrough.
+
+rumelt anticipates this objection directly. in high-uncertainty environments, he recommends setting proximate objectives—achievable near-term milestones rather than rigid multi-year master plans—and in chapter 16 (&quot;the science of strategy&quot;) explicitly frames strategy as a scientific hypothesis to be tested against market feedback and revised when anomalies surface.
+
+that rebuttal saves the kernel from rigidity in theory, yet two practical limits remain. first, diagnosing the true crux is far easier in hindsight: jobs&#x27;s 1998 &quot;wait for the next big thing&quot; looks visionary because the ipod and iphone eventually landed, whereas countless firms that &quot;waited&quot; quietly faded away. second, inside large, political organizations, bad strategy rarely stems from ignorance of the kernel—it persists because real coherence creates internal losers who resist being cut. a good strategy does more than urge us forward toward a goal or vision. a good strategy honestly acknowledges the challenges being faced and provides an approach to overcoming them.">
+        <div class="flex items-start justify-between gap-3 post-header" tabindex="0" role="button" aria-expanded="true" aria-controls="body-2026-12-02-good-strategy-kernel" onclick="togglePost(this.closest('.post-card').getAttribute('data-post-id'))" onkeydown="handlePostKeydown(event, this.closest('.post-card').getAttribute('data-post-id'))">
+          <div class="min-w-0 flex-1">
+            <div class="kicker-line">STRATEGY · FT 2011 SHORTLIST</div>
+            <div class="flex items-center gap-2">
+              <span id="arrow-2026-12-02-good-strategy-kernel" class="chevron-wrap open">
+                <svg class="chevron-svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"></path>
+                </svg>
+              </span>
+              <h2 class="post-title">Most corporate &#x27;strategy&#x27; is just ambition dressed up in fluff</h2>
+            </div>
+            <div class="post-subline muted-text">
+              <span><strong>Good Strategy Bad Strategy: The Difference and Why It Matters</strong> · Richard P. Rumelt</span>
+            </div>
+            <div class="flex items-center gap-1-5 flex-wrap post-tags-row" onclick="event.stopPropagation()">
+              <button type="button" class="category-tag" data-tag="#strategy" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #strategy">#strategy</button> <button type="button" class="category-tag" data-tag="#corporate-strategy" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #corporate-strategy">#corporate-strategy</button> <button type="button" class="category-tag" data-tag="#leadership" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #leadership">#leadership</button> <button type="button" class="category-tag" data-tag="#decision-making" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #decision-making">#decision-making</button> <button type="button" class="category-tag" data-tag="#ft-2011-shortlist" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #ft-2011-shortlist">#ft-2011-shortlist</button>
+            </div>
+          </div>
+          <div class="muted-text shrink-0 post-meta-right" onclick="event.stopPropagation()">
+            <div class="flex items-center justify-end gap-1">
+              <span class="font-mono">2026-12-02</span>
+              <a class="more-pill" href="entries/2026-12-02-good-strategy-kernel.html" title="Open standalone entry page">Entry ↗</a>
+              <button type="button" class="more-pill" onclick="copyPostHashLink(this.closest('.post-card').getAttribute('data-post-id'), event)" title="Copy deep link (#post=2026-12-02-good-strategy-kernel)">#</button>
+            </div>
+            <div class="post-word-count">688 words</div>
+          </div>
+        </div>
+        <div id="body-2026-12-02-good-strategy-kernel" class="markdown-body post-body">
+          <div class="idea-section">
+            <h4 class="md-h2">Core Idea</h4>
+            <p class="md-p">Walk into almost any corporate offsite and you will hear &quot;strategy&quot; used to mean ambition—&quot;grow revenue 20%,&quot; &quot;delight customers,&quot; or &quot;be the industry leader.&quot; In Good Strategy Bad Strategy, UCLA Anderson strategy professor Richard Rumelt argues that most corporate plans aren&#x27;t merely weak strategies; they are bad strategy—the active avoidance of hard choices, disguised as financial goals, buzzword-heavy &quot;fluff,&quot; or sprawling wish lists that try to please every department at once.</p>
+<p class="md-p">Real strategy is not a statement of desire; it is a response to a specific obstacle. Rumelt argues that every good strategy—whether in business or warfare—rests on a simple three-part structure he calls the kernel:</p>
+<ul class="md-ul">
+              <li><strong>Diagnosis:</strong> A plain-English explanation that simplifies messy reality by naming the single most critical challenge or bottleneck blocking progress.</li>
+              <li><strong>Guiding policy:</strong> An overall approach chosen to overcome that obstacle—acting like guardrails that channel effort and explicitly rule out distractions without dictating every detail.</li>
+              <li><strong>Coherent actions:</strong> A tightly coordinated set of steps, policies, and resource commitments that reinforce one another rather than pulling in opposite directions.</li>
+            </ul>
+          </div>
+
+          <div class="idea-section">
+            <h4 class="md-h2">Example from the Book</h4>
+            <p class="md-p">In Chapter 1 (&quot;Good Strategy Is Unexpected&quot;), Rumelt anchors this contrast in Steve Jobs&#x27;s September 1997 return to Apple—a company then roughly two months from bankruptcy. Rather than unveiling an inspiring vision to crush Microsoft and Intel&#x27;s &quot;Wintel&quot; monopoly, Jobs started with a brutal diagnosis: Apple was a bleeding niche player drowning in bloated product lines and unwinnable battles.</p>
+<p class="md-p">His guiding policy was ruthless subtraction—shrinking Apple back to a survivable core—backed by coherent actions. Jobs slashed Apple&#x27;s sprawling lineup of fifteen desktop computer models down to one, killed off printers and extraneous peripherals, streamlined distribution, and persuaded Microsoft to invest $150 million in Apple (leveraging Bill Gates&#x27;s antitrust concerns with the U.S. Department of Justice).</p>
+<p class="md-p">By the summer of 1998, Apple had stabilized, yet still held less than 4% of the PC market. Rumelt personally asked Jobs what his long-term strategy was, given Wintel&#x27;s seemingly unbreakable network effects. Jobs didn&#x27;t boast about conquering PCs; he smiled and replied, &quot;I am going to wait for the next big thing.&quot; By refusing to burn capital on an unwinnable front, Apple kept its powder dry for the iPod, iTunes, and the iPhone.</p>
+          </div>
+          <div class="idea-grid">
+            <div class="idea-box idea-box-for">
+              <h4 class="md-h2">Argue For</h4>
+              <p class="md-p">Separating real strategy from goal-setting exposes why so many smart organizations spin their wheels. Setting a target like &quot;double enterprise sales&quot; tells teams what leaders want, not how to overcome the competitor, distribution bottleneck, or cost structure standing in the way. Worse, when executives dodge tough trade-offs to keep every VP happy, resources get peanut-buttered across competing initiatives that cancel one another out.</p>
+<p class="md-p">The kernel forces intellectual honesty. A sharp diagnosis makes hidden assumptions falsifiable, a clear guiding policy gives frontline teams permission to say &quot;no&quot; to shiny distractions, and coherent actions turn scarce resources into concentrated leverage. In competitive markets, saying what you will not do is often where strategic power begins.</p>
+            </div>
+            <div class="idea-box idea-box-against">
+              <h4 class="md-h2">Argue Against</h4>
+              <p class="md-p">The sharpest pushback—associated with management theorist Henry Mintzberg&#x27;s work on &quot;emergent strategy&quot; and echoed across Silicon Valley—is that Rumelt&#x27;s kernel leans too heavily on top-down design. In fast-shifting or nascent markets, nobody can write a neat upfront diagnosis of a landscape that hasn&#x27;t formed yet; locking an organization into one guiding policy too early can choke off bottom-up experiments that stumble onto the real breakthrough.</p>
+<p class="md-p">Rumelt anticipates this objection directly. In high-uncertainty environments, he recommends setting proximate objectives—achievable near-term milestones rather than rigid multi-year master plans—and in Chapter 16 (&quot;The Science of Strategy&quot;) explicitly frames strategy as a scientific hypothesis to be tested against market feedback and revised when anomalies surface.</p>
+<p class="md-p">That rebuttal saves the kernel from rigidity in theory, yet two practical limits remain. First, diagnosing the true crux is far easier in hindsight: Jobs&#x27;s 1998 &quot;wait for the next big thing&quot; looks visionary because the iPod and iPhone eventually landed, whereas countless firms that &quot;waited&quot; quietly faded away. Second, inside large, political organizations, bad strategy rarely stems from ignorance of the kernel—it persists because real coherence creates internal losers who resist being cut.</p>
+            </div>
+          </div>
+          <blockquote class="quote-block">
+            <p>“A good strategy does more than urge us forward toward a goal or vision. A good strategy honestly acknowledges the challenges being faced and provides an approach to overcoming them.”</p>
+            <footer>— Richard P. Rumelt, Good Strategy Bad Strategy (2011), Introduction</footer>
+          </blockquote>
+          <div class="post-footer flex items-center justify-end gap-2 muted-text">
+            <span class="font-mono" style="font-size: 11px;">#2026-12-02-good-strategy-kernel</span>
+          </div>
+        </div>
+      </article>
       <article id="post-2026-12-01-right-kind-of-wrong" class="wiki-card post-card" data-post-id="2026-12-01-right-kind-of-wrong" data-tags="#leadership,#org-design,#psychological-safety,#innovation,#ft-2023-winner" data-book="Right Kind of Wrong: The Science of Failing Well" data-search="2026-12-01 stop celebrating all failure—separate basic errors from intelligent bets right kind of wrong: the science of failing well amy c. edmondson ft 2023 winner #leadership #org-design #psychological-safety #innovation #ft-2023-winner silicon valley&#x27;s &quot;fail fast, fail often&quot; mantra sounds bold at a tech conference—until a surgeon skips a checklist or a bank wires $900 million by accident. in right kind of wrong, harvard business school professor amy c. edmondson argues that both corporate extremes—zero-tolerance perfectionism and indiscriminate failure worship—make the same mistake: lumping wildly different setbacks into one bucket.
 
 to fail well, leaders must first separate three distinct failure archetypes:
@@ -882,11 +969,11 @@ separating process quality from outcome also matches how frontier r&amp;d actual
 edmondson directly anticipates this objection across her work—developing the distinction in the fearless organization and reinforcing it in right kind of wrong. psychological safety and high accountability, she argues, are independent axes, not opposites: high safety with low standards breeds a complacent &quot;comfort zone,&quot; whereas high safety with high standards creates the &quot;learning zone,&quot; where leaders welcome intelligent bets yet hold teams strictly accountable for preventable basic errors.
 
 that line is crisp on paper, yet far messier in practice. in real time, the boundary between a &quot;thoughtful hypothesis&quot; and a &quot;preventable oversight&quot; is often blurry and fiercely contested once a bet blows up. moreover, as edmondson herself cautions, pro-failure slogans and rituals easily turn performative unless leaders back them with real trust—and actually reward people who surface bad news at promotion time, not just on stage. the failure craze—the &#x27;fail fast, fail often&#x27; culture that wants us to embrace failure seemingly indiscriminately—takes inspiration from the intelligent failures inherent to innovation but risks glossing over the vast and varied failure landscape, which also includes basic and complex failure.">
-        <div class="flex items-start justify-between gap-3 post-header" tabindex="0" role="button" aria-expanded="true" aria-controls="body-2026-12-01-right-kind-of-wrong" onclick="togglePost(this.closest('.post-card').getAttribute('data-post-id'))" onkeydown="handlePostKeydown(event, this.closest('.post-card').getAttribute('data-post-id'))">
+        <div class="flex items-start justify-between gap-3 post-header" tabindex="0" role="button" aria-expanded="false" aria-controls="body-2026-12-01-right-kind-of-wrong" onclick="togglePost(this.closest('.post-card').getAttribute('data-post-id'))" onkeydown="handlePostKeydown(event, this.closest('.post-card').getAttribute('data-post-id'))">
           <div class="min-w-0 flex-1">
             <div class="kicker-line">LEADERSHIP · FT 2023 WINNER</div>
             <div class="flex items-center gap-2">
-              <span id="arrow-2026-12-01-right-kind-of-wrong" class="chevron-wrap open">
+              <span id="arrow-2026-12-01-right-kind-of-wrong" class="chevron-wrap">
                 <svg class="chevron-svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
                   <path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"></path>
                 </svg>
@@ -909,7 +996,7 @@ that line is crisp on paper, yet far messier in practice. in real time, the boun
             <div class="post-word-count">656 words</div>
           </div>
         </div>
-        <div id="body-2026-12-01-right-kind-of-wrong" class="markdown-body post-body">
+        <div id="body-2026-12-01-right-kind-of-wrong" class="hidden markdown-body post-body">
           <div class="idea-section">
             <h4 class="md-h2">Core Idea</h4>
             <p class="md-p">Silicon Valley&#x27;s &quot;fail fast, fail often&quot; mantra sounds bold at a tech conference—until a surgeon skips a checklist or a bank wires $900 million by accident. In Right Kind of Wrong, Harvard Business School professor Amy C. Edmondson argues that both corporate extremes—zero-tolerance perfectionism and indiscriminate failure worship—make the same mistake: lumping wildly different setbacks into one bucket.</p>
