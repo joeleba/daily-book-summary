@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "queue": [],
   "posts": [
     {
@@ -440,6 +440,58 @@
       "argument_against": "The sharpest pushback—associated with management theorist Henry Mintzberg's work on \"emergent strategy\" and echoed across Silicon Valley—is that Rumelt's kernel leans too heavily on top-down design. In fast-shifting or nascent markets, nobody can write a neat upfront diagnosis of a landscape that hasn't formed yet; locking an organization into one guiding policy too early can choke off bottom-up experiments that stumble onto the real breakthrough.\n\nRumelt anticipates this objection directly. In high-uncertainty environments, he recommends setting proximate objectives—achievable near-term milestones rather than rigid multi-year master plans—and in Chapter 16 (\"The Science of Strategy\") explicitly frames strategy as a scientific hypothesis to be tested against market feedback and revised when anomalies surface.\n\nThat rebuttal saves the kernel from rigidity in theory, yet two practical limits remain. First, diagnosing the true crux is far easier in hindsight: Jobs's 1998 \"wait for the next big thing\" looks visionary because the iPod and iPhone eventually landed, whereas countless firms that \"waited\" quietly faded away. Second, inside large, political organizations, bad strategy rarely stems from ignorance of the kernel—it persists because real coherence creates internal losers who resist being cut.",
       "quote": "A good strategy does more than urge us forward toward a goal or vision. A good strategy honestly acknowledges the challenges being faced and provides an approach to overcoming them.",
       "quote_source": "Richard P. Rumelt, Good Strategy Bad Strategy (2011), Introduction",
+      "fact_checked": true
+    },
+    {
+      "id": "2026-12-03-jagged-technological-frontier",
+      "date": "2026-12-03",
+      "title": "AI's 'jagged frontier' rewards explorers—and traps autopilot users",
+      "book": "Co-Intelligence: Living and Working with AI",
+      "author": "Ethan Mollick",
+      "award": "Economist 2024 Book of the Year",
+      "tags": [
+        "#ai",
+        "#future-of-work",
+        "#productivity",
+        "#tech-strategy",
+        "#economist-2024"
+      ],
+      "core_idea": "Most dinner-table debates about AI split into two camps: evangelists predicting mass white-collar obsolescence next quarter, and skeptics pointing to a goofy hallucination as proof the technology is overhyped. Both sides assume AI improves like traditional software—climbing a smooth, predictable ladder from easy tasks to hard ones.\n\nIn Co-Intelligence, Wharton professor Ethan Mollick argues that generative AI has a far weirder shape: a \"jagged technological frontier.\" Picture an invisible, wildly uneven fortress wall. Tasks sitting inside the wall—drafting a strategy memo, brainstorming product concepts, writing code—are suddenly effortless. Yet tasks sitting right next door that look equally simple to a human—reconciling spreadsheet numbers with nuanced executive interviews—can fall outside the wall, where AI fails quietly and confidently.\n\nBecause no instruction manual maps that boundary, workers must discover it through hands-on experimentation and choose how to collaborate across it. Mollick highlights two distinct workstyles:\n\n- **Centaurs:** Divide labor cleanly between human and machine—handing discrete tasks inside the frontier to AI while keeping judgment-heavy steps strictly human.\n- **Cyborgs:** Blend human and AI effort continuously within the same task, iterating back and forth so machine speed and human judgment stay intertwined.",
+      "chart": {
+        "type": "hbar",
+        "title": "Trusting AI outside its frontier backfires",
+        "subtitle": "Share of BCG consultants solving the outside-the-frontier case correctly (%)",
+        "unit": "%",
+        "max": 100,
+        "ticks": [
+          0,
+          25,
+          50,
+          75,
+          100
+        ],
+        "bars": [
+          {
+            "label": "Control group (no AI)",
+            "value": 84.5,
+            "benchmark": true
+          },
+          {
+            "label": "GPT-4 only",
+            "value": 70.6
+          },
+          {
+            "label": "GPT-4 + prompt overview",
+            "value": 60
+          }
+        ],
+        "source": "Ethan Mollick, Co-Intelligence (Apr 2024); Dell'Acqua et al. (Sep 2023)"
+      },
+      "example": "In Chapter 6 (\"AI as a Coworker\"), Mollick anchors the jagged frontier in a 2023 field experiment he co-authored with researchers from Harvard Business School, MIT Sloan, Wharton, Warwick Business School, and the BCG Henderson Institute across 758 Boston Consulting Group (BCG) consultants.\n\nOn 18 realistic consulting tasks sitting inside GPT-4's frontier—such as inventing and pitching new products for a fictional footwear company—consultants given AI completed 12.2% more tasks, worked 25.1% faster, and produced work rated over 40% higher in quality than unassisted peers. Remarkably, AI acted as a skill equalizer: bottom-half performers improved by 43%, compared with 17% for top performers.\n\nThen the researchers flipped the script with a single complex business case intentionally placed outside GPT-4's frontier: advising a CEO on which brand to grow by synthesizing financial spreadsheet data with qualitative interviews from company insiders. Without AI, 84.5% of consultants nailed the right answer. Consultants using GPT-4 dropped by an average of 19 percentage points—scoring 70.6% with GPT-4 alone and just 60% when also given a prompt-engineering overview—as polished, confident prose lulled smart professionals into \"falling asleep at the wheel.\"",
+      "argument_for": "The jagged frontier explains why top-down corporate AI rollouts so often stall. When a technology's strengths and blind spots defy human intuition—and shift every few months—headquarters cannot write a static policy manual declaring which workflows belong to machines.\n\nInstead, organizations win by pushing experimentation to the front lines (Mollick's first rule: \"Always invite AI to the table\") and bringing \"secret cyborgs\"—employees already using AI quietly at their desks—into the open to share what actually works. Across consulting, software, and customer-support studies cited in the book, lifting the floor for less-experienced workers delivers immediate, measurable gains. Equally important, treating AI as a co-intelligence rather than a search engine trains teams to build intuition for where the wall juts out—before a costly mistake exposes it.",
+      "argument_against": "Two sharp objections challenge Mollick's optimistic playbook. First, even inside the frontier, AI creates hidden collective costs: in the BCG experiment, AI-assisted consultants showed a 41% drop in collective idea diversity compared with unassisted peers, raising the risk that firms trade genuine originality for polished sameness. Second, over-reliance can hollow out the apprenticeship pipeline—if junior analysts delegate drafting and synthesis to AI, they may never build the judgment needed to spot when a model goes off the rails.\n\nMollick anticipates both traps directly in Co-Intelligence. He warns repeatedly against cognitive autopilot, anchors his second rule in staying the \"human in the loop,\" and argues that AI can serve as a Socratic tutor rather than a crutch if workflows are redesigned intentionally.\n\nThat rebuttal holds up best for experienced professionals who already possess domain taste. For overstretched managers and early-career workers under deadline pressure, however, the daily friction of double-checking fluent, confident AI output makes \"staying in the loop\" far harder in practice than in principle—especially as the frontier keeps moving faster than workplace training can keep up.",
+      "quote": "You should try inviting AI to help you in everything you do, barring legal or ethical barriers. As you experiment, you may find that AI help can be satisfying, or frustrating, or useless, or unnerving. But you aren't just doing this for help alone; familiarizing yourself with AI's capabilities allows you to better understand how it can assist you—or threaten you and your job.",
+      "quote_source": "Ethan Mollick, Co-Intelligence (2024), Chapter 3",
       "fact_checked": true
     }
   ]
