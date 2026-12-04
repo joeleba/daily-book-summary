@@ -757,17 +757,17 @@
         <div class="flex items-center gap-2 flex-wrap" style="margin-bottom: 5px;">
           <span class="econ-brand-pill">Reading Brief</span>
           <div class="stat-strip" aria-label="Reading log counts">
-            <span class="stat-item">Posts <strong id="hdrPostsCount">13</strong></span>
+            <span class="stat-item">Posts <strong id="hdrPostsCount">14</strong></span>
             <span class="muted-text">·</span>
-            <span class="stat-item">Books <strong>13</strong></span>
+            <span class="stat-item">Books <strong>14</strong></span>
             <span class="muted-text">·</span>
-            <span class="stat-item">Tags <strong>45</strong></span>
+            <span class="stat-item">Tags <strong>49</strong></span>
 
           </div>
         </div>
         <h1 class="masthead-title">Daily Book Ideas</h1>
         <div style="font-size: 12.5px; margin-top: 3px;" class="muted-text">
-          One distilled book idea every day · updated <code>2026-12-03</code>
+          One distilled book idea every day · updated <code>2026-12-04</code>
         </div>
       </div>
       <div class="flex items-center gap-2 flex-wrap">
@@ -801,7 +801,7 @@
         <button type="button" class="action-btn" onclick="expandCollapseAll(false)">Collapse All</button>
         <button type="button" class="action-btn" onclick="resetFilters()">Reset</button>
       </div>
-      <div id="visibleCountLabel" class="muted-text" style="font-size: 12px;">Showing 13 of 13</div>
+      <div id="visibleCountLabel" class="muted-text" style="font-size: 12px;">Showing 14 of 14</div>
     </div>
 
     <!-- Hashtag Filter Bar (collapsible on mobile) -->
@@ -810,16 +810,16 @@
         <span class="flex items-center gap-2">
           <span>Filter by tag</span>
           <span id="tagToggleActive" class="tag-toggle-active">#all</span>
-          <span class="pill-count">45</span>
+          <span class="pill-count">49</span>
         </span>
         <span class="tag-toggle-chevron" aria-hidden="true">▾</span>
       </button>
       <div id="tagFilterBar" class="tag-filter-bar" role="group" aria-label="Filter by hashtag">
         <button type="button" class="tag-pill active" data-tag="all" onclick="setTagFilter('all')">
-          #all <span class="pill-count">13</span>
+          #all <span class="pill-count">14</span>
         </button>
+      <button type="button" class="tag-pill" data-tag="#macroeconomics" onclick="setTagFilter(this.getAttribute('data-tag'))">#macroeconomics <span class="pill-count">6</span></button>
       <button type="button" class="tag-pill" data-tag="#geopolitics" onclick="setTagFilter(this.getAttribute('data-tag'))">#geopolitics <span class="pill-count">5</span></button>
-      <button type="button" class="tag-pill" data-tag="#macroeconomics" onclick="setTagFilter(this.getAttribute('data-tag'))">#macroeconomics <span class="pill-count">5</span></button>
       <button type="button" class="tag-pill" data-tag="#leadership" onclick="setTagFilter(this.getAttribute('data-tag'))">#leadership <span class="pill-count">4</span></button>
       <button type="button" class="tag-pill" data-tag="#reader-pick" onclick="setTagFilter(this.getAttribute('data-tag'))">#reader-pick <span class="pill-count">4</span></button>
       <button type="button" class="tag-pill" data-tag="#strategy" onclick="setTagFilter(this.getAttribute('data-tag'))">#strategy <span class="pill-count">4</span></button>
@@ -830,13 +830,16 @@
       <button type="button" class="tag-pill" data-tag="#arbitrage" onclick="setTagFilter(this.getAttribute('data-tag'))">#arbitrage <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#behavioral-psychology" onclick="setTagFilter(this.getAttribute('data-tag'))">#behavioral-psychology <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#business-strategy" onclick="setTagFilter(this.getAttribute('data-tag'))">#business-strategy <span class="pill-count">1</span></button>
+      <button type="button" class="tag-pill" data-tag="#central-banks" onclick="setTagFilter(this.getAttribute('data-tag'))">#central-banks <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#cognitive-bias" onclick="setTagFilter(this.getAttribute('data-tag'))">#cognitive-bias <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#commodities" onclick="setTagFilter(this.getAttribute('data-tag'))">#commodities <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#corporate-strategy" onclick="setTagFilter(this.getAttribute('data-tag'))">#corporate-strategy <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#debt-cycles" onclick="setTagFilter(this.getAttribute('data-tag'))">#debt-cycles <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#decision-making" onclick="setTagFilter(this.getAttribute('data-tag'))">#decision-making <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#decision-science" onclick="setTagFilter(this.getAttribute('data-tag'))">#decision-science <span class="pill-count">1</span></button>
+      <button type="button" class="tag-pill" data-tag="#dollar-system" onclick="setTagFilter(this.getAttribute('data-tag'))">#dollar-system <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#economist-2024" onclick="setTagFilter(this.getAttribute('data-tag'))">#economist-2024 <span class="pill-count">1</span></button>
+      <button type="button" class="tag-pill" data-tag="#financial-crises" onclick="setTagFilter(this.getAttribute('data-tag'))">#financial-crises <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#ft-2011-shortlist" onclick="setTagFilter(this.getAttribute('data-tag'))">#ft-2011-shortlist <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#ft-2012-shortlist" onclick="setTagFilter(this.getAttribute('data-tag'))">#ft-2012-shortlist <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#ft-2019-shortlist" onclick="setTagFilter(this.getAttribute('data-tag'))">#ft-2019-shortlist <span class="pill-count">1</span></button>
@@ -852,6 +855,7 @@
       <button type="button" class="tag-pill" data-tag="#modularity" onclick="setTagFilter(this.getAttribute('data-tag'))">#modularity <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#monetary-policy" onclick="setTagFilter(this.getAttribute('data-tag'))">#monetary-policy <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#negotiation" onclick="setTagFilter(this.getAttribute('data-tag'))">#negotiation <span class="pill-count">1</span></button>
+      <button type="button" class="tag-pill" data-tag="#nyt-2018-notable" onclick="setTagFilter(this.getAttribute('data-tag'))">#nyt-2018-notable <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#org-design" onclick="setTagFilter(this.getAttribute('data-tag'))">#org-design <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#problem-solving" onclick="setTagFilter(this.getAttribute('data-tag'))">#problem-solving <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#productivity" onclick="setTagFilter(this.getAttribute('data-tag'))">#productivity <span class="pill-count">1</span></button>
@@ -868,6 +872,85 @@
 
     <!-- Posts Feed -->
     <main id="postsContainer" class="grid-1">
+      <article id="post-2026-12-04-interlocking-bank-balance-sheets" class="wiki-card post-card" data-post-id="2026-12-04-interlocking-bank-balance-sheets" data-tags="#macroeconomics,#financial-crises,#central-banks,#dollar-system,#nyt-2018-notable" data-book="Crashed: How a Decade of Financial Crises Changed the World" data-search="2026-12-04 global crises strike bank balance sheets, not national borders crashed: how a decade of financial crises changed the world adam tooze nyt 2018 notable book #macroeconomics #financial-crises #central-banks #dollar-system #nyt-2018-notable in late 2008, while congress agonized over a $700 billion rescue for wall street, the federal reserve quietly pumped more than half a trillion dollars overseas—chiefly to stabilize european banks—without a single congressional vote. in crashed, columbia university economic historian adam tooze argues that textbook macroeconomics misread 2008 because it watches the wrong map. building on then-bank for international settlements economist hyun song shin, tooze contrasts two ways of viewing the global economy—say, when tracking how a u.s. housing slump triggers a crisis in frankfurt or london:
+
+- **the &quot;island model&quot; (nation-to-nation):** treats countries as separate economic islands connected mainly by trade surpluses and deficits. looking at that map in 2007, europe looked balanced and safe, while asia&#x27;s trade surpluses looked like the main source of u.s. funding.
+- **the &quot;interlocking matrix&quot; (bank-to-bank):** maps gross cross-border balance sheets between giant private banks. looking at *that* map, european mega-banks had borrowed trillions in short-term u.s. wholesale dollars—largely from u.s. money market funds—to buy long-term u.s. mortgage securities.
+
+when u.s. housing soured, those overnight dollar loans vanished, triggering a transatlantic dollar run that neither european governments nor the european central bank could stop—because only the federal reserve can print dollars. in the weeks after lehman brothers collapsed in september 2008, short-term dollar funding markets froze solid. european mega-banks holding massive dollar-denominated mortgage portfolios funded by short-term dollar borrowing faced sudden insolvency—and if they dumped u.s. assets in a fire sale, wall street would collapse alongside them.
+
+on october 13–14, 2008, the federal reserve—working with the european central bank, bank of england, swiss national bank, and bank of japan—took an unprecedented step: it removed all caps on its emergency central bank liquidity swap lines, granting those core allies unlimited access to u.s. dollars in exchange for their own currencies as collateral. by late october, the network spanned 14 foreign central banks. outstanding swap drawings surged to a peak of $583 billion in december 2008—roughly a quarter of the fed&#x27;s entire balance sheet—with the ecb absorbing the single largest share. overnight, the fed had quietly turned foreign central banks into offshore conduits of the u.s. dollar system, acting as the world&#x27;s de facto lender of last resort. switching from the island model to the interlocking matrix explains why 2008 hit europe so violently—and why trade-balance indicators missed the fuse. before 2008, the eurozone ran a roughly balanced current account, yet its banks were far more exposed to u.s. subprime contagion than trade-surplus china, which held mostly safer u.s. treasuries and agency debt rather than leveraged private mortgage securities.
+
+the lens also explains why central bank swap lines have become the hidden plumbing of global finance. when covid-19 sparked another worldwide &quot;dash for cash&quot; in march 2020, the fed enhanced its standing swap lines and reactivated temporary lines within days, averting a 2008-style global banking freeze. for investors and policymakers, the rule is clear: in a dollarized world, watch gross bank funding mismatches, not just national trade balances. the sharpest pushback comes from both orthodox economists and democratic theorists: turning the fed into an uncapped global lender of last resort entrenches moral hazard and creates a glaring democratic deficit. if mega-banks expect unelected central bankers to flood offshore dollar markets in every panic, they have little incentive to curb cross-border leverage—while voters watch hundreds of billions flow to global finance without legislative consent.
+
+tooze confronts this political tension directly across crashed. he argues that the liquidity rescue was a harsh necessity to avert a 1930s-scale depression, yet agrees that saving global banks through technocratic backchannels—while later imposing painful austerity on ordinary citizens, especially in the eurozone—shattered public trust and fueled the populist wave of the 2010s.
+
+even so, critics note two limits. first, focusing on cross-border liquidity can understate domestic regulatory failures and underlying bank insolvency that liquidity alone could not cure. second, because the fed extended swap lines selectively—mostly to wealthy allies and systemically vital partners—global dollar plumbing remains an instrument of american geopolitical hierarchy rather than neutral global governance. as hyun song shin, chief economist at the bank for international settlements and one of the foremost thinkers of the new breed of &quot;macrofinance,&quot; has put it, we need to analyze the global economy not in terms of an &quot;island model&quot; of international economic interaction—national economy to national economy—but through the &quot;interlocking matrix&quot; of corporate balance sheets—bank to bank.">
+        <div class="flex items-start justify-between gap-3 post-header" tabindex="0" role="button" aria-expanded="true" aria-controls="body-2026-12-04-interlocking-bank-balance-sheets" onclick="togglePost(this.closest('.post-card').getAttribute('data-post-id'))" onkeydown="handlePostKeydown(event, this.closest('.post-card').getAttribute('data-post-id'))">
+          <div class="min-w-0 flex-1">
+            <div class="kicker-line">MACROECONOMICS · NYT 2018 NOTABLE BOOK</div>
+            <div class="flex items-center gap-2">
+              <span id="arrow-2026-12-04-interlocking-bank-balance-sheets" class="chevron-wrap open">
+                <svg class="chevron-svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"></path>
+                </svg>
+              </span>
+              <h2 class="post-title">Global crises strike bank balance sheets, not national borders</h2>
+            </div>
+            <div class="post-subline muted-text">
+              <span><strong>Crashed: How a Decade of Financial Crises Changed the World</strong> · Adam Tooze</span>
+            </div>
+            <div class="flex items-center gap-1-5 flex-wrap post-tags-row" onclick="event.stopPropagation()">
+              <button type="button" class="category-tag" data-tag="#macroeconomics" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #macroeconomics">#macroeconomics</button> <button type="button" class="category-tag" data-tag="#financial-crises" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #financial-crises">#financial-crises</button> <button type="button" class="category-tag" data-tag="#central-banks" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #central-banks">#central-banks</button> <button type="button" class="category-tag" data-tag="#dollar-system" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #dollar-system">#dollar-system</button> <button type="button" class="category-tag" data-tag="#nyt-2018-notable" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #nyt-2018-notable">#nyt-2018-notable</button>
+            </div>
+          </div>
+          <div class="muted-text shrink-0 post-meta-right" onclick="event.stopPropagation()">
+            <div class="flex items-center justify-end gap-1">
+              <span class="font-mono">2026-12-04</span>
+              <a class="more-pill" href="entries/2026-12-04-interlocking-bank-balance-sheets.html" title="Open standalone entry page">Entry ↗</a>
+              <button type="button" class="more-pill" onclick="copyPostHashLink(this.closest('.post-card').getAttribute('data-post-id'), event)" title="Copy deep link (#post=2026-12-04-interlocking-bank-balance-sheets)">#</button>
+            </div>
+            <div class="post-word-count">723 words</div>
+          </div>
+        </div>
+        <div id="body-2026-12-04-interlocking-bank-balance-sheets" class="markdown-body post-body">
+          <div class="idea-section">
+            <h4 class="md-h2">Core Idea</h4>
+            <p class="md-p">In late 2008, while Congress agonized over a $700 billion rescue for Wall Street, the Federal Reserve quietly pumped more than half a trillion dollars overseas—chiefly to stabilize European banks—without a single congressional vote. In Crashed, Columbia University economic historian Adam Tooze argues that textbook macroeconomics misread 2008 because it watches the wrong map. Building on then-Bank for International Settlements economist Hyun Song Shin, Tooze contrasts two ways of viewing the global economy—say, when tracking how a U.S. housing slump triggers a crisis in Frankfurt or London:</p>
+<ul class="md-ul">
+              <li><strong>The &quot;island model&quot; (nation-to-nation):</strong> Treats countries as separate economic islands connected mainly by trade surpluses and deficits. Looking at that map in 2007, Europe looked balanced and safe, while Asia&#x27;s trade surpluses looked like the main source of U.S. funding.</li>
+              <li><strong>The &quot;interlocking matrix&quot; (bank-to-bank):</strong> Maps gross cross-border balance sheets between giant private banks. Looking at *that* map, European mega-banks had borrowed trillions in short-term U.S. wholesale dollars—largely from U.S. money market funds—to buy long-term U.S. mortgage securities.</li>
+            </ul>
+<p class="md-p">When U.S. housing soured, those overnight dollar loans vanished, triggering a transatlantic dollar run that neither European governments nor the European Central Bank could stop—because only the Federal Reserve can print dollars.</p>
+          </div>
+
+          <div class="idea-section">
+            <h4 class="md-h2">Example from the Book</h4>
+            <p class="md-p">In the weeks after Lehman Brothers collapsed in September 2008, short-term dollar funding markets froze solid. European mega-banks holding massive dollar-denominated mortgage portfolios funded by short-term dollar borrowing faced sudden insolvency—and if they dumped U.S. assets in a fire sale, Wall Street would collapse alongside them.</p>
+<p class="md-p">On October 13–14, 2008, the Federal Reserve—working with the European Central Bank, Bank of England, Swiss National Bank, and Bank of Japan—took an unprecedented step: it removed all caps on its emergency central bank liquidity swap lines, granting those core allies unlimited access to U.S. dollars in exchange for their own currencies as collateral. By late October, the network spanned 14 foreign central banks. Outstanding swap drawings surged to a peak of $583 billion in December 2008—roughly a quarter of the Fed&#x27;s entire balance sheet—with the ECB absorbing the single largest share. Overnight, the Fed had quietly turned foreign central banks into offshore conduits of the U.S. dollar system, acting as the world&#x27;s de facto lender of last resort.</p>
+          </div>
+          <div class="idea-grid">
+            <div class="idea-box idea-box-for">
+              <h4 class="md-h2">Argue For</h4>
+              <p class="md-p">Switching from the island model to the interlocking matrix explains why 2008 hit Europe so violently—and why trade-balance indicators missed the fuse. Before 2008, the eurozone ran a roughly balanced current account, yet its banks were far more exposed to U.S. subprime contagion than trade-surplus China, which held mostly safer U.S. Treasuries and agency debt rather than leveraged private mortgage securities.</p>
+<p class="md-p">The lens also explains why central bank swap lines have become the hidden plumbing of global finance. When COVID-19 sparked another worldwide &quot;dash for cash&quot; in March 2020, the Fed enhanced its standing swap lines and reactivated temporary lines within days, averting a 2008-style global banking freeze. For investors and policymakers, the rule is clear: in a dollarized world, watch gross bank funding mismatches, not just national trade balances.</p>
+            </div>
+            <div class="idea-box idea-box-against">
+              <h4 class="md-h2">Argue Against</h4>
+              <p class="md-p">The sharpest pushback comes from both orthodox economists and democratic theorists: turning the Fed into an uncapped global lender of last resort entrenches moral hazard and creates a glaring democratic deficit. If mega-banks expect unelected central bankers to flood offshore dollar markets in every panic, they have little incentive to curb cross-border leverage—while voters watch hundreds of billions flow to global finance without legislative consent.</p>
+<p class="md-p">Tooze confronts this political tension directly across Crashed. He argues that the liquidity rescue was a harsh necessity to avert a 1930s-scale depression, yet agrees that saving global banks through technocratic backchannels—while later imposing painful austerity on ordinary citizens, especially in the Eurozone—shattered public trust and fueled the populist wave of the 2010s.</p>
+<p class="md-p">Even so, critics note two limits. First, focusing on cross-border liquidity can understate domestic regulatory failures and underlying bank insolvency that liquidity alone could not cure. Second, because the Fed extended swap lines selectively—mostly to wealthy allies and systemically vital partners—global dollar plumbing remains an instrument of American geopolitical hierarchy rather than neutral global governance.</p>
+            </div>
+          </div>
+          <blockquote class="quote-block">
+            <p>“As Hyun Song Shin, chief economist at the Bank for International Settlements and one of the foremost thinkers of the new breed of &quot;macrofinance,&quot; has put it, we need to analyze the global economy not in terms of an &quot;island model&quot; of international economic interaction—national economy to national economy—but through the &quot;interlocking matrix&quot; of corporate balance sheets—bank to bank.”</p>
+            <footer>— Adam Tooze, Crashed (2018), Introduction</footer>
+          </blockquote>
+          <div class="post-footer flex items-center justify-end gap-2 muted-text">
+            <span class="font-mono" style="font-size: 11px;">#2026-12-04-interlocking-bank-balance-sheets</span>
+          </div>
+        </div>
+      </article>
       <article id="post-2026-12-03-jagged-technological-frontier" class="wiki-card post-card" data-post-id="2026-12-03-jagged-technological-frontier" data-tags="#ai,#future-of-work,#productivity,#tech-strategy,#economist-2024" data-book="Co-Intelligence: Living and Working with AI" data-search="2026-12-03 ai&#x27;s &#x27;jagged frontier&#x27; rewards explorers—and traps autopilot users co-intelligence: living and working with ai ethan mollick economist 2024 book of the year #ai #future-of-work #productivity #tech-strategy #economist-2024 ai evangelists predict mass white-collar obsolescence next quarter, while skeptics point to a single goofy hallucination as proof the technology is overhyped. both assume ai improves like traditional software—climbing a smooth, predictable ladder from easy tasks to hard ones.
 
 in co-intelligence, wharton professor ethan mollick argues that generative ai has a far weirder shape: a &quot;jagged technological frontier.&quot; picture an invisible, wildly uneven fortress wall. tasks sitting inside the wall—drafting a strategy memo, brainstorming product concepts, writing code—are suddenly effortless. yet tasks sitting right next door that look equally simple to a human—reconciling spreadsheet numbers with nuanced executive interviews—can fall outside the wall, where ai fails quietly and confidently.
@@ -886,11 +969,11 @@ instead, organizations win by pushing experimentation to the front lines (mollic
 mollick anticipates both traps directly in co-intelligence. he warns repeatedly against cognitive autopilot, anchors his second rule in staying the &quot;human in the loop,&quot; and argues that ai can serve as a socratic tutor rather than a crutch if workflows are redesigned intentionally.
 
 that rebuttal holds up best for experienced professionals who already possess domain taste. for overstretched managers and early-career workers under deadline pressure, however, the daily friction of double-checking fluent, confident ai output makes &quot;staying in the loop&quot; far harder in practice than in principle—especially as the frontier keeps moving faster than workplace training can keep up. you should try inviting ai to help you in everything you do, barring legal or ethical barriers. as you experiment, you may find that ai help can be satisfying, or frustrating, or useless, or unnerving. but you aren&#x27;t just doing this for help alone; familiarizing yourself with ai&#x27;s capabilities allows you to better understand how it can assist you—or threaten you and your job.">
-        <div class="flex items-start justify-between gap-3 post-header" tabindex="0" role="button" aria-expanded="true" aria-controls="body-2026-12-03-jagged-technological-frontier" onclick="togglePost(this.closest('.post-card').getAttribute('data-post-id'))" onkeydown="handlePostKeydown(event, this.closest('.post-card').getAttribute('data-post-id'))">
+        <div class="flex items-start justify-between gap-3 post-header" tabindex="0" role="button" aria-expanded="false" aria-controls="body-2026-12-03-jagged-technological-frontier" onclick="togglePost(this.closest('.post-card').getAttribute('data-post-id'))" onkeydown="handlePostKeydown(event, this.closest('.post-card').getAttribute('data-post-id'))">
           <div class="min-w-0 flex-1">
             <div class="kicker-line">AI · ECONOMIST 2024 BOOK OF THE YEAR</div>
             <div class="flex items-center gap-2">
-              <span id="arrow-2026-12-03-jagged-technological-frontier" class="chevron-wrap open">
+              <span id="arrow-2026-12-03-jagged-technological-frontier" class="chevron-wrap">
                 <svg class="chevron-svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
                   <path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"></path>
                 </svg>
@@ -913,7 +996,7 @@ that rebuttal holds up best for experienced professionals who already possess do
             <div class="post-word-count">806 words</div>
           </div>
         </div>
-        <div id="body-2026-12-03-jagged-technological-frontier" class="markdown-body post-body">
+        <div id="body-2026-12-03-jagged-technological-frontier" class="hidden markdown-body post-body">
           <div class="idea-section">
             <h4 class="md-h2">Core Idea</h4>
             <p class="md-p">AI evangelists predict mass white-collar obsolescence next quarter, while skeptics point to a single goofy hallucination as proof the technology is overhyped. Both assume AI improves like traditional software—climbing a smooth, predictable ladder from easy tasks to hard ones.</p>
