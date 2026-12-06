@@ -757,17 +757,17 @@
         <div class="flex items-center gap-2 flex-wrap" style="margin-bottom: 5px;">
           <span class="econ-brand-pill">Reading Brief</span>
           <div class="stat-strip" aria-label="Reading log counts">
-            <span class="stat-item">Posts <strong id="hdrPostsCount">15</strong></span>
+            <span class="stat-item">Posts <strong id="hdrPostsCount">16</strong></span>
             <span class="muted-text">·</span>
-            <span class="stat-item">Books <strong>15</strong></span>
+            <span class="stat-item">Books <strong>16</strong></span>
             <span class="muted-text">·</span>
-            <span class="stat-item">Tags <strong>53</strong></span>
+            <span class="stat-item">Tags <strong>57</strong></span>
 
           </div>
         </div>
         <h1 class="masthead-title">Daily Book Ideas</h1>
         <div style="font-size: 12.5px; margin-top: 3px;" class="muted-text">
-          One distilled book idea every day · updated <code>2026-12-05</code>
+          One distilled book idea every day · updated <code>2026-12-06</code>
         </div>
       </div>
       <div class="flex items-center gap-2 flex-wrap">
@@ -801,7 +801,7 @@
         <button type="button" class="action-btn" onclick="expandCollapseAll(false)">Collapse All</button>
         <button type="button" class="action-btn" onclick="resetFilters()">Reset</button>
       </div>
-      <div id="visibleCountLabel" class="muted-text" style="font-size: 12px;">Showing 15 of 15</div>
+      <div id="visibleCountLabel" class="muted-text" style="font-size: 12px;">Showing 16 of 16</div>
     </div>
 
     <!-- Hashtag Filter Bar (collapsible on mobile) -->
@@ -810,16 +810,16 @@
         <span class="flex items-center gap-2">
           <span>Filter by tag</span>
           <span id="tagToggleActive" class="tag-toggle-active">#all</span>
-          <span class="pill-count">53</span>
+          <span class="pill-count">57</span>
         </span>
         <span class="tag-toggle-chevron" aria-hidden="true">▾</span>
       </button>
       <div id="tagFilterBar" class="tag-filter-bar" role="group" aria-label="Filter by hashtag">
         <button type="button" class="tag-pill active" data-tag="all" onclick="setTagFilter('all')">
-          #all <span class="pill-count">15</span>
+          #all <span class="pill-count">16</span>
         </button>
+      <button type="button" class="tag-pill" data-tag="#geopolitics" onclick="setTagFilter(this.getAttribute('data-tag'))">#geopolitics <span class="pill-count">6</span></button>
       <button type="button" class="tag-pill" data-tag="#macroeconomics" onclick="setTagFilter(this.getAttribute('data-tag'))">#macroeconomics <span class="pill-count">6</span></button>
-      <button type="button" class="tag-pill" data-tag="#geopolitics" onclick="setTagFilter(this.getAttribute('data-tag'))">#geopolitics <span class="pill-count">5</span></button>
       <button type="button" class="tag-pill" data-tag="#leadership" onclick="setTagFilter(this.getAttribute('data-tag'))">#leadership <span class="pill-count">4</span></button>
       <button type="button" class="tag-pill" data-tag="#reader-pick" onclick="setTagFilter(this.getAttribute('data-tag'))">#reader-pick <span class="pill-count">4</span></button>
       <button type="button" class="tag-pill" data-tag="#strategy" onclick="setTagFilter(this.getAttribute('data-tag'))">#strategy <span class="pill-count">4</span></button>
@@ -853,11 +853,15 @@
       <button type="button" class="tag-pill" data-tag="#ft-2025-shortlist" onclick="setTagFilter(this.getAttribute('data-tag'))">#ft-2025-shortlist <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#future-of-work" onclick="setTagFilter(this.getAttribute('data-tag'))">#future-of-work <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#generalists" onclick="setTagFilter(this.getAttribute('data-tag'))">#generalists <span class="pill-count">1</span></button>
+      <button type="button" class="tag-pill" data-tag="#great-power-competition" onclick="setTagFilter(this.getAttribute('data-tag'))">#great-power-competition <span class="pill-count">1</span></button>
+      <button type="button" class="tag-pill" data-tag="#history" onclick="setTagFilter(this.getAttribute('data-tag'))">#history <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#infrastructure" onclick="setTagFilter(this.getAttribute('data-tag'))">#infrastructure <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#institutions" onclick="setTagFilter(this.getAttribute('data-tag'))">#institutions <span class="pill-count">1</span></button>
+      <button type="button" class="tag-pill" data-tag="#international-relations" onclick="setTagFilter(this.getAttribute('data-tag'))">#international-relations <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#modularity" onclick="setTagFilter(this.getAttribute('data-tag'))">#modularity <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#monetary-policy" onclick="setTagFilter(this.getAttribute('data-tag'))">#monetary-policy <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#negotiation" onclick="setTagFilter(this.getAttribute('data-tag'))">#negotiation <span class="pill-count">1</span></button>
+      <button type="button" class="tag-pill" data-tag="#nyt-2017-notable" onclick="setTagFilter(this.getAttribute('data-tag'))">#nyt-2017-notable <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#nyt-2018-notable" onclick="setTagFilter(this.getAttribute('data-tag'))">#nyt-2018-notable <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#org-design" onclick="setTagFilter(this.getAttribute('data-tag'))">#org-design <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#problem-solving" onclick="setTagFilter(this.getAttribute('data-tag'))">#problem-solving <span class="pill-count">1</span></button>
@@ -876,6 +880,88 @@
 
     <!-- Posts Feed -->
     <main id="postsContainer" class="grid-1">
+      <article id="post-2026-12-06-thucydides-trap" class="wiki-card post-card" data-post-id="2026-12-06-thucydides-trap" data-tags="#geopolitics,#great-power-competition,#international-relations,#history,#nyt-2017-notable" data-book="Destined for War: Can America and China Escape Thucydides&#x27;s Trap?" data-search="2026-12-06 rising powers and ruling powers stumble into wars neither side wants destined for war: can america and china escape thucydides&#x27;s trap? graham allison nyt 2017 notable book #geopolitics #great-power-competition #international-relations #history #nyt-2017-notable twelve times out of sixteen over the past five hundred years, when a fast-rising power threatened to displace an established hegemon, the result was war. yet in most of those cases, neither capital actually wanted a catastrophic fight. in destined for war, harvard political scientist graham allison names this structural hazard &quot;thucydides&#x27;s trap&quot;—after the ancient greek historian who wrote that it was the rise of athens, and the fear it instilled in sparta, that made the peloponnesian war inevitable.
+
+the trap is driven less by evil leaders than by two clashing psychological syndromes that warp how both sides read the exact same move—say, a rising nation expanding its navy or rewriting regional trade rules:
+
+- **rising power syndrome:** rapid economic and military ascent fuels national pride, confidence, and a demand for respect and a bigger voice in global rules. to the newcomer, building warships or regional influence feels like claiming a rightful seat at the table, and any pushback looks like unfair containment.
+- **ruling power syndrome:** facing relative decline, the incumbent grows anxious, defensive, and hypersensitive to status loss. to the hegemon, the newcomer&#x27;s exact same naval buildup looks like ungrateful aggression—making every compromise feel like appeasement.
+
+once those two syndromes lock in, minor third-party sparks—an ally&#x27;s provocation, a ship collision, a local crisis—can hijack rational diplomacy and drag both powers into a war neither planned. in chapter 4 (&quot;britain vs. germany&quot;), allison spotlights the precedent that most closely haunts u.s.–china relations today: the anglo-german collision of 1914. following unification in 1871, germany industrialized at breakneck speed—surpassing britain in steel production in 1893 and producing more than twice as much steel as britain by 1914, while building a modern high seas fleet that challenged the royal navy&#x27;s supremacy.
+
+at the time, conventional wisdom insisted war was impossible. britain and germany were major trading partners whose economies and banks were deeply intertwined—an argument made famous by british writer norman angell&#x27;s bestseller the great illusion. even their monarchs, britain&#x27;s king george v and germany&#x27;s kaiser wilhelm ii, were first cousins who shared genuine personal affection. yet structural fear overwhelmed commerce and family ties alike, locking europe into rigid opposing alliances. when a bosnian serb nationalist assassinated archduke franz ferdinand in sarajevo on june 28, 1914—a balkan dispute neither london nor berlin cared deeply about—the structural trap snapped shut: within 37 days, culminating in britain&#x27;s declaration of war on germany on august 4, 1914, europe&#x27;s great powers had stumbled into world war i. thinking in terms of structural stress cures the dangerous illusion that trade or rational self-interest automatically guarantees peace. just as pre-1914 london and berlin assumed mutual economic dependence made war unthinkable, modern observers often assume trillions in u.s.–china trade and integrated supply chains make a pacific clash impossible. allison&#x27;s 16-case base rate—spanning rivalries from 16th-century france versus the habsburgs to 20th-century america versus imperial japan—shows how rarely power transitions stay calm on autopilot.
+
+more practically, the framework highlights where the real fuse sits: not a premeditated bolt from the blue, but third-party flashpoints. a minor colonial quarrel between corinth and corcyra helped drag athens and sparta into the peloponnesian war in 431 bc; in 1914, sarajevo dragged britain and germany into the trenches. today, a miscalculation over taiwan, the south china sea, or a treaty ally could trigger the same escalatory spiral before either washington or beijing can hit the brakes. critics—including historians and international-relations scholars—attack thucydides&#x27;s trap on two fronts. first, they argue allison&#x27;s 16-case dataset stretches history to fit a headline, lumping 16th-century dynastic wars together with modern nuclear-armed states and cherry-picking which rivalries count. second, they warn that treating conflict as a 75% historical law risks becoming a self-fulfilling prophecy—convincing hawks in both washington and beijing that war is inevitable and crowding out diplomacy.
+
+allison anticipates both objections directly in destined for war. he stresses that his title ends with a question mark, not a verdict: four of the sixteen cases (25%) escaped war—including britain peacefully yielding global primacy to the united states in the early 20th century, and the u.s.–soviet cold war, where nuclear deterrence (mutually assured destruction) raised the cost of direct combat to mutual suicide. drawing on those exceptions, he closes with &quot;twelve clues for peace,&quot; arguing that imaginative statecraft can beat the base rate.
+
+still, that rebuttal leaves a lingering gap. framing a complex relationship around a single binary trap—&quot;rising&quot; versus &quot;ruling&quot;—can blind leaders to domestic politics, demographic headwinds, or economic slowdowns that may reshape a rival from within far more than any external power transition. intentions aside, when a rising power threatens to displace a ruling power, the resulting structural stress makes a violent clash the rule, not the exception.">
+        <div class="flex items-start justify-between gap-3 post-header" tabindex="0" role="button" aria-expanded="true" aria-controls="body-2026-12-06-thucydides-trap" onclick="togglePost(this.closest('.post-card').getAttribute('data-post-id'))" onkeydown="handlePostKeydown(event, this.closest('.post-card').getAttribute('data-post-id'))">
+          <div class="min-w-0 flex-1">
+            <div class="kicker-line">GEOPOLITICS · NYT 2017 NOTABLE BOOK</div>
+            <div class="flex items-center gap-2">
+              <span id="arrow-2026-12-06-thucydides-trap" class="chevron-wrap open">
+                <svg class="chevron-svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"></path>
+                </svg>
+              </span>
+              <h2 class="post-title">Rising powers and ruling powers stumble into wars neither side wants</h2>
+            </div>
+            <div class="post-subline muted-text">
+              <span><strong>Destined for War: Can America and China Escape Thucydides&#x27;s Trap?</strong> · Graham Allison</span>
+            </div>
+            <div class="flex items-center gap-1-5 flex-wrap post-tags-row" onclick="event.stopPropagation()">
+              <button type="button" class="category-tag" data-tag="#geopolitics" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #geopolitics">#geopolitics</button> <button type="button" class="category-tag" data-tag="#great-power-competition" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #great-power-competition">#great-power-competition</button> <button type="button" class="category-tag" data-tag="#international-relations" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #international-relations">#international-relations</button> <button type="button" class="category-tag" data-tag="#history" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #history">#history</button> <button type="button" class="category-tag" data-tag="#nyt-2017-notable" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #nyt-2017-notable">#nyt-2017-notable</button>
+            </div>
+          </div>
+          <div class="muted-text shrink-0 post-meta-right" onclick="event.stopPropagation()">
+            <div class="flex items-center justify-end gap-1">
+              <span class="font-mono">2026-12-06</span>
+              <a class="more-pill" href="entries/2026-12-06-thucydides-trap.html" title="Open standalone entry page">Entry ↗</a>
+              <button type="button" class="more-pill" onclick="copyPostHashLink(this.closest('.post-card').getAttribute('data-post-id'), event)" title="Copy deep link (#post=2026-12-06-thucydides-trap)">#</button>
+            </div>
+            <div class="post-word-count">777 words</div>
+          </div>
+        </div>
+        <div id="body-2026-12-06-thucydides-trap" class="markdown-body post-body">
+          <div class="idea-section">
+            <h4 class="md-h2">Core Idea</h4>
+            <p class="md-p">Twelve times out of sixteen over the past five hundred years, when a fast-rising power threatened to displace an established hegemon, the result was war. Yet in most of those cases, neither capital actually wanted a catastrophic fight. In Destined for War, Harvard political scientist Graham Allison names this structural hazard &quot;Thucydides&#x27;s Trap&quot;—after the ancient Greek historian who wrote that it was the rise of Athens, and the fear it instilled in Sparta, that made the Peloponnesian War inevitable.</p>
+<p class="md-p">The trap is driven less by evil leaders than by two clashing psychological syndromes that warp how both sides read the exact same move—say, a rising nation expanding its navy or rewriting regional trade rules:</p>
+<ul class="md-ul">
+              <li><strong>Rising power syndrome:</strong> Rapid economic and military ascent fuels national pride, confidence, and a demand for respect and a bigger voice in global rules. To the newcomer, building warships or regional influence feels like claiming a rightful seat at the table, and any pushback looks like unfair containment.</li>
+              <li><strong>Ruling power syndrome:</strong> Facing relative decline, the incumbent grows anxious, defensive, and hypersensitive to status loss. To the hegemon, the newcomer&#x27;s exact same naval buildup looks like ungrateful aggression—making every compromise feel like appeasement.</li>
+            </ul>
+<p class="md-p">Once those two syndromes lock in, minor third-party sparks—an ally&#x27;s provocation, a ship collision, a local crisis—can hijack rational diplomacy and drag both powers into a war neither planned.</p>
+          </div>
+
+          <div class="idea-section">
+            <h4 class="md-h2">Example from the Book</h4>
+            <p class="md-p">In Chapter 4 (&quot;Britain vs. Germany&quot;), Allison spotlights the precedent that most closely haunts U.S.–China relations today: the Anglo-German collision of 1914. Following unification in 1871, Germany industrialized at breakneck speed—surpassing Britain in steel production in 1893 and producing more than twice as much steel as Britain by 1914, while building a modern High Seas Fleet that challenged the Royal Navy&#x27;s supremacy.</p>
+<p class="md-p">At the time, conventional wisdom insisted war was impossible. Britain and Germany were major trading partners whose economies and banks were deeply intertwined—an argument made famous by British writer Norman Angell&#x27;s bestseller The Great Illusion. Even their monarchs, Britain&#x27;s King George V and Germany&#x27;s Kaiser Wilhelm II, were first cousins who shared genuine personal affection. Yet structural fear overwhelmed commerce and family ties alike, locking Europe into rigid opposing alliances. When a Bosnian Serb nationalist assassinated Archduke Franz Ferdinand in Sarajevo on June 28, 1914—a Balkan dispute neither London nor Berlin cared deeply about—the structural trap snapped shut: within 37 days, culminating in Britain&#x27;s declaration of war on Germany on August 4, 1914, Europe&#x27;s great powers had stumbled into World War I.</p>
+          </div>
+          <div class="idea-grid">
+            <div class="idea-box idea-box-for">
+              <h4 class="md-h2">Argue For</h4>
+              <p class="md-p">Thinking in terms of structural stress cures the dangerous illusion that trade or rational self-interest automatically guarantees peace. Just as pre-1914 London and Berlin assumed mutual economic dependence made war unthinkable, modern observers often assume trillions in U.S.–China trade and integrated supply chains make a Pacific clash impossible. Allison&#x27;s 16-case base rate—spanning rivalries from 16th-century France versus the Habsburgs to 20th-century America versus Imperial Japan—shows how rarely power transitions stay calm on autopilot.</p>
+<p class="md-p">More practically, the framework highlights where the real fuse sits: not a premeditated bolt from the blue, but third-party flashpoints. A minor colonial quarrel between Corinth and Corcyra helped drag Athens and Sparta into the Peloponnesian War in 431 BC; in 1914, Sarajevo dragged Britain and Germany into the trenches. Today, a miscalculation over Taiwan, the South China Sea, or a treaty ally could trigger the same escalatory spiral before either Washington or Beijing can hit the brakes.</p>
+            </div>
+            <div class="idea-box idea-box-against">
+              <h4 class="md-h2">Argue Against</h4>
+              <p class="md-p">Critics—including historians and international-relations scholars—attack Thucydides&#x27;s Trap on two fronts. First, they argue Allison&#x27;s 16-case dataset stretches history to fit a headline, lumping 16th-century dynastic wars together with modern nuclear-armed states and cherry-picking which rivalries count. Second, they warn that treating conflict as a 75% historical law risks becoming a self-fulfilling prophecy—convincing hawks in both Washington and Beijing that war is inevitable and crowding out diplomacy.</p>
+<p class="md-p">Allison anticipates both objections directly in Destined for War. He stresses that his title ends with a question mark, not a verdict: four of the sixteen cases (25%) escaped war—including Britain peacefully yielding global primacy to the United States in the early 20th century, and the U.S.–Soviet Cold War, where nuclear deterrence (Mutually Assured Destruction) raised the cost of direct combat to mutual suicide. Drawing on those exceptions, he closes with &quot;Twelve Clues for Peace,&quot; arguing that imaginative statecraft can beat the base rate.</p>
+<p class="md-p">Still, that rebuttal leaves a lingering gap. Framing a complex relationship around a single binary trap—&quot;rising&quot; versus &quot;ruling&quot;—can blind leaders to domestic politics, demographic headwinds, or economic slowdowns that may reshape a rival from within far more than any external power transition.</p>
+            </div>
+          </div>
+          <blockquote class="quote-block">
+            <p>“Intentions aside, when a rising power threatens to displace a ruling power, the resulting structural stress makes a violent clash the rule, not the exception.”</p>
+            <footer>— Graham Allison, Destined for War (2017), Introduction</footer>
+          </blockquote>
+          <div class="post-footer flex items-center justify-end gap-2 muted-text">
+            <span class="font-mono" style="font-size: 11px;">#2026-12-06-thucydides-trap</span>
+          </div>
+        </div>
+      </article>
       <article id="post-2026-12-05-power-law-capital-allocation" class="wiki-card post-card" data-post-id="2026-12-05-power-law-capital-allocation" data-tags="#capital-allocation,#venture-capital,#corporate-finance,#innovation,#ft-2022-shortlist" data-book="The Power Law: Venture Capital and the Making of the New Future" data-search="2026-12-05 power-law capital allocation rewards outliers, not batting averages the power law: venture capital and the making of the new future sebastian mallaby ft 2022 shortlist #capital-allocation #venture-capital #corporate-finance #innovation #ft-2022-shortlist if a corporate cfo approves ten capital projects and nine flop, they get fired. yet in venture capital, a partner with the exact same 1-for-10 batting average can mint a legendary fund—so long as that single hit is a 100x outlier. in the power law, financial historian sebastian mallaby argues that funding frontier innovation breaks the textbook rules of corporate finance because returns follow a power law rather than a bell curve.
 
 most executives treat capital allocation as a game of minimizing losses and compounding steady averages. under a power law, the math flips: the cost of a failed bet is capped at 1x your stake, while a breakout winner can return 100x or 1,000x—meaning the real danger is not backing a loser (an error of commission), but passing on a once-in-a-decade outlier (an error of omission). consider how the two playbooks diverge when allocating $100 million across ten $10 million bets:
@@ -890,11 +976,11 @@ for corporate boards and r&amp;d leaders, the takeaway cuts straight against sta
 mallaby confronts this failure mode head-on in the book&#x27;s later chapters (including chapter 14, &quot;unicorn poker&quot;) on masayoshi son&#x27;s $100 billion softbank vision fund and wework. softbank tried to brute-force the power law by flooding late-stage, capital-intensive businesses with multi-billion-dollar checks at peak valuations—stripping away the staged milestones and board governance that keep early-stage bets honest. as mallaby shows, power-law math breaks when you buy in too late and too big: paying a $47 billion valuation for a commercial-leasing firm leaves no room for a 100x multiple, turning &quot;be brave&quot; into historic write-downs.
 
 even when executed with discipline, the model has strict boundaries. power-law allocation only works with unleveraged equity capital that can absorb frequent zeros; applying it to debt-financed corporate balance sheets, regulated infrastructure, or core operating businesses where a single catastrophic miss threatens solvency is a recipe for ruin. in a normal distribution, moreover, you can remove the biggest outlier from a sample without affecting the average: if a seven-foot nba star walks out of a cinema, the average height of the remaining ninety-nine movie-watching men falls from five feet 10 inches to five feet 9.9 inches. in a non-normal, skewed distribution, in contrast, the outliers can have a dramatic effect. if jeff bezos walks out of the cinema, the average wealth of those who stay behind will plummet.">
-        <div class="flex items-start justify-between gap-3 post-header" tabindex="0" role="button" aria-expanded="true" aria-controls="body-2026-12-05-power-law-capital-allocation" onclick="togglePost(this.closest('.post-card').getAttribute('data-post-id'))" onkeydown="handlePostKeydown(event, this.closest('.post-card').getAttribute('data-post-id'))">
+        <div class="flex items-start justify-between gap-3 post-header" tabindex="0" role="button" aria-expanded="false" aria-controls="body-2026-12-05-power-law-capital-allocation" onclick="togglePost(this.closest('.post-card').getAttribute('data-post-id'))" onkeydown="handlePostKeydown(event, this.closest('.post-card').getAttribute('data-post-id'))">
           <div class="min-w-0 flex-1">
             <div class="kicker-line">CAPITAL ALLOCATION · FT 2022 SHORTLIST</div>
             <div class="flex items-center gap-2">
-              <span id="arrow-2026-12-05-power-law-capital-allocation" class="chevron-wrap open">
+              <span id="arrow-2026-12-05-power-law-capital-allocation" class="chevron-wrap">
                 <svg class="chevron-svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
                   <path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"></path>
                 </svg>
@@ -917,7 +1003,7 @@ even when executed with discipline, the model has strict boundaries. power-law a
             <div class="post-word-count">774 words</div>
           </div>
         </div>
-        <div id="body-2026-12-05-power-law-capital-allocation" class="markdown-body post-body">
+        <div id="body-2026-12-05-power-law-capital-allocation" class="hidden markdown-body post-body">
           <div class="idea-section">
             <h4 class="md-h2">Core Idea</h4>
             <p class="md-p">If a corporate CFO approves ten capital projects and nine flop, they get fired. Yet in venture capital, a partner with the exact same 1-for-10 batting average can mint a legendary fund—so long as that single hit is a 100x outlier. In The Power Law, financial historian Sebastian Mallaby argues that funding frontier innovation breaks the textbook rules of corporate finance because returns follow a power law rather than a bell curve.</p>
