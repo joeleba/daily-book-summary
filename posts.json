@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "queue": [],
   "posts": [
     {
@@ -558,6 +558,28 @@
       "argument_against": "Critics—including historians and international-relations scholars—attack Thucydides's Trap on two fronts. First, they argue Allison's 16-case dataset stretches history to fit a headline, lumping 16th-century dynastic wars together with modern nuclear-armed states and cherry-picking which rivalries count. Second, they warn that treating conflict as a 75% historical law risks becoming a self-fulfilling prophecy—convincing hawks in both Washington and Beijing that war is inevitable and crowding out diplomacy.\n\nAllison anticipates both objections directly in Destined for War. He stresses that his title ends with a question mark, not a verdict: four of the sixteen cases (25%) escaped war—including Britain peacefully yielding global primacy to the United States in the early 20th century, and the U.S.–Soviet Cold War, where nuclear deterrence (Mutually Assured Destruction) raised the cost of direct combat to mutual suicide. Drawing on those exceptions, he closes with \"Twelve Clues for Peace,\" arguing that imaginative statecraft can beat the base rate.\n\nStill, that rebuttal leaves a lingering gap. Framing a complex relationship around a single binary trap—\"rising\" versus \"ruling\"—can blind leaders to domestic politics, demographic headwinds, or economic slowdowns that may reshape a rival from within far more than any external power transition.",
       "quote": "Intentions aside, when a rising power threatens to displace a ruling power, the resulting structural stress makes a violent clash the rule, not the exception.",
       "quote_source": "Graham Allison, Destined for War (2017), Introduction",
+      "fact_checked": true
+    },
+    {
+      "id": "2026-12-07-experiencing-vs-remembering-self",
+      "date": "2026-12-07",
+      "title": "Your remembering self—not your experiencing self—runs your choices",
+      "book": "Thinking, Fast and Slow",
+      "author": "Daniel Kahneman",
+      "award": "Economist 2011 Book of the Year",
+      "tags": [
+        "#behavioral-economics",
+        "#decision-science",
+        "#cognitive-bias",
+        "#psychology",
+        "#economist-2011"
+      ],
+      "core_idea": "Imagine listening to twenty minutes of a glorious symphony recording—until a dreadful screech at the very end makes you declare the whole experience \"ruined.\" Logically, that is impossible: the screech did not erase twenty minutes of pleasure. Yet in Thinking, Fast and Slow, Nobel laureate Daniel Kahneman argues our minds routinely fall for that illusion because we do not evaluate life as one unified self, but as two—and only one gets a vote.\n\nConsider how those two inner selves judge the exact same ten-day vacation where nine days are blissful and the final afternoon turns into an airport nightmare:\n\n- **The experiencing self (lives in the moment):** Asks, \"Does it hurt—or feel good—now?\" It registers nine glorious days and one stressful afternoon, yet has no voice when you later book your next trip.\n- **The remembering self (keeps score and decides):** Asks, \"How was it, on the whole?\" Guided by the **peak-end rule** (weighting the single most intense moment and the ending) and **duration neglect** (largely ignoring how long the trip lasted), it lets the miserable finale overwrite nine days of joy—and decides never to go back.",
+      "example": "In Chapter 35 (\"Two Selves\"), Kahneman anchors this split in a landmark 1996 study with physician Donald Redelmeier tracking 154 patients undergoing colonoscopies—before routine amnesia-inducing sedation. Every 60 seconds, patients rated their momentary pain from 0 to 10.\n\nKahneman compares two real patients whose pain curves diverged sharply. Patient A's procedure lasted 8 minutes and ended abruptly at a peak pain level of 8. Patient B's lasted 24 minutes—three times as long—reaching the same peak of 8 before tapering down to a mild 1 at the finish. Objectively, Patient B suffered far more total pain. Yet afterward, Patient A remembered the ordeal as significantly worse because it ended at a painful peak.\n\nIn a 2003 randomized follow-up trial with Joel Katz across 682 patients, simply leaving the scope still for up to three extra minutes of mild discomfort at the end made patients remember the procedure as less unpleasant—and significantly raised their likelihood of returning for a repeat screening over a median 5.3-year follow-up (roughly 53% vs. 48%).",
+      "argument_for": "Recognizing the tyranny of the remembering self transforms how leaders design customer journeys, medical care, and employee offboarding. Spreading budget evenly across every minute of a service is often wasted; investing disproportionately in one memorable peak and a frictionless, warm ending drives far stronger loyalty and word of mouth.\n\nA 2022 meta-analysis by Balca Alaybek and colleagues synthesizing 174 effect sizes across 144 independent samples confirmed that peak-end ratings strongly predict retrospective evaluations (r = 0.58), while duration exerts virtually no effect (r near 0). In personal life, the insight cuts the other way: knowing that your remembering self ignores duration explains why we chase dramatic \"bucket-list\" stories over quiet daily contentment—and nudges us to defend the experiencing self's ordinary hours.",
+      "argument_against": "Two sharp objections limit how far to push the framework. First, critics note that the classic studies tested brief, single-track, aversive episodes like colonoscopies and ice-water immersion. In complex, multi-dimensional, or long-running experiences—such as a multi-year career, chronic illness, or an hours-long queue where time carries real cost—duration does matter, and Alaybek et al.'s own 2022 meta-analysis found that a simple running average predicted retrospective evaluations just as strongly as the peak-end composite.\n\nSecond, treating the remembering self as merely a \"cognitive illusion\" undervalues what makes human life meaningful. Kahneman directly anticipates this tension across Part V (Chapters 36 and 38, and the book's Conclusions): he concedes that humans legitimately care about the narrative arc of their lives and memories, not just summing up isolated hedonic moments—and concludes that well-being requires balancing both selves rather than silencing either one.\n\nEven with that nuance, the framework offers no clean formula for when to side with which self—leaving leaders and individuals to guess where clever \"ending design\" crosses from thoughtful care into manipulation.",
+      "quote": "The experiencing self does not have a voice. The remembering self is sometimes wrong, but it is the one that keeps score and governs what we learn from living, and it is the one that makes decisions. What we learn from the past is to maximize the qualities of our future memories, not necessarily of our future experience.",
+      "quote_source": "Daniel Kahneman, Thinking, Fast and Slow (2011), Chapter 35",
       "fact_checked": true
     }
   ]
