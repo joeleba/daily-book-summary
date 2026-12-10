@@ -757,17 +757,17 @@
         <div class="flex items-center gap-2 flex-wrap" style="margin-bottom: 5px;">
           <span class="econ-brand-pill">Reading Brief</span>
           <div class="stat-strip" aria-label="Reading log counts">
-            <span class="stat-item">Posts <strong id="hdrPostsCount">18</strong></span>
+            <span class="stat-item">Posts <strong id="hdrPostsCount">19</strong></span>
             <span class="muted-text">·</span>
-            <span class="stat-item">Books <strong>18</strong></span>
+            <span class="stat-item">Books <strong>19</strong></span>
             <span class="muted-text">·</span>
-            <span class="stat-item">Tags <strong>62</strong></span>
+            <span class="stat-item">Tags <strong>63</strong></span>
 
           </div>
         </div>
         <h1 class="masthead-title">Daily Book Ideas</h1>
         <div style="font-size: 12.5px; margin-top: 3px;" class="muted-text">
-          One distilled book idea every day · updated <code>2026-12-08</code>
+          One distilled book idea every day · updated <code>2026-12-10</code>
         </div>
       </div>
       <div class="flex items-center gap-2 flex-wrap">
@@ -801,7 +801,7 @@
         <button type="button" class="action-btn" onclick="expandCollapseAll(false)">Collapse All</button>
         <button type="button" class="action-btn" onclick="resetFilters()">Reset</button>
       </div>
-      <div id="visibleCountLabel" class="muted-text" style="font-size: 12px;">Showing 18 of 18</div>
+      <div id="visibleCountLabel" class="muted-text" style="font-size: 12px;">Showing 19 of 19</div>
     </div>
 
     <!-- Hashtag Filter Bar (collapsible on mobile) -->
@@ -810,26 +810,27 @@
         <span class="flex items-center gap-2">
           <span>Filter by tag</span>
           <span id="tagToggleActive" class="tag-toggle-active">#all</span>
-          <span class="pill-count">62</span>
+          <span class="pill-count">63</span>
         </span>
         <span class="tag-toggle-chevron" aria-hidden="true">▾</span>
       </button>
       <div id="tagFilterBar" class="tag-filter-bar" role="group" aria-label="Filter by hashtag">
         <button type="button" class="tag-pill active" data-tag="all" onclick="setTagFilter('all')">
-          #all <span class="pill-count">18</span>
+          #all <span class="pill-count">19</span>
         </button>
+      <button type="button" class="tag-pill" data-tag="#macroeconomics" onclick="setTagFilter(this.getAttribute('data-tag'))">#macroeconomics <span class="pill-count">7</span></button>
       <button type="button" class="tag-pill" data-tag="#geopolitics" onclick="setTagFilter(this.getAttribute('data-tag'))">#geopolitics <span class="pill-count">6</span></button>
-      <button type="button" class="tag-pill" data-tag="#macroeconomics" onclick="setTagFilter(this.getAttribute('data-tag'))">#macroeconomics <span class="pill-count">6</span></button>
+      <button type="button" class="tag-pill" data-tag="#innovation" onclick="setTagFilter(this.getAttribute('data-tag'))">#innovation <span class="pill-count">4</span></button>
       <button type="button" class="tag-pill" data-tag="#leadership" onclick="setTagFilter(this.getAttribute('data-tag'))">#leadership <span class="pill-count">4</span></button>
       <button type="button" class="tag-pill" data-tag="#reader-pick" onclick="setTagFilter(this.getAttribute('data-tag'))">#reader-pick <span class="pill-count">4</span></button>
       <button type="button" class="tag-pill" data-tag="#strategy" onclick="setTagFilter(this.getAttribute('data-tag'))">#strategy <span class="pill-count">4</span></button>
-      <button type="button" class="tag-pill" data-tag="#innovation" onclick="setTagFilter(this.getAttribute('data-tag'))">#innovation <span class="pill-count">3</span></button>
+      <button type="button" class="tag-pill" data-tag="#economic-history" onclick="setTagFilter(this.getAttribute('data-tag'))">#economic-history <span class="pill-count">3</span></button>
       <button type="button" class="tag-pill" data-tag="#ai" onclick="setTagFilter(this.getAttribute('data-tag'))">#ai <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#cognitive-bias" onclick="setTagFilter(this.getAttribute('data-tag'))">#cognitive-bias <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#communication" onclick="setTagFilter(this.getAttribute('data-tag'))">#communication <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#decision-science" onclick="setTagFilter(this.getAttribute('data-tag'))">#decision-science <span class="pill-count">2</span></button>
-      <button type="button" class="tag-pill" data-tag="#economic-history" onclick="setTagFilter(this.getAttribute('data-tag'))">#economic-history <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#ft-2023-shortlist" onclick="setTagFilter(this.getAttribute('data-tag'))">#ft-2023-shortlist <span class="pill-count">2</span></button>
+      <button type="button" class="tag-pill" data-tag="#productivity" onclick="setTagFilter(this.getAttribute('data-tag'))">#productivity <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#risk" onclick="setTagFilter(this.getAttribute('data-tag'))">#risk <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#arbitrage" onclick="setTagFilter(this.getAttribute('data-tag'))">#arbitrage <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#behavioral-economics" onclick="setTagFilter(this.getAttribute('data-tag'))">#behavioral-economics <span class="pill-count">1</span></button>
@@ -864,11 +865,11 @@
       <button type="button" class="tag-pill" data-tag="#modularity" onclick="setTagFilter(this.getAttribute('data-tag'))">#modularity <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#monetary-policy" onclick="setTagFilter(this.getAttribute('data-tag'))">#monetary-policy <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#negotiation" onclick="setTagFilter(this.getAttribute('data-tag'))">#negotiation <span class="pill-count">1</span></button>
+      <button type="button" class="tag-pill" data-tag="#nyt-2016-notable" onclick="setTagFilter(this.getAttribute('data-tag'))">#nyt-2016-notable <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#nyt-2017-notable" onclick="setTagFilter(this.getAttribute('data-tag'))">#nyt-2017-notable <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#nyt-2018-notable" onclick="setTagFilter(this.getAttribute('data-tag'))">#nyt-2018-notable <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#org-design" onclick="setTagFilter(this.getAttribute('data-tag'))">#org-design <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#problem-solving" onclick="setTagFilter(this.getAttribute('data-tag'))">#problem-solving <span class="pill-count">1</span></button>
-      <button type="button" class="tag-pill" data-tag="#productivity" onclick="setTagFilter(this.getAttribute('data-tag'))">#productivity <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#project-management" onclick="setTagFilter(this.getAttribute('data-tag'))">#project-management <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#psychological-safety" onclick="setTagFilter(this.getAttribute('data-tag'))">#psychological-safety <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#psychology" onclick="setTagFilter(this.getAttribute('data-tag'))">#psychology <span class="pill-count">1</span></button>
@@ -885,6 +886,88 @@
 
     <!-- Posts Feed -->
     <main id="postsContainer" class="grid-1">
+      <article id="post-2026-12-10-special-century-growth" class="wiki-card post-card" data-post-id="2026-12-10-special-century-growth" data-tags="#macroeconomics,#economic-history,#productivity,#innovation,#nyt-2016-notable" data-book="The Rise and Fall of American Growth: The U.S. Standard of Living since the Civil War" data-search="2026-12-10 why the 1870–1970 growth miracle can never be repeated the rise and fall of american growth: the u.s. standard of living since the civil war robert j. gordon nyt 2016 notable book #macroeconomics #economic-history #productivity #innovation #nyt-2016-notable ask a room of executives whether they would rather give up their smartphone or their indoor plumbing, and the debate ends in two seconds. that lopsided choice captures the central argument of northwestern university economist robert j. gordon&#x27;s the rise and fall of american growth: rapid economic growth is not a permanent escalator—and some inventions are vastly more important than others.
+
+gordon divides modern u.s. economic history into two starkly unequal technological waves—consider how differently each reshaped the same daily realities of home, work, and travel:
+
+- **the second industrial revolution (1870–1970, the &quot;special century&quot;):** a once-in-history cluster of general-purpose breakthroughs—electricity, the internal combustion engine, piped water and urban sanitation, modern chemicals and antibiotics, and telecommunications—overhauled every dimension of life at once. within one human lifespan, society flipped from oil lamps to electric light, horses to cars and jetliners, and deadly waterborne disease to antibiotics—transitions that, by definition, can happen only once.
+- **the third industrial revolution (post-1970, digital it):** computers, the internet, and smartphones transformed information, communication, and entertainment, yet left the physical core of daily life—food, clothing, shelter, and travel speed—largely intact. a 1958 boeing 707 already flew near the speed of sound, just as fast as today&#x27;s commercial airliners, and modern kitchens still run on mid-century appliances.
+
+paired with four structural headwinds—aging demographics, plateauing education, rising inequality, and mounting public and student debt—gordon argues that rapid mid-century productivity growth was a one-time anomaly, not our baseline. in chapter 1 (&quot;introduction: the ascent and descent of growth&quot;), gordon makes that gap concrete by looking at household survival before indoor plumbing. citing an 1886 calculation, he notes that a typical north carolina housewife had to haul water from an outdoor well or pump 8 to 10 times every day; washing, boiling, and rinsing a single load of laundry took roughly 50 gallons. over a year, she walked 148 miles toting buckets and carried more than 36 tons of water—before even scrubbing clothes by hand or tending a wood stove.
+
+within decades, municipal waterworks, indoor plumbing, and electric washing machines erased that toil completely. turning a faucet instead of hauling 36 tons of water freed millions of women from backbreaking labor, while urban sanitation slashed infant mortality. as electricity, motor transport, and factory assembly lines permeated the economy, u.s. total factor productivity (tfp)—the purest measure of technological efficiency—surged to 1.89% a year between 1920 and 1970, before slumping to roughly 0.64% a year from 1970 to 2014, barely a third of its mid-century pace. gordon&#x27;s lens explains a puzzle that has haunted macroeconomists since nobel laureate robert solow&#x27;s 1987 quip: &quot;you can see the computer age everywhere but in the productivity statistics.&quot; outside a brief it productivity burst from 1994 to 2004—when firms replaced paper ledgers and typewriters with networked pcs and bar-code scanners (lifting tfp growth to 1.03% a year)—measured productivity stayed stubbornly sluggish even as smartphones and social media saturated daily life.
+
+for policymakers, investors, and executives, the takeaway is sobering: pension promises, sovereign debt projections, and corporate growth targets calibrated to postwar expansion assume a tailwind that no longer blows. when structural growth slows, fiscal math tightens and distributional conflicts sharpen. two sharp objections challenge gordon&#x27;s pessimism. first, critics argue that gdp undercounts digital progress—free search, gps navigation, and streaming deliver huge consumer surplus that price-adjusted output misses. second, techno-optimists—including the second machine age co-authors erik brynjolfsson and andrew mcafee, alongside northwestern economic historian joel mokyr—contend that general-purpose technologies always take decades to reorganize workflows before showing up in productivity data, and that ai, robotics, and biotech could still rival electricity in breadth.
+
+gordon confronts both critiques directly in chapter 17 (&quot;innovation: can the future match the great inventions of the past?&quot;). on mismeasurement, he counters that gdp also massively undercounted the special century&#x27;s unpriced windfalls—longer life expectancy, conquered infant mortality, electric light, and freedom from hauling 36 tons of water—so measurement bias cannot rescue the digital era. on ai and robotics, he argues that automation remains narrow, struggling with physical dexterity and labor-intensive services like construction, healthcare, and education, and will unfold evolutionarily rather than matching 1920–1970.
+
+that rebuttal held up well through the 2010s, yet faces a tougher test today: gordon wrote before modern generative ai and frontier biotech began tackling white-collar cognition and drug discovery at scale—leaving open whether we are truly past the age of great inventions, or simply standing in the quiet lag before the next productivity surge. the economic revolution of 1870 to 1970 was unique in human history, unrepeatable because so many of its achievements could happen only once.">
+        <div class="flex items-start justify-between gap-3 post-header" tabindex="0" role="button" aria-expanded="true" aria-controls="body-2026-12-10-special-century-growth" onclick="togglePost(this.closest('.post-card').getAttribute('data-post-id'))" onkeydown="handlePostKeydown(event, this.closest('.post-card').getAttribute('data-post-id'))">
+          <div class="min-w-0 flex-1">
+            <div class="kicker-line">MACROECONOMICS · NYT 2016 NOTABLE BOOK</div>
+            <div class="flex items-center gap-2">
+              <span id="arrow-2026-12-10-special-century-growth" class="chevron-wrap open">
+                <svg class="chevron-svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"></path>
+                </svg>
+              </span>
+              <h2 class="post-title">Why the 1870–1970 growth miracle can never be repeated</h2>
+            </div>
+            <div class="post-subline muted-text">
+              <span><strong>The Rise and Fall of American Growth: The U.S. Standard of Living since the Civil War</strong> · Robert J. Gordon</span>
+            </div>
+            <div class="flex items-center gap-1-5 flex-wrap post-tags-row" onclick="event.stopPropagation()">
+              <button type="button" class="category-tag" data-tag="#macroeconomics" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #macroeconomics">#macroeconomics</button> <button type="button" class="category-tag" data-tag="#economic-history" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #economic-history">#economic-history</button> <button type="button" class="category-tag" data-tag="#productivity" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #productivity">#productivity</button> <button type="button" class="category-tag" data-tag="#innovation" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #innovation">#innovation</button> <button type="button" class="category-tag" data-tag="#nyt-2016-notable" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #nyt-2016-notable">#nyt-2016-notable</button>
+            </div>
+          </div>
+          <div class="muted-text shrink-0 post-meta-right" onclick="event.stopPropagation()">
+            <div class="flex items-center justify-end gap-1">
+              <span class="font-mono">2026-12-10</span>
+              <a class="more-pill" href="entries/2026-12-10-special-century-growth.html" title="Open standalone entry page">Entry ↗</a>
+              <button type="button" class="more-pill" onclick="copyPostHashLink(this.closest('.post-card').getAttribute('data-post-id'), event)" title="Copy deep link (#post=2026-12-10-special-century-growth)">#</button>
+            </div>
+            <div class="post-word-count">757 words</div>
+          </div>
+        </div>
+        <div id="body-2026-12-10-special-century-growth" class="markdown-body post-body">
+          <div class="idea-section">
+            <h4 class="md-h2">Core Idea</h4>
+            <p class="md-p">Ask a room of executives whether they would rather give up their smartphone or their indoor plumbing, and the debate ends in two seconds. That lopsided choice captures the central argument of Northwestern University economist Robert J. Gordon&#x27;s The Rise and Fall of American Growth: rapid economic growth is not a permanent escalator—and some inventions are vastly more important than others.</p>
+<p class="md-p">Gordon divides modern U.S. economic history into two starkly unequal technological waves—consider how differently each reshaped the same daily realities of home, work, and travel:</p>
+<ul class="md-ul">
+              <li><strong>The Second Industrial Revolution (1870–1970, the &quot;Special Century&quot;):</strong> A once-in-history cluster of general-purpose breakthroughs—electricity, the internal combustion engine, piped water and urban sanitation, modern chemicals and antibiotics, and telecommunications—overhauled every dimension of life at once. Within one human lifespan, society flipped from oil lamps to electric light, horses to cars and jetliners, and deadly waterborne disease to antibiotics—transitions that, by definition, can happen only once.</li>
+              <li><strong>The Third Industrial Revolution (post-1970, digital IT):</strong> Computers, the internet, and smartphones transformed information, communication, and entertainment, yet left the physical core of daily life—food, clothing, shelter, and travel speed—largely intact. A 1958 Boeing 707 already flew near the speed of sound, just as fast as today&#x27;s commercial airliners, and modern kitchens still run on mid-century appliances.</li>
+            </ul>
+<p class="md-p">Paired with four structural headwinds—aging demographics, plateauing education, rising inequality, and mounting public and student debt—Gordon argues that rapid mid-century productivity growth was a one-time anomaly, not our baseline.</p>
+          </div>
+
+          <div class="idea-section">
+            <h4 class="md-h2">Example from the Book</h4>
+            <p class="md-p">In Chapter 1 (&quot;Introduction: The Ascent and Descent of Growth&quot;), Gordon makes that gap concrete by looking at household survival before indoor plumbing. Citing an 1886 calculation, he notes that a typical North Carolina housewife had to haul water from an outdoor well or pump 8 to 10 times every day; washing, boiling, and rinsing a single load of laundry took roughly 50 gallons. Over a year, she walked 148 miles toting buckets and carried more than 36 tons of water—before even scrubbing clothes by hand or tending a wood stove.</p>
+<p class="md-p">Within decades, municipal waterworks, indoor plumbing, and electric washing machines erased that toil completely. Turning a faucet instead of hauling 36 tons of water freed millions of women from backbreaking labor, while urban sanitation slashed infant mortality. As electricity, motor transport, and factory assembly lines permeated the economy, U.S. total factor productivity (TFP)—the purest measure of technological efficiency—surged to 1.89% a year between 1920 and 1970, before slumping to roughly 0.64% a year from 1970 to 2014, barely a third of its mid-century pace.</p>
+          </div>
+          <div class="idea-grid">
+            <div class="idea-box idea-box-for">
+              <h4 class="md-h2">Argue For</h4>
+              <p class="md-p">Gordon&#x27;s lens explains a puzzle that has haunted macroeconomists since Nobel laureate Robert Solow&#x27;s 1987 quip: &quot;You can see the computer age everywhere but in the productivity statistics.&quot; Outside a brief IT productivity burst from 1994 to 2004—when firms replaced paper ledgers and typewriters with networked PCs and bar-code scanners (lifting TFP growth to 1.03% a year)—measured productivity stayed stubbornly sluggish even as smartphones and social media saturated daily life.</p>
+<p class="md-p">For policymakers, investors, and executives, the takeaway is sobering: pension promises, sovereign debt projections, and corporate growth targets calibrated to postwar expansion assume a tailwind that no longer blows. When structural growth slows, fiscal math tightens and distributional conflicts sharpen.</p>
+            </div>
+            <div class="idea-box idea-box-against">
+              <h4 class="md-h2">Argue Against</h4>
+              <p class="md-p">Two sharp objections challenge Gordon&#x27;s pessimism. First, critics argue that GDP undercounts digital progress—free search, GPS navigation, and streaming deliver huge consumer surplus that price-adjusted output misses. Second, techno-optimists—including The Second Machine Age co-authors Erik Brynjolfsson and Andrew McAfee, alongside Northwestern economic historian Joel Mokyr—contend that general-purpose technologies always take decades to reorganize workflows before showing up in productivity data, and that AI, robotics, and biotech could still rival electricity in breadth.</p>
+<p class="md-p">Gordon confronts both critiques directly in Chapter 17 (&quot;Innovation: Can the Future Match the Great Inventions of the Past?&quot;). On mismeasurement, he counters that GDP also massively undercounted the Special Century&#x27;s unpriced windfalls—longer life expectancy, conquered infant mortality, electric light, and freedom from hauling 36 tons of water—so measurement bias cannot rescue the digital era. On AI and robotics, he argues that automation remains narrow, struggling with physical dexterity and labor-intensive services like construction, healthcare, and education, and will unfold evolutionarily rather than matching 1920–1970.</p>
+<p class="md-p">That rebuttal held up well through the 2010s, yet faces a tougher test today: Gordon wrote before modern generative AI and frontier biotech began tackling white-collar cognition and drug discovery at scale—leaving open whether we are truly past the age of Great Inventions, or simply standing in the quiet lag before the next productivity surge.</p>
+            </div>
+          </div>
+          <blockquote class="quote-block">
+            <p>“The economic revolution of 1870 to 1970 was unique in human history, unrepeatable because so many of its achievements could happen only once.”</p>
+            <footer>— Robert J. Gordon, The Rise and Fall of American Growth (2016), Chapter 1</footer>
+          </blockquote>
+          <div class="post-footer flex items-center justify-end gap-2 muted-text">
+            <span class="font-mono" style="font-size: 11px;">#2026-12-10-special-century-growth</span>
+          </div>
+        </div>
+      </article>
       <article id="post-2026-12-08-coming-wave-containment-problem" class="wiki-card post-card" data-post-id="2026-12-08-coming-wave-containment-problem" data-tags="#ai,#synthetic-biology,#tech-governance,#risk,#ft-2023-shortlist" data-book="The Coming Wave: Technology, Power, and the Twenty-first Century&#x27;s Greatest Dilemma" data-search="2026-12-08 why ai and synthetic biology break the nuclear containment playbook the coming wave: technology, power, and the twenty-first century&#x27;s greatest dilemma mustafa suleyman with michael bhaskar ft 2023 shortlist #ai #synthetic-biology #tech-governance #risk #ft-2023-shortlist for roughly eight decades, humanity managed to keep nuclear weapons in the hands of just nine states—not because rivals suddenly turned virtuous, but because enriching uranium demands massive industrial facilities that satellites can spot from orbit. in the coming wave, deepmind co-founder mustafa suleyman (writing with michael bhaskar) argues that the next technological wave—artificial intelligence converging with synthetic biology—shatters that containment playbook.
 
 suleyman defines the &quot;containment problem&quot; as the challenge of monitoring, limiting, and if necessary shutting down powerful technologies at any stage of development. unlike nuclear bombs, which rest on scarce physical chokepoints, ai and synthetic biology resist control because of four compounding traits (chapter 7):
@@ -903,11 +986,11 @@ suleyman argues that society must thread a &quot;narrow path&quot; between two t
 suleyman confronts this paradox directly across chapters 13 and 14 (&quot;containment must be possible&quot; and &quot;ten steps toward containment&quot;). he concedes that airtight, permanent containment is unrealistic and that trying to ban the wave outright is as futile as the luddites; instead, he calls for layered defenses—safety engineering, audits, hardware chokepoints, and international treaties—to buy time and &quot;sculpt&quot; the wave rather than stop it.
 
 that pragmatic framing avoids naive prohibition, yet a glaring tension remains: every pillar of suleyman&#x27;s ten-step plan relies on rival nations and fiercely competing tech giants cooperating precisely when commercial and geopolitical incentives reward racing ahead. adapted technologies are contained technologies. the most urgent task is not to ride or vainly stop the wave but to sculpt it.">
-        <div class="flex items-start justify-between gap-3 post-header" tabindex="0" role="button" aria-expanded="true" aria-controls="body-2026-12-08-coming-wave-containment-problem" onclick="togglePost(this.closest('.post-card').getAttribute('data-post-id'))" onkeydown="handlePostKeydown(event, this.closest('.post-card').getAttribute('data-post-id'))">
+        <div class="flex items-start justify-between gap-3 post-header" tabindex="0" role="button" aria-expanded="false" aria-controls="body-2026-12-08-coming-wave-containment-problem" onclick="togglePost(this.closest('.post-card').getAttribute('data-post-id'))" onkeydown="handlePostKeydown(event, this.closest('.post-card').getAttribute('data-post-id'))">
           <div class="min-w-0 flex-1">
             <div class="kicker-line">AI · FT 2023 SHORTLIST</div>
             <div class="flex items-center gap-2">
-              <span id="arrow-2026-12-08-coming-wave-containment-problem" class="chevron-wrap open">
+              <span id="arrow-2026-12-08-coming-wave-containment-problem" class="chevron-wrap">
                 <svg class="chevron-svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
                   <path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"></path>
                 </svg>
@@ -930,7 +1013,7 @@ that pragmatic framing avoids naive prohibition, yet a glaring tension remains: 
             <div class="post-word-count">727 words</div>
           </div>
         </div>
-        <div id="body-2026-12-08-coming-wave-containment-problem" class="markdown-body post-body">
+        <div id="body-2026-12-08-coming-wave-containment-problem" class="hidden markdown-body post-body">
           <div class="idea-section">
             <h4 class="md-h2">Core Idea</h4>
             <p class="md-p">For roughly eight decades, humanity managed to keep nuclear weapons in the hands of just nine states—not because rivals suddenly turned virtuous, but because enriching uranium demands massive industrial facilities that satellites can spot from orbit. In The Coming Wave, DeepMind co-founder Mustafa Suleyman (writing with Michael Bhaskar) argues that the next technological wave—artificial intelligence converging with synthetic biology—shatters that containment playbook.</p>
