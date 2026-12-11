@@ -757,17 +757,17 @@
         <div class="flex items-center gap-2 flex-wrap" style="margin-bottom: 5px;">
           <span class="econ-brand-pill">Reading Brief</span>
           <div class="stat-strip" aria-label="Reading log counts">
-            <span class="stat-item">Posts <strong id="hdrPostsCount">19</strong></span>
+            <span class="stat-item">Posts <strong id="hdrPostsCount">20</strong></span>
             <span class="muted-text">·</span>
-            <span class="stat-item">Books <strong>19</strong></span>
+            <span class="stat-item">Books <strong>20</strong></span>
             <span class="muted-text">·</span>
-            <span class="stat-item">Tags <strong>63</strong></span>
+            <span class="stat-item">Tags <strong>66</strong></span>
 
           </div>
         </div>
         <h1 class="masthead-title">Daily Book Ideas</h1>
         <div style="font-size: 12.5px; margin-top: 3px;" class="muted-text">
-          One distilled book idea every day · updated <code>2026-12-10</code>
+          One distilled book idea every day · updated <code>2026-12-11</code>
         </div>
       </div>
       <div class="flex items-center gap-2 flex-wrap">
@@ -801,7 +801,7 @@
         <button type="button" class="action-btn" onclick="expandCollapseAll(false)">Collapse All</button>
         <button type="button" class="action-btn" onclick="resetFilters()">Reset</button>
       </div>
-      <div id="visibleCountLabel" class="muted-text" style="font-size: 12px;">Showing 19 of 19</div>
+      <div id="visibleCountLabel" class="muted-text" style="font-size: 12px;">Showing 20 of 20</div>
     </div>
 
     <!-- Hashtag Filter Bar (collapsible on mobile) -->
@@ -810,18 +810,18 @@
         <span class="flex items-center gap-2">
           <span>Filter by tag</span>
           <span id="tagToggleActive" class="tag-toggle-active">#all</span>
-          <span class="pill-count">63</span>
+          <span class="pill-count">66</span>
         </span>
         <span class="tag-toggle-chevron" aria-hidden="true">▾</span>
       </button>
       <div id="tagFilterBar" class="tag-filter-bar" role="group" aria-label="Filter by hashtag">
         <button type="button" class="tag-pill active" data-tag="all" onclick="setTagFilter('all')">
-          #all <span class="pill-count">19</span>
+          #all <span class="pill-count">20</span>
         </button>
       <button type="button" class="tag-pill" data-tag="#macroeconomics" onclick="setTagFilter(this.getAttribute('data-tag'))">#macroeconomics <span class="pill-count">7</span></button>
       <button type="button" class="tag-pill" data-tag="#geopolitics" onclick="setTagFilter(this.getAttribute('data-tag'))">#geopolitics <span class="pill-count">6</span></button>
+      <button type="button" class="tag-pill" data-tag="#leadership" onclick="setTagFilter(this.getAttribute('data-tag'))">#leadership <span class="pill-count">5</span></button>
       <button type="button" class="tag-pill" data-tag="#innovation" onclick="setTagFilter(this.getAttribute('data-tag'))">#innovation <span class="pill-count">4</span></button>
-      <button type="button" class="tag-pill" data-tag="#leadership" onclick="setTagFilter(this.getAttribute('data-tag'))">#leadership <span class="pill-count">4</span></button>
       <button type="button" class="tag-pill" data-tag="#reader-pick" onclick="setTagFilter(this.getAttribute('data-tag'))">#reader-pick <span class="pill-count">4</span></button>
       <button type="button" class="tag-pill" data-tag="#strategy" onclick="setTagFilter(this.getAttribute('data-tag'))">#strategy <span class="pill-count">4</span></button>
       <button type="button" class="tag-pill" data-tag="#economic-history" onclick="setTagFilter(this.getAttribute('data-tag'))">#economic-history <span class="pill-count">3</span></button>
@@ -830,6 +830,7 @@
       <button type="button" class="tag-pill" data-tag="#communication" onclick="setTagFilter(this.getAttribute('data-tag'))">#communication <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#decision-science" onclick="setTagFilter(this.getAttribute('data-tag'))">#decision-science <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#ft-2023-shortlist" onclick="setTagFilter(this.getAttribute('data-tag'))">#ft-2023-shortlist <span class="pill-count">2</span></button>
+      <button type="button" class="tag-pill" data-tag="#org-design" onclick="setTagFilter(this.getAttribute('data-tag'))">#org-design <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#productivity" onclick="setTagFilter(this.getAttribute('data-tag'))">#productivity <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#risk" onclick="setTagFilter(this.getAttribute('data-tag'))">#risk <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#arbitrage" onclick="setTagFilter(this.getAttribute('data-tag'))">#arbitrage <span class="pill-count">1</span></button>
@@ -839,6 +840,7 @@
       <button type="button" class="tag-pill" data-tag="#capital-allocation" onclick="setTagFilter(this.getAttribute('data-tag'))">#capital-allocation <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#central-banks" onclick="setTagFilter(this.getAttribute('data-tag'))">#central-banks <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#commodities" onclick="setTagFilter(this.getAttribute('data-tag'))">#commodities <span class="pill-count">1</span></button>
+      <button type="button" class="tag-pill" data-tag="#corporate-culture" onclick="setTagFilter(this.getAttribute('data-tag'))">#corporate-culture <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#corporate-finance" onclick="setTagFilter(this.getAttribute('data-tag'))">#corporate-finance <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#corporate-strategy" onclick="setTagFilter(this.getAttribute('data-tag'))">#corporate-strategy <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#debt-cycles" onclick="setTagFilter(this.getAttribute('data-tag'))">#debt-cycles <span class="pill-count">1</span></button>
@@ -850,6 +852,7 @@
       <button type="button" class="tag-pill" data-tag="#ft-2011-shortlist" onclick="setTagFilter(this.getAttribute('data-tag'))">#ft-2011-shortlist <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#ft-2012-shortlist" onclick="setTagFilter(this.getAttribute('data-tag'))">#ft-2012-shortlist <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#ft-2019-shortlist" onclick="setTagFilter(this.getAttribute('data-tag'))">#ft-2019-shortlist <span class="pill-count">1</span></button>
+      <button type="button" class="tag-pill" data-tag="#ft-2020-shortlist" onclick="setTagFilter(this.getAttribute('data-tag'))">#ft-2020-shortlist <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#ft-2021-shortlist" onclick="setTagFilter(this.getAttribute('data-tag'))">#ft-2021-shortlist <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#ft-2022-shortlist" onclick="setTagFilter(this.getAttribute('data-tag'))">#ft-2022-shortlist <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#ft-2022-winner" onclick="setTagFilter(this.getAttribute('data-tag'))">#ft-2022-winner <span class="pill-count">1</span></button>
@@ -868,7 +871,6 @@
       <button type="button" class="tag-pill" data-tag="#nyt-2016-notable" onclick="setTagFilter(this.getAttribute('data-tag'))">#nyt-2016-notable <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#nyt-2017-notable" onclick="setTagFilter(this.getAttribute('data-tag'))">#nyt-2017-notable <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#nyt-2018-notable" onclick="setTagFilter(this.getAttribute('data-tag'))">#nyt-2018-notable <span class="pill-count">1</span></button>
-      <button type="button" class="tag-pill" data-tag="#org-design" onclick="setTagFilter(this.getAttribute('data-tag'))">#org-design <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#problem-solving" onclick="setTagFilter(this.getAttribute('data-tag'))">#problem-solving <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#project-management" onclick="setTagFilter(this.getAttribute('data-tag'))">#project-management <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#psychological-safety" onclick="setTagFilter(this.getAttribute('data-tag'))">#psychological-safety <span class="pill-count">1</span></button>
@@ -878,6 +880,7 @@
       <button type="button" class="tag-pill" data-tag="#state-capacity" onclick="setTagFilter(this.getAttribute('data-tag'))">#state-capacity <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#supply-chains" onclick="setTagFilter(this.getAttribute('data-tag'))">#supply-chains <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#synthetic-biology" onclick="setTagFilter(this.getAttribute('data-tag'))">#synthetic-biology <span class="pill-count">1</span></button>
+      <button type="button" class="tag-pill" data-tag="#talent" onclick="setTagFilter(this.getAttribute('data-tag'))">#talent <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#tech-governance" onclick="setTagFilter(this.getAttribute('data-tag'))">#tech-governance <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#tech-strategy" onclick="setTagFilter(this.getAttribute('data-tag'))">#tech-strategy <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#venture-capital" onclick="setTagFilter(this.getAttribute('data-tag'))">#venture-capital <span class="pill-count">1</span></button>
@@ -886,6 +889,87 @@
 
     <!-- Posts Feed -->
     <main id="postsContainer" class="grid-1">
+      <article id="post-2026-12-11-talent-density-context-not-control" class="wiki-card post-card" data-post-id="2026-12-11-talent-density-context-not-control" data-tags="#org-design,#leadership,#corporate-culture,#talent,#ft-2020-shortlist" data-book="No Rules Rules: Netflix and the Culture of Reinvention" data-search="2026-12-11 strip away rules only after you pack the room with a-players no rules rules: netflix and the culture of reinvention reed hastings and erin meyer ft 2020 shortlist #org-design #leadership #corporate-culture #talent #ft-2020-shortlist most companies grow bureaucratic by accident. at his first startup, pure software, reed hastings added a new policy every time someone made a mistake—until he had &quot;dummy-proofed&quot; the workplace so thoroughly that his most creative engineers walked out, leaving only rule-followers behind. in no rules rules (written with insead professor erin meyer), the netflix co-founder argues that heavy corporate processes are usually a symptom of hiring average performers. in fast-moving creative industries, the biggest risk isn&#x27;t making an occasional mistake—it&#x27;s moving too slowly and becoming irrelevant.
+
+yet you cannot simply tear up the employee handbook tomorrow; removing rules in an average company produces chaos, not agility. hastings and meyer lay out a strict three-step sequence that must be built in order:
+
+- **build talent density first:** pack every team with &quot;stunning colleagues&quot;—top-of-market performers who energize one another and need no babysitting—and part ways with merely adequate workers.
+- **increase candor next:** normalize direct, well-intentioned peer feedback up, down, and sideways so bad ideas get caught early by colleagues rather than by compliance committees.
+- **replace controls with context:** only then strip away vacation limits, expense sign-offs, and approval chains. consider an employee booking a client trip or greenlighting a vendor: under **control**, a manager enforces fixed hotel caps and multi-tier signatures; under **context**, leaders share the strategic goal, budget constraints, and a single principle (&quot;act in netflix&#x27;s best interest&quot;) and let the employee make the call. in chapter 1 (&quot;a great workplace is stunning colleagues&quot;), hastings traces this insight to a crisis he initially dreaded. in the spring of 2001, the dot-com bust dried up venture funding for netflix&#x27;s fledgling dvd-by-mail business. with roughly 400,000 subscribers and 120 employees, hastings was forced to lay off one-third of the company, cutting headcount down to 80.
+
+he and head of hr patty mccord agonized over the cuts, expecting survivors to be demoralized and overwhelmed—especially when dvd players became a breakout christmas gift that holiday season and subscriber demand surged. instead, the opposite happened. with 33% fewer people, the remaining 80 top performers buzzed with energy, collaborated faster, and accomplished dramatically more than the original 120 had. losing the bottom third hadn&#x27;t shrunk capacity; it had eliminated the drag of managing mediocrity. that accidental experiment convinced hastings that a dense concentration of high performers doesn&#x27;t just do better work—it transforms the energy of the entire room and makes traditional corporate guardrails obsolete. treating bureaucracy as a substitute for talent density explains why so many incumbent firms stall as they scale. every approval layer added to prevent a minor error taxes the speed of your strongest contributors—and eventually drives them to startups. by paying top-of-personal-market salaries and leading with context rather than sign-offs, netflix pivoted repeatedly across three distinct eras—from dvds-by-mail to streaming to global original studios—without ossifying.
+
+for executives, the deeper lesson is about sequencing. many leaders copy silicon valley perks like &quot;unlimited vacation&quot; or flat hierarchies without doing the hard prerequisite work of raising talent standards and cultivating honest feedback. hastings&#x27;s framework shows why freedom and responsibility are inseparable: autonomy only compounds when the people holding it have both elite judgment and full strategic visibility. two sharp critiques challenge the netflix playbook. first, running a company like an improvisational jazz band is reckless in safety-critical domains—such as aviation, surgery, or nuclear power—and blunt silicon valley candor can misfire badly in global offices where direct public critique causes humiliation. second, maintaining extreme talent density through netflix&#x27;s famous keeper test—where managers ask whether they would fight to keep an employee, and &quot;adequate performance gets a generous severance&quot;—can breed chronic anxiety, internal politics, and fear of taking long-term risks.
+
+hastings and meyer confront both objections directly. they explicitly draw a boundary between error-prevention industries (which need a disciplined &quot;symphony orchestra&quot;) and creative markets, devote chapter 10 to calibrating feedback across cultures (from indirect japan to ultra-direct netherlands using meyer&#x27;s culture map), and counter keeper test paranoia with generous severance and a proactive &quot;keeper test prompt&quot; so employees know where they stand.
+
+those guardrails are thoughtful, yet a real trade-off remains. running a workplace as a &quot;professional sports team, not a family&quot; requires deep pockets to pay top-of-market cash, and even generous severance cannot fully erase the psychological toll—or the loss of institutional memory and loyal mentorship when solid contributors are cycled out during a rough patch. a symphony isn&#x27;t what you&#x27;re going for. leave the conductor and the sheet music behind. build a jazz band instead. jazz emphasizes individual spontaneity. the musicians know the overall structure of the song but have the freedom to improvise, riffing off one another, creating incredible music.">
+        <div class="flex items-start justify-between gap-3 post-header" tabindex="0" role="button" aria-expanded="true" aria-controls="body-2026-12-11-talent-density-context-not-control" onclick="togglePost(this.closest('.post-card').getAttribute('data-post-id'))" onkeydown="handlePostKeydown(event, this.closest('.post-card').getAttribute('data-post-id'))">
+          <div class="min-w-0 flex-1">
+            <div class="kicker-line">ORG DESIGN · FT 2020 SHORTLIST</div>
+            <div class="flex items-center gap-2">
+              <span id="arrow-2026-12-11-talent-density-context-not-control" class="chevron-wrap open">
+                <svg class="chevron-svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"></path>
+                </svg>
+              </span>
+              <h2 class="post-title">Strip away rules only after you pack the room with A-players</h2>
+            </div>
+            <div class="post-subline muted-text">
+              <span><strong>No Rules Rules: Netflix and the Culture of Reinvention</strong> · Reed Hastings and Erin Meyer</span>
+            </div>
+            <div class="flex items-center gap-1-5 flex-wrap post-tags-row" onclick="event.stopPropagation()">
+              <button type="button" class="category-tag" data-tag="#org-design" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #org-design">#org-design</button> <button type="button" class="category-tag" data-tag="#leadership" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #leadership">#leadership</button> <button type="button" class="category-tag" data-tag="#corporate-culture" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #corporate-culture">#corporate-culture</button> <button type="button" class="category-tag" data-tag="#talent" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #talent">#talent</button> <button type="button" class="category-tag" data-tag="#ft-2020-shortlist" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #ft-2020-shortlist">#ft-2020-shortlist</button>
+            </div>
+          </div>
+          <div class="muted-text shrink-0 post-meta-right" onclick="event.stopPropagation()">
+            <div class="flex items-center justify-end gap-1">
+              <span class="font-mono">2026-12-11</span>
+              <a class="more-pill" href="entries/2026-12-11-talent-density-context-not-control.html" title="Open standalone entry page">Entry ↗</a>
+              <button type="button" class="more-pill" onclick="copyPostHashLink(this.closest('.post-card').getAttribute('data-post-id'), event)" title="Copy deep link (#post=2026-12-11-talent-density-context-not-control)">#</button>
+            </div>
+            <div class="post-word-count">764 words</div>
+          </div>
+        </div>
+        <div id="body-2026-12-11-talent-density-context-not-control" class="markdown-body post-body">
+          <div class="idea-section">
+            <h4 class="md-h2">Core Idea</h4>
+            <p class="md-p">Most companies grow bureaucratic by accident. At his first startup, Pure Software, Reed Hastings added a new policy every time someone made a mistake—until he had &quot;dummy-proofed&quot; the workplace so thoroughly that his most creative engineers walked out, leaving only rule-followers behind. In No Rules Rules (written with INSEAD professor Erin Meyer), the Netflix co-founder argues that heavy corporate processes are usually a symptom of hiring average performers. In fast-moving creative industries, the biggest risk isn&#x27;t making an occasional mistake—it&#x27;s moving too slowly and becoming irrelevant.</p>
+<p class="md-p">Yet you cannot simply tear up the employee handbook tomorrow; removing rules in an average company produces chaos, not agility. Hastings and Meyer lay out a strict three-step sequence that must be built in order:</p>
+<ul class="md-ul">
+              <li><strong>Build talent density first:</strong> Pack every team with &quot;stunning colleagues&quot;—top-of-market performers who energize one another and need no babysitting—and part ways with merely adequate workers.</li>
+              <li><strong>Increase candor next:</strong> Normalize direct, well-intentioned peer feedback up, down, and sideways so bad ideas get caught early by colleagues rather than by compliance committees.</li>
+              <li><strong>Replace controls with context:</strong> Only then strip away vacation limits, expense sign-offs, and approval chains. Consider an employee booking a client trip or greenlighting a vendor: under <strong>control</strong>, a manager enforces fixed hotel caps and multi-tier signatures; under <strong>context</strong>, leaders share the strategic goal, budget constraints, and a single principle (&quot;Act in Netflix&#x27;s best interest&quot;) and let the employee make the call.</li>
+            </ul>
+          </div>
+
+          <div class="idea-section">
+            <h4 class="md-h2">Example from the Book</h4>
+            <p class="md-p">In Chapter 1 (&quot;A Great Workplace Is Stunning Colleagues&quot;), Hastings traces this insight to a crisis he initially dreaded. In the spring of 2001, the dot-com bust dried up venture funding for Netflix&#x27;s fledgling DVD-by-mail business. With roughly 400,000 subscribers and 120 employees, Hastings was forced to lay off one-third of the company, cutting headcount down to 80.</p>
+<p class="md-p">He and head of HR Patty McCord agonized over the cuts, expecting survivors to be demoralized and overwhelmed—especially when DVD players became a breakout Christmas gift that holiday season and subscriber demand surged. Instead, the opposite happened. With 33% fewer people, the remaining 80 top performers buzzed with energy, collaborated faster, and accomplished dramatically more than the original 120 had. Losing the bottom third hadn&#x27;t shrunk capacity; it had eliminated the drag of managing mediocrity. That accidental experiment convinced Hastings that a dense concentration of high performers doesn&#x27;t just do better work—it transforms the energy of the entire room and makes traditional corporate guardrails obsolete.</p>
+          </div>
+          <div class="idea-grid">
+            <div class="idea-box idea-box-for">
+              <h4 class="md-h2">Argue For</h4>
+              <p class="md-p">Treating bureaucracy as a substitute for talent density explains why so many incumbent firms stall as they scale. Every approval layer added to prevent a minor error taxes the speed of your strongest contributors—and eventually drives them to startups. By paying top-of-personal-market salaries and leading with context rather than sign-offs, Netflix pivoted repeatedly across three distinct eras—from DVDs-by-mail to streaming to global original studios—without ossifying.</p>
+<p class="md-p">For executives, the deeper lesson is about sequencing. Many leaders copy Silicon Valley perks like &quot;unlimited vacation&quot; or flat hierarchies without doing the hard prerequisite work of raising talent standards and cultivating honest feedback. Hastings&#x27;s framework shows why freedom and responsibility are inseparable: autonomy only compounds when the people holding it have both elite judgment and full strategic visibility.</p>
+            </div>
+            <div class="idea-box idea-box-against">
+              <h4 class="md-h2">Argue Against</h4>
+              <p class="md-p">Two sharp critiques challenge the Netflix playbook. First, running a company like an improvisational jazz band is reckless in safety-critical domains—such as aviation, surgery, or nuclear power—and blunt Silicon Valley candor can misfire badly in global offices where direct public critique causes humiliation. Second, maintaining extreme talent density through Netflix&#x27;s famous Keeper Test—where managers ask whether they would fight to keep an employee, and &quot;adequate performance gets a generous severance&quot;—can breed chronic anxiety, internal politics, and fear of taking long-term risks.</p>
+<p class="md-p">Hastings and Meyer confront both objections directly. They explicitly draw a boundary between error-prevention industries (which need a disciplined &quot;symphony orchestra&quot;) and creative markets, devote Chapter 10 to calibrating feedback across cultures (from indirect Japan to ultra-direct Netherlands using Meyer&#x27;s Culture Map), and counter Keeper Test paranoia with generous severance and a proactive &quot;Keeper Test Prompt&quot; so employees know where they stand.</p>
+<p class="md-p">Those guardrails are thoughtful, yet a real trade-off remains. Running a workplace as a &quot;professional sports team, not a family&quot; requires deep pockets to pay top-of-market cash, and even generous severance cannot fully erase the psychological toll—or the loss of institutional memory and loyal mentorship when solid contributors are cycled out during a rough patch.</p>
+            </div>
+          </div>
+          <blockquote class="quote-block">
+            <p>“A symphony isn&#x27;t what you&#x27;re going for. Leave the conductor and the sheet music behind. Build a jazz band instead. Jazz emphasizes individual spontaneity. The musicians know the overall structure of the song but have the freedom to improvise, riffing off one another, creating incredible music.”</p>
+            <footer>— Reed Hastings and Erin Meyer, No Rules Rules (2020), Conclusion</footer>
+          </blockquote>
+          <div class="post-footer flex items-center justify-end gap-2 muted-text">
+            <span class="font-mono" style="font-size: 11px;">#2026-12-11-talent-density-context-not-control</span>
+          </div>
+        </div>
+      </article>
       <article id="post-2026-12-10-special-century-growth" class="wiki-card post-card" data-post-id="2026-12-10-special-century-growth" data-tags="#macroeconomics,#economic-history,#productivity,#innovation,#nyt-2016-notable" data-book="The Rise and Fall of American Growth: The U.S. Standard of Living since the Civil War" data-search="2026-12-10 why the 1870–1970 growth miracle can never be repeated the rise and fall of american growth: the u.s. standard of living since the civil war robert j. gordon nyt 2016 notable book #macroeconomics #economic-history #productivity #innovation #nyt-2016-notable ask a room of executives whether they would rather give up their smartphone or their indoor plumbing, and the debate ends in two seconds. that lopsided choice captures the central argument of northwestern university economist robert j. gordon&#x27;s the rise and fall of american growth: rapid economic growth is not a permanent escalator—and some inventions are vastly more important than others.
 
 gordon divides modern u.s. economic history into two starkly unequal technological waves—consider how differently each reshaped the same daily realities of home, work, and travel:
@@ -902,11 +986,11 @@ for policymakers, investors, and executives, the takeaway is sobering: pension p
 gordon confronts both critiques directly in chapter 17 (&quot;innovation: can the future match the great inventions of the past?&quot;). on mismeasurement, he counters that gdp also massively undercounted the special century&#x27;s unpriced windfalls—longer life expectancy, conquered infant mortality, electric light, and freedom from hauling 36 tons of water—so measurement bias cannot rescue the digital era. on ai and robotics, he argues that automation remains narrow, struggling with physical dexterity and labor-intensive services like construction, healthcare, and education, and will unfold evolutionarily rather than matching 1920–1970.
 
 that rebuttal held up well through the 2010s, yet faces a tougher test today: gordon wrote before modern generative ai and frontier biotech began tackling white-collar cognition and drug discovery at scale—leaving open whether we are truly past the age of great inventions, or simply standing in the quiet lag before the next productivity surge. the economic revolution of 1870 to 1970 was unique in human history, unrepeatable because so many of its achievements could happen only once.">
-        <div class="flex items-start justify-between gap-3 post-header" tabindex="0" role="button" aria-expanded="true" aria-controls="body-2026-12-10-special-century-growth" onclick="togglePost(this.closest('.post-card').getAttribute('data-post-id'))" onkeydown="handlePostKeydown(event, this.closest('.post-card').getAttribute('data-post-id'))">
+        <div class="flex items-start justify-between gap-3 post-header" tabindex="0" role="button" aria-expanded="false" aria-controls="body-2026-12-10-special-century-growth" onclick="togglePost(this.closest('.post-card').getAttribute('data-post-id'))" onkeydown="handlePostKeydown(event, this.closest('.post-card').getAttribute('data-post-id'))">
           <div class="min-w-0 flex-1">
             <div class="kicker-line">MACROECONOMICS · NYT 2016 NOTABLE BOOK</div>
             <div class="flex items-center gap-2">
-              <span id="arrow-2026-12-10-special-century-growth" class="chevron-wrap open">
+              <span id="arrow-2026-12-10-special-century-growth" class="chevron-wrap">
                 <svg class="chevron-svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
                   <path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"></path>
                 </svg>
@@ -929,7 +1013,7 @@ that rebuttal held up well through the 2010s, yet faces a tougher test today: go
             <div class="post-word-count">757 words</div>
           </div>
         </div>
-        <div id="body-2026-12-10-special-century-growth" class="markdown-body post-body">
+        <div id="body-2026-12-10-special-century-growth" class="hidden markdown-body post-body">
           <div class="idea-section">
             <h4 class="md-h2">Core Idea</h4>
             <p class="md-p">Ask a room of executives whether they would rather give up their smartphone or their indoor plumbing, and the debate ends in two seconds. That lopsided choice captures the central argument of Northwestern University economist Robert J. Gordon&#x27;s The Rise and Fall of American Growth: rapid economic growth is not a permanent escalator—and some inventions are vastly more important than others.</p>
