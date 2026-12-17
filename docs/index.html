@@ -757,17 +757,17 @@
         <div class="flex items-center gap-2 flex-wrap" style="margin-bottom: 5px;">
           <span class="econ-brand-pill">Reading Brief</span>
           <div class="stat-strip" aria-label="Reading log counts">
-            <span class="stat-item">Posts <strong id="hdrPostsCount">25</strong></span>
+            <span class="stat-item">Posts <strong id="hdrPostsCount">26</strong></span>
             <span class="muted-text">·</span>
-            <span class="stat-item">Books <strong>25</strong></span>
+            <span class="stat-item">Books <strong>26</strong></span>
             <span class="muted-text">·</span>
-            <span class="stat-item">Tags <strong>81</strong></span>
+            <span class="stat-item">Tags <strong>83</strong></span>
 
           </div>
         </div>
         <h1 class="masthead-title">Daily Book Ideas</h1>
         <div style="font-size: 12.5px; margin-top: 3px;" class="muted-text">
-          One distilled book idea every day · updated <code>2026-12-16</code>
+          One distilled book idea every day · updated <code>2026-12-17</code>
         </div>
       </div>
       <div class="flex items-center gap-2 flex-wrap">
@@ -801,7 +801,7 @@
         <button type="button" class="action-btn" onclick="expandCollapseAll(false)">Collapse All</button>
         <button type="button" class="action-btn" onclick="resetFilters()">Reset</button>
       </div>
-      <div id="visibleCountLabel" class="muted-text" style="font-size: 12px;">Showing 25 of 25</div>
+      <div id="visibleCountLabel" class="muted-text" style="font-size: 12px;">Showing 26 of 26</div>
     </div>
 
     <!-- Hashtag Filter Bar (collapsible on mobile) -->
@@ -810,16 +810,16 @@
         <span class="flex items-center gap-2">
           <span>Filter by tag</span>
           <span id="tagToggleActive" class="tag-toggle-active">#all</span>
-          <span class="pill-count">81</span>
+          <span class="pill-count">83</span>
         </span>
         <span class="tag-toggle-chevron" aria-hidden="true">▾</span>
       </button>
       <div id="tagFilterBar" class="tag-filter-bar" role="group" aria-label="Filter by hashtag">
         <button type="button" class="tag-pill active" data-tag="all" onclick="setTagFilter('all')">
-          #all <span class="pill-count">25</span>
+          #all <span class="pill-count">26</span>
         </button>
+      <button type="button" class="tag-pill" data-tag="#geopolitics" onclick="setTagFilter(this.getAttribute('data-tag'))">#geopolitics <span class="pill-count">8</span></button>
       <button type="button" class="tag-pill" data-tag="#macroeconomics" onclick="setTagFilter(this.getAttribute('data-tag'))">#macroeconomics <span class="pill-count">8</span></button>
-      <button type="button" class="tag-pill" data-tag="#geopolitics" onclick="setTagFilter(this.getAttribute('data-tag'))">#geopolitics <span class="pill-count">7</span></button>
       <button type="button" class="tag-pill" data-tag="#leadership" onclick="setTagFilter(this.getAttribute('data-tag'))">#leadership <span class="pill-count">5</span></button>
       <button type="button" class="tag-pill" data-tag="#economic-history" onclick="setTagFilter(this.getAttribute('data-tag'))">#economic-history <span class="pill-count">4</span></button>
       <button type="button" class="tag-pill" data-tag="#innovation" onclick="setTagFilter(this.getAttribute('data-tag'))">#innovation <span class="pill-count">4</span></button>
@@ -828,14 +828,15 @@
       <button type="button" class="tag-pill" data-tag="#ai" onclick="setTagFilter(this.getAttribute('data-tag'))">#ai <span class="pill-count">3</span></button>
       <button type="button" class="tag-pill" data-tag="#cognitive-bias" onclick="setTagFilter(this.getAttribute('data-tag'))">#cognitive-bias <span class="pill-count">3</span></button>
       <button type="button" class="tag-pill" data-tag="#decision-science" onclick="setTagFilter(this.getAttribute('data-tag'))">#decision-science <span class="pill-count">3</span></button>
+      <button type="button" class="tag-pill" data-tag="#ft-2023-shortlist" onclick="setTagFilter(this.getAttribute('data-tag'))">#ft-2023-shortlist <span class="pill-count">3</span></button>
       <button type="button" class="tag-pill" data-tag="#communication" onclick="setTagFilter(this.getAttribute('data-tag'))">#communication <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#corporate-strategy" onclick="setTagFilter(this.getAttribute('data-tag'))">#corporate-strategy <span class="pill-count">2</span></button>
-      <button type="button" class="tag-pill" data-tag="#ft-2023-shortlist" onclick="setTagFilter(this.getAttribute('data-tag'))">#ft-2023-shortlist <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#history" onclick="setTagFilter(this.getAttribute('data-tag'))">#history <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#org-design" onclick="setTagFilter(this.getAttribute('data-tag'))">#org-design <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#productivity" onclick="setTagFilter(this.getAttribute('data-tag'))">#productivity <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#risk" onclick="setTagFilter(this.getAttribute('data-tag'))">#risk <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#semiconductors" onclick="setTagFilter(this.getAttribute('data-tag'))">#semiconductors <span class="pill-count">2</span></button>
+      <button type="button" class="tag-pill" data-tag="#supply-chains" onclick="setTagFilter(this.getAttribute('data-tag'))">#supply-chains <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#tech-strategy" onclick="setTagFilter(this.getAttribute('data-tag'))">#tech-strategy <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#arbitrage" onclick="setTagFilter(this.getAttribute('data-tag'))">#arbitrage <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#behavioral-economics" onclick="setTagFilter(this.getAttribute('data-tag'))">#behavioral-economics <span class="pill-count">1</span></button>
@@ -846,6 +847,7 @@
       <button type="button" class="tag-pill" data-tag="#commodities" onclick="setTagFilter(this.getAttribute('data-tag'))">#commodities <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#corporate-culture" onclick="setTagFilter(this.getAttribute('data-tag'))">#corporate-culture <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#corporate-finance" onclick="setTagFilter(this.getAttribute('data-tag'))">#corporate-finance <span class="pill-count">1</span></button>
+      <button type="button" class="tag-pill" data-tag="#critical-minerals" onclick="setTagFilter(this.getAttribute('data-tag'))">#critical-minerals <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#debt-cycles" onclick="setTagFilter(this.getAttribute('data-tag'))">#debt-cycles <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#decision-making" onclick="setTagFilter(this.getAttribute('data-tag'))">#decision-making <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#development" onclick="setTagFilter(this.getAttribute('data-tag'))">#development <span class="pill-count">1</span></button>
@@ -855,6 +857,7 @@
       <button type="button" class="tag-pill" data-tag="#economist-2013" onclick="setTagFilter(this.getAttribute('data-tag'))">#economist-2013 <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#economist-2022" onclick="setTagFilter(this.getAttribute('data-tag'))">#economist-2022 <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#economist-2024" onclick="setTagFilter(this.getAttribute('data-tag'))">#economist-2024 <span class="pill-count">1</span></button>
+      <button type="button" class="tag-pill" data-tag="#energy-transition" onclick="setTagFilter(this.getAttribute('data-tag'))">#energy-transition <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#financial-crises" onclick="setTagFilter(this.getAttribute('data-tag'))">#financial-crises <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#flywheel" onclick="setTagFilter(this.getAttribute('data-tag'))">#flywheel <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#forecasting" onclick="setTagFilter(this.getAttribute('data-tag'))">#forecasting <span class="pill-count">1</span></button>
@@ -894,7 +897,6 @@
       <button type="button" class="tag-pill" data-tag="#reserve-currencies" onclick="setTagFilter(this.getAttribute('data-tag'))">#reserve-currencies <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#sanctions" onclick="setTagFilter(this.getAttribute('data-tag'))">#sanctions <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#state-capacity" onclick="setTagFilter(this.getAttribute('data-tag'))">#state-capacity <span class="pill-count">1</span></button>
-      <button type="button" class="tag-pill" data-tag="#supply-chains" onclick="setTagFilter(this.getAttribute('data-tag'))">#supply-chains <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#synthetic-biology" onclick="setTagFilter(this.getAttribute('data-tag'))">#synthetic-biology <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#talent" onclick="setTagFilter(this.getAttribute('data-tag'))">#talent <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#tech-governance" onclick="setTagFilter(this.getAttribute('data-tag'))">#tech-governance <span class="pill-count">1</span></button>
@@ -904,6 +906,82 @@
 
     <!-- Posts Feed -->
     <main id="postsContainer" class="grid-1">
+      <article id="post-2026-12-17-material-world-mineral-geopolitics" class="wiki-card post-card" data-post-id="2026-12-17-material-world-mineral-geopolitics" data-tags="#geopolitics,#energy-transition,#supply-chains,#critical-minerals,#ft-2023-shortlist" data-book="Material World: A Substantial Story of Our Past and Future" data-search="2026-12-17 green tech doesn&#x27;t end resource geopolitics—it moves the chokepoints material world: a substantial story of our past and future ed conway ft 2023 shortlist #geopolitics #energy-transition #supply-chains #critical-minerals #ft-2023-shortlist pop the hood of an electric vehicle and compare it with a conventional gas car: the gas car carries roughly a mile of copper wire, whereas the ev needs three to four times as much—and replacing a single 100-megawatt natural gas power plant (~50 tonnes of copper) with onshore wind turbines requires roughly 540 tonnes of copper, about ten times as much (and roughly three times more than that offshore). in material world, british economics journalist ed conway punctures one of the most comforting myths of the twenty-first century: that software, cloud computing, and clean energy are making the global economy &quot;weightless.&quot;
+
+conway splits today&#x27;s economy into two halves—the &quot;ethereal world&quot; of apps, services, and financial flows, and the &quot;material world&quot; of six foundational substances (sand, salt, iron, copper, oil, and lithium) that physically sustain it. far from freeing nations from resource geopolitics, decarbonization trades dependence on oilfields for a two-layered mineral chokepoint:
+
+- **extraction (mining):** raw transition metals are concentrated in a handful of regions—copper and lithium in chile, lithium in australia, cobalt in the democratic republic of the congo—where ore grades are falling and new mines take over a decade to permit and build.
+- **processing (refining):** raw ore is useless until it is smelted and chemically purified into battery- or grid-grade material—and here china holds the decisive bottleneck. even lithium mined in allied australia or copper dug in chile is routinely shipped to china for chemical refining before returning to western factories. in chapter 11 (&quot;the hole&quot;), conway travels to chuquicamata (&quot;chuqui&quot;) in chile&#x27;s atacama desert, a century-old copper mine that began as a hill and has been carved into a terraced crater longer and wider than new york&#x27;s central park—and deep enough to swallow dubai&#x27;s burj khalifa. the pit expanded so relentlessly that the original mining town beside it eventually had to be evacuated and turned into a ghost town.
+
+over its lifetime, chuquicamata has produced roughly one out of every 13 grams of copper ever mined from the earth&#x27;s crust. yet unlike iron ore, which often runs around 60% iron, copper ore at pits like chuqui contains barely 0.6% copper. yielding a single tonne of the metal that wires our grids and data centers requires blasting, hauling, and chemically processing vast mountains of barren rock—heavily mechanized, increasingly automated, and tucked away in a remote desert, invisible to the &quot;ethereal&quot; cities it powers. viewing energy geopolitics through physical tonnage exposes blind spots that carbon-only narratives miss. on one calculation conway highlights, humanity will need to mine more copper over the next 22 years than it extracted across the entire previous 5,000 years of human history—and globally, we already exploit roughly six tonnes of non-fuel materials for every tonne of fossil fuels.
+
+for western policymakers and corporate leaders, the strategic vulnerability is not just geology; it is industrial atrophy. by outsourcing dirty, energy-intensive smelting and chemical refining over the past three decades to keep domestic environments clean, europe and the united states handed china commanding leverage over the midstream bottlenecks—lithium, cobalt, and rare-earth processing—that every clean-tech supply chain must pass through. the strongest pushback rests on a crucial physical difference between fossil fuels and metals: oil is extracted to be burned once and gone forever, whereas copper and lithium are mined to build durable stocks—power grids, turbines, and batteries—that run for decades and can be recycled. a steep upfront mining wave does not mean permanent, oil-style replenishment forever.
+
+conway anticipates this &quot;circular economy&quot; rebuttal, countering on grounds of physics and scale that 100% closed-loop recycling is impossible because materials inevitably degrade or scatter in use—and that clean-energy demand is growing far too fast for scrap alone to meet the next two decades&#x27; buildout. even so, critics note that conway&#x27;s warning can understate how quickly chemistry adapts under price pressure: automakers have already shifted rapidly toward cobalt-free lfp (lithium iron phosphate) batteries and are developing sodium-ion alternatives, suggesting that today&#x27;s mineral bottlenecks—while real—are moving targets rather than permanent traps. for every tonne of fossil fuels, we exploit 6 tonnes of other materials – mostly sand and stone, but also metals, salts and chemicals. even as we citizens of the ethereal world pare back our consumption of fossil fuels we have redoubled our consumption of everything else. but, somehow, we have deluded ourselves into believing precisely the opposite.">
+        <div class="flex items-start justify-between gap-3 post-header" tabindex="0" role="button" aria-expanded="true" aria-controls="body-2026-12-17-material-world-mineral-geopolitics" onclick="togglePost(this.closest('.post-card').getAttribute('data-post-id'))" onkeydown="handlePostKeydown(event, this.closest('.post-card').getAttribute('data-post-id'))">
+          <div class="min-w-0 flex-1">
+            <div class="kicker-line">GEOPOLITICS · FT 2023 SHORTLIST</div>
+            <div class="flex items-center gap-2">
+              <span id="arrow-2026-12-17-material-world-mineral-geopolitics" class="chevron-wrap open">
+                <svg class="chevron-svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"></path>
+                </svg>
+              </span>
+              <h2 class="post-title">Green tech doesn&#x27;t end resource geopolitics—it moves the chokepoints</h2>
+            </div>
+            <div class="post-subline muted-text">
+              <span><strong>Material World: A Substantial Story of Our Past and Future</strong> · Ed Conway</span>
+            </div>
+            <div class="flex items-center gap-1-5 flex-wrap post-tags-row" onclick="event.stopPropagation()">
+              <button type="button" class="category-tag" data-tag="#geopolitics" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #geopolitics">#geopolitics</button> <button type="button" class="category-tag" data-tag="#energy-transition" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #energy-transition">#energy-transition</button> <button type="button" class="category-tag" data-tag="#supply-chains" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #supply-chains">#supply-chains</button> <button type="button" class="category-tag" data-tag="#critical-minerals" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #critical-minerals">#critical-minerals</button> <button type="button" class="category-tag" data-tag="#ft-2023-shortlist" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #ft-2023-shortlist">#ft-2023-shortlist</button>
+            </div>
+          </div>
+          <div class="muted-text shrink-0 post-meta-right" onclick="event.stopPropagation()">
+            <div class="flex items-center justify-end gap-1">
+              <span class="font-mono">2026-12-17</span>
+              <a class="more-pill" href="entries/2026-12-17-material-world-mineral-geopolitics.html" title="Open standalone entry page">Entry ↗</a>
+              <button type="button" class="more-pill" onclick="copyPostHashLink(this.closest('.post-card').getAttribute('data-post-id'), event)" title="Copy deep link (#post=2026-12-17-material-world-mineral-geopolitics)">#</button>
+            </div>
+            <div class="post-word-count">717 words</div>
+          </div>
+        </div>
+        <div id="body-2026-12-17-material-world-mineral-geopolitics" class="markdown-body post-body">
+          <div class="idea-section">
+            <h4 class="md-h2">Core Idea</h4>
+            <p class="md-p">Pop the hood of an electric vehicle and compare it with a conventional gas car: the gas car carries roughly a mile of copper wire, whereas the EV needs three to four times as much—and replacing a single 100-megawatt natural gas power plant (~50 tonnes of copper) with onshore wind turbines requires roughly 540 tonnes of copper, about ten times as much (and roughly three times more than that offshore). In Material World, British economics journalist Ed Conway punctures one of the most comforting myths of the twenty-first century: that software, cloud computing, and clean energy are making the global economy &quot;weightless.&quot;</p>
+<p class="md-p">Conway splits today&#x27;s economy into two halves—the &quot;ethereal world&quot; of apps, services, and financial flows, and the &quot;Material World&quot; of six foundational substances (sand, salt, iron, copper, oil, and lithium) that physically sustain it. Far from freeing nations from resource geopolitics, decarbonization trades dependence on oilfields for a two-layered mineral chokepoint:</p>
+<ul class="md-ul">
+              <li><strong>Extraction (mining):</strong> Raw transition metals are concentrated in a handful of regions—copper and lithium in Chile, lithium in Australia, cobalt in the Democratic Republic of the Congo—where ore grades are falling and new mines take over a decade to permit and build.</li>
+              <li><strong>Processing (refining):</strong> Raw ore is useless until it is smelted and chemically purified into battery- or grid-grade material—and here China holds the decisive bottleneck. Even lithium mined in allied Australia or copper dug in Chile is routinely shipped to China for chemical refining before returning to Western factories.</li>
+            </ul>
+          </div>
+
+          <div class="idea-section">
+            <h4 class="md-h2">Example from the Book</h4>
+            <p class="md-p">In Chapter 11 (&quot;The Hole&quot;), Conway travels to Chuquicamata (&quot;Chuqui&quot;) in Chile&#x27;s Atacama Desert, a century-old copper mine that began as a hill and has been carved into a terraced crater longer and wider than New York&#x27;s Central Park—and deep enough to swallow Dubai&#x27;s Burj Khalifa. The pit expanded so relentlessly that the original mining town beside it eventually had to be evacuated and turned into a ghost town.</p>
+<p class="md-p">Over its lifetime, Chuquicamata has produced roughly one out of every 13 grams of copper ever mined from the Earth&#x27;s crust. Yet unlike iron ore, which often runs around 60% iron, copper ore at pits like Chuqui contains barely 0.6% copper. Yielding a single tonne of the metal that wires our grids and data centers requires blasting, hauling, and chemically processing vast mountains of barren rock—heavily mechanized, increasingly automated, and tucked away in a remote desert, invisible to the &quot;ethereal&quot; cities it powers.</p>
+          </div>
+          <div class="idea-grid">
+            <div class="idea-box idea-box-for">
+              <h4 class="md-h2">Argue For</h4>
+              <p class="md-p">Viewing energy geopolitics through physical tonnage exposes blind spots that carbon-only narratives miss. On one calculation Conway highlights, humanity will need to mine more copper over the next 22 years than it extracted across the entire previous 5,000 years of human history—and globally, we already exploit roughly six tonnes of non-fuel materials for every tonne of fossil fuels.</p>
+<p class="md-p">For Western policymakers and corporate leaders, the strategic vulnerability is not just geology; it is industrial atrophy. By outsourcing dirty, energy-intensive smelting and chemical refining over the past three decades to keep domestic environments clean, Europe and the United States handed China commanding leverage over the midstream bottlenecks—lithium, cobalt, and rare-earth processing—that every clean-tech supply chain must pass through.</p>
+            </div>
+            <div class="idea-box idea-box-against">
+              <h4 class="md-h2">Argue Against</h4>
+              <p class="md-p">The strongest pushback rests on a crucial physical difference between fossil fuels and metals: oil is extracted to be burned once and gone forever, whereas copper and lithium are mined to build durable stocks—power grids, turbines, and batteries—that run for decades and can be recycled. A steep upfront mining wave does not mean permanent, oil-style replenishment forever.</p>
+<p class="md-p">Conway anticipates this &quot;circular economy&quot; rebuttal, countering on grounds of physics and scale that 100% closed-loop recycling is impossible because materials inevitably degrade or scatter in use—and that clean-energy demand is growing far too fast for scrap alone to meet the next two decades&#x27; buildout. Even so, critics note that Conway&#x27;s warning can understate how quickly chemistry adapts under price pressure: automakers have already shifted rapidly toward cobalt-free LFP (lithium iron phosphate) batteries and are developing sodium-ion alternatives, suggesting that today&#x27;s mineral bottlenecks—while real—are moving targets rather than permanent traps.</p>
+            </div>
+          </div>
+          <blockquote class="quote-block">
+            <p>“For every tonne of fossil fuels, we exploit 6 tonnes of other materials – mostly sand and stone, but also metals, salts and chemicals. Even as we citizens of the ethereal world pare back our consumption of fossil fuels we have redoubled our consumption of everything else. But, somehow, we have deluded ourselves into believing precisely the opposite.”</p>
+            <footer>— Ed Conway, Material World (2023), Introduction</footer>
+          </blockquote>
+          <div class="post-footer flex items-center justify-end gap-2 muted-text">
+            <span class="font-mono" style="font-size: 11px;">#2026-12-17-material-world-mineral-geopolitics</span>
+          </div>
+        </div>
+      </article>
       <article id="post-2026-12-16-amazon-flywheel-marketplace" class="wiki-card post-card" data-post-id="2026-12-16-amazon-flywheel-marketplace" data-tags="#corporate-strategy,#platforms,#flywheel,#moats,#nyt-2013-notable" data-book="The Everything Store: Jeff Bezos and the Age of Amazon" data-search="2026-12-16 invite competitors onto your shelf to spin a flywheel the everything store: jeff bezos and the age of amazon brad stone nyt 2013 notable book #corporate-strategy #platforms #flywheel #moats #nyt-2013-notable picture a walmart ceo inviting a rival merchant to set up a folding table right inside walmart&#x27;s aisles—selling the exact same toaster for $5 less. every traditional retail instinct screams suicide. yet in november 2000, jeff bezos did the digital equivalent at amazon—and turned apparent self-cannibalization into one of the most durable strategic moats in modern business.
 
 in the everything store, journalist brad stone traces how bezos stopped optimizing for margin on each individual sale and instead built a flywheel—a self-reinforcing loop inspired by management author jim collins&#x27;s 2001 visit to an amazon offsite (chapter 4, &quot;milliravi&quot;). compare how a linear retailer and a flywheel platform react when an outside seller can offer a popular blender for $5 less: a traditional retailer blocks the rival to protect gross margin; a flywheel operator puts the rival&#x27;s listing right beside its own because lower prices accelerate four interlocking gears:
@@ -922,11 +1000,11 @@ equally powerful, the flywheel compounds across adjacent bets. when cfo warren j
 stone does not gloss over this friction in the everything store. he documents how amazon&#x27;s automated price-matching and third-party listings squeezed premium brands such as german cutlery maker wüsthof—whose executives protested when unauthorized marketplace sellers undercut authorized prices and amazon&#x27;s algorithms matched the lower prices anyway, eventually prompting wüsthof to pull its direct supply—and chronicles how amazon&#x27;s ruthless treatment of rivals and suppliers stirred growing unease.
 
 while stone&#x27;s reporting captures the tension clearly, the decade after publication proved the risk runs deeper than bruised supplier relations. as regulators in the u.s. and europe later scrutinized self-preferencing and whether amazon tapped third-party data to launch competing private-label products, the lesson sharpened: once a flywheel reaches dominant scale, the same relentless customer focus that built the moat can trigger antitrust backlash against gatekeeper power. if somebody else can sell it cheaper than us, we should let them and figure out how they are able to do it.">
-        <div class="flex items-start justify-between gap-3 post-header" tabindex="0" role="button" aria-expanded="true" aria-controls="body-2026-12-16-amazon-flywheel-marketplace" onclick="togglePost(this.closest('.post-card').getAttribute('data-post-id'))" onkeydown="handlePostKeydown(event, this.closest('.post-card').getAttribute('data-post-id'))">
+        <div class="flex items-start justify-between gap-3 post-header" tabindex="0" role="button" aria-expanded="false" aria-controls="body-2026-12-16-amazon-flywheel-marketplace" onclick="togglePost(this.closest('.post-card').getAttribute('data-post-id'))" onkeydown="handlePostKeydown(event, this.closest('.post-card').getAttribute('data-post-id'))">
           <div class="min-w-0 flex-1">
             <div class="kicker-line">CORPORATE STRATEGY · NYT 2013 NOTABLE BOOK</div>
             <div class="flex items-center gap-2">
-              <span id="arrow-2026-12-16-amazon-flywheel-marketplace" class="chevron-wrap open">
+              <span id="arrow-2026-12-16-amazon-flywheel-marketplace" class="chevron-wrap">
                 <svg class="chevron-svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
                   <path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"></path>
                 </svg>
@@ -949,7 +1027,7 @@ while stone&#x27;s reporting captures the tension clearly, the decade after publ
             <div class="post-word-count">776 words</div>
           </div>
         </div>
-        <div id="body-2026-12-16-amazon-flywheel-marketplace" class="markdown-body post-body">
+        <div id="body-2026-12-16-amazon-flywheel-marketplace" class="hidden markdown-body post-body">
           <div class="idea-section">
             <h4 class="md-h2">Core Idea</h4>
             <p class="md-p">Picture a Walmart CEO inviting a rival merchant to set up a folding table right inside Walmart&#x27;s aisles—selling the exact same toaster for $5 less. Every traditional retail instinct screams suicide. Yet in November 2000, Jeff Bezos did the digital equivalent at Amazon—and turned apparent self-cannibalization into one of the most durable strategic moats in modern business.</p>
