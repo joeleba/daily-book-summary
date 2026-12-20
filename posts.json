@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "queue": [],
   "posts": [
     {
@@ -863,6 +863,28 @@
       "argument_against": "Critics such as tech researcher Tim Hwang (*Subprime Attention Crisis*) and writer Evgeny Morozov argue Zuboff takes Silicon Valley's own sales pitch too literally. Rather than wielding near-omnipotent behavioral control, programmatic ad-tech is riddled with bot fraud, noisy correlations, and diminishing returns—and empirical marketing studies often find that behavioral targeting delivers only modest lifts over simple contextual ads.\n\nZuboff does anticipate the imperfection objection in the book, arguing that imperfect predictions only push surveillance capitalists harder toward active behavioral modification to manufacture \"certainty.\" Yet that rebuttal only partly holds up: confusing an industry's *ambition* with its actual *precision* overstates algorithmic mind-control while underplaying more ordinary economic forces. As Morozov notes, Big Tech's trillion-dollar rents also reflect classic network-effect monopolies and distribution lock-in—not just an unprecedented mutation of capitalism—and many users still knowingly trade data for genuine consumer value in free search, maps, and AI tools.",
       "quote": "Forget the cliché that if it's free, 'You are the product.' You are not the product; you are the abandoned carcass. The 'product' derives from the surplus that is ripped from your life.",
       "quote_source": "Shoshana Zuboff, The Age of Surveillance Capitalism (2019), Chapter 13",
+      "fact_checked": true
+    },
+    {
+      "id": "2026-12-20-capital-r-greater-than-g",
+      "date": "2026-12-20",
+      "title": "When capital outruns growth, the past devours the future",
+      "book": "Capital in the Twenty-First Century",
+      "author": "Thomas Piketty",
+      "award": "FT 2014 Winner",
+      "tags": [
+        "#macroeconomics",
+        "#wealth-inequality",
+        "#economic-history",
+        "#capital-markets",
+        "#ft-2014-winner"
+      ],
+      "core_idea": "For decades after World War II, economists treated narrowing inequality as capitalism’s natural destination—assuming that once nations industrialized, broad prosperity would follow automatically. In *Capital in the Twenty-First Century*, French economist Thomas Piketty flips that comforting arc upside down: the egalitarian mid-20th century was not capitalism’s normal equilibrium, but a temporary detour carved out by two world wars, depression, and steep progressive taxes.\n\nPiketty’s central engine of divergence fits on a cocktail napkin: **r > g**. When the return on owned wealth outpaces economic growth, inherited fortunes compound faster than wages and output, pulling societies back toward 19th-century \"patrimonial capitalism\":\n\n- **r (rate of return on capital):** The annual pre-tax yield on private wealth—rents, dividends, profits, and interest—which Piketty finds has averaged roughly 4%–5% across centuries.\n- **g (rate of economic growth):** The annual expansion of national income and output, which in mature economies averages roughly 1%–1.5% outside rare postwar or catch-up booms.\n- **The compounding gap:** Put a top earner and an heir on the same starting line. If wages grow at 1.5% a year while an inherited portfolio compounds at 5%, the heir can spend half their annual return and still watch their fortune pull steadily further ahead of earned salaries every decade.",
+      "example": "In the opening section of Chapter 7 (\"Vautrin’s Lesson\"), Piketty anchors this math in Honoré de Balzac’s 1835 novel *Père Goriot*. The cynical ex-convict Vautrin pulls aside Eugène de Rastignac, a brilliant but cash-strapped law student, to demolish his faith in meritocracy. Even if Rastignac studies relentlessly and climbs to become a royal prosecutor by age thirty, Vautrin calculates, he will earn just 5,000 francs a year—and even decades at the top of the legal profession will never buy entry into Paris’s elite. Marrying Mademoiselle Victorine, an heiress to a 1-million-franc fortune, offers a simpler shortcut: yielding the era’s standard 5% return on safe capital, that dowry spins off 50,000 francs a year—ten times a prosecutor’s salary—without lifting a finger.\n\nCross-checking Balzac against Parisian estate-tax records, Piketty shows the novelist wasn’t exaggerating. Prior to World War I, private wealth in major European economies equaled roughly six to seven years of national income (600%–700%). Wartime destruction, inflation, and heavy taxation crushed that ratio to roughly two to three years by 1950—before slowing growth and rebounding asset prices lifted countries like Britain and France back toward five to six years of national income by 2010.",
+      "argument_for": "Piketty’s framework explains why the postwar golden age is so hard to repeat. Fast economic growth (g) relies on two engines: population growth and productivity surges. As rich economies age and slow toward 1%–1.5% annual growth while global capital markets keep r near 4%–5%, the math quietly tilts back toward existing asset holders over young earners.\n\nScale widens the gap further. As Piketty documents using U.S. university endowments, mega-fortunes can afford sophisticated management and illiquid investments that earn higher average returns than small savers’ accounts—meaning capital doesn’t just outrun labor, big capital outruns small capital too.",
+      "argument_against": "The sharpest empirical pushback came from economist Matthew Rognlie (then an MIT PhD student) in a landmark 2015 Brookings paper. Adjusting for depreciation and breaking capital down by sector across G7 economies, Rognlie showed that since the mid-20th century, the rise in capital’s net share of national income was driven almost entirely by **housing**—not factories, software, or corporate monopolies. Strip out real estate, and net capital’s share stayed roughly flat. That reframes the core divide from \"capitalists versus workers\" to \"homeowners versus renters\" in supply-constrained cities, pointing toward zoning reform rather than Piketty’s signature global wealth tax.\n\nPiketty explicitly anticipates several limits to his own formula: he stresses that r > g is a historical tendency rather than an automatic law—one that wars, shocks, and political institutions can override—and he concedes that America’s post-1970 inequality surge owed heavily to \"supermanager\" executive pay rather than inherited wealth alone. Yet those concessions cut both ways: once you grant that local land-use scarcity and corporate pay norms do much of the heavy lifting, the neat r > g equation carries far less explanatory weight than its headline fame suggests.",
+      "quote": "Once constituted, capital reproduces itself faster than output increases. The past devours the future.",
+      "quote_source": "Thomas Piketty, Capital in the Twenty-First Century (2014), Conclusion",
       "fact_checked": true
     }
   ]
