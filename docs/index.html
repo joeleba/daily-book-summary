@@ -757,18 +757,17 @@
         <div class="flex items-center gap-2 flex-wrap" style="margin-bottom: 5px;">
           <span class="econ-brand-pill">Reading Brief</span>
           <div class="stat-strip" aria-label="Reading log counts">
-            <span class="stat-item">Posts <strong id="hdrPostsCount">30</strong></span>
+            <span class="stat-item">Posts <strong id="hdrPostsCount">31</strong></span>
             <span class="muted-text">·</span>
-            <span class="stat-item">Books <strong>30</strong></span>
+            <span class="stat-item">Books <strong>31</strong></span>
             <span class="muted-text">·</span>
-            <span class="stat-item">Tags <strong>95</strong></span>
-            <span class="muted-text">·</span>
-            <span class="stat-item">Queued <strong>1</strong></span>
+            <span class="stat-item">Tags <strong>98</strong></span>
+
           </div>
         </div>
         <h1 class="masthead-title">Daily Book Ideas</h1>
         <div style="font-size: 12.5px; margin-top: 3px;" class="muted-text">
-          One distilled book idea every day · updated <code>2026-12-21</code>
+          One distilled book idea every day · updated <code>2026-12-22</code>
         </div>
       </div>
       <div class="flex items-center gap-2 flex-wrap">
@@ -802,7 +801,7 @@
         <button type="button" class="action-btn" onclick="expandCollapseAll(false)">Collapse All</button>
         <button type="button" class="action-btn" onclick="resetFilters()">Reset</button>
       </div>
-      <div id="visibleCountLabel" class="muted-text" style="font-size: 12px;">Showing 30 of 30</div>
+      <div id="visibleCountLabel" class="muted-text" style="font-size: 12px;">Showing 31 of 31</div>
     </div>
 
     <!-- Hashtag Filter Bar (collapsible on mobile) -->
@@ -811,23 +810,23 @@
         <span class="flex items-center gap-2">
           <span>Filter by tag</span>
           <span id="tagToggleActive" class="tag-toggle-active">#all</span>
-          <span class="pill-count">95</span>
+          <span class="pill-count">98</span>
         </span>
         <span class="tag-toggle-chevron" aria-hidden="true">▾</span>
       </button>
       <div id="tagFilterBar" class="tag-filter-bar" role="group" aria-label="Filter by hashtag">
         <button type="button" class="tag-pill active" data-tag="all" onclick="setTagFilter('all')">
-          #all <span class="pill-count">30</span>
+          #all <span class="pill-count">31</span>
         </button>
       <button type="button" class="tag-pill" data-tag="#macroeconomics" onclick="setTagFilter(this.getAttribute('data-tag'))">#macroeconomics <span class="pill-count">9</span></button>
       <button type="button" class="tag-pill" data-tag="#geopolitics" onclick="setTagFilter(this.getAttribute('data-tag'))">#geopolitics <span class="pill-count">8</span></button>
       <button type="button" class="tag-pill" data-tag="#economic-history" onclick="setTagFilter(this.getAttribute('data-tag'))">#economic-history <span class="pill-count">5</span></button>
       <button type="button" class="tag-pill" data-tag="#leadership" onclick="setTagFilter(this.getAttribute('data-tag'))">#leadership <span class="pill-count">5</span></button>
+      <button type="button" class="tag-pill" data-tag="#reader-pick" onclick="setTagFilter(this.getAttribute('data-tag'))">#reader-pick <span class="pill-count">5</span></button>
+      <button type="button" class="tag-pill" data-tag="#strategy" onclick="setTagFilter(this.getAttribute('data-tag'))">#strategy <span class="pill-count">5</span></button>
       <button type="button" class="tag-pill" data-tag="#ai" onclick="setTagFilter(this.getAttribute('data-tag'))">#ai <span class="pill-count">4</span></button>
       <button type="button" class="tag-pill" data-tag="#decision-science" onclick="setTagFilter(this.getAttribute('data-tag'))">#decision-science <span class="pill-count">4</span></button>
       <button type="button" class="tag-pill" data-tag="#innovation" onclick="setTagFilter(this.getAttribute('data-tag'))">#innovation <span class="pill-count">4</span></button>
-      <button type="button" class="tag-pill" data-tag="#reader-pick" onclick="setTagFilter(this.getAttribute('data-tag'))">#reader-pick <span class="pill-count">4</span></button>
-      <button type="button" class="tag-pill" data-tag="#strategy" onclick="setTagFilter(this.getAttribute('data-tag'))">#strategy <span class="pill-count">4</span></button>
       <button type="button" class="tag-pill" data-tag="#cognitive-bias" onclick="setTagFilter(this.getAttribute('data-tag'))">#cognitive-bias <span class="pill-count">3</span></button>
       <button type="button" class="tag-pill" data-tag="#ft-2023-shortlist" onclick="setTagFilter(this.getAttribute('data-tag'))">#ft-2023-shortlist <span class="pill-count">3</span></button>
       <button type="button" class="tag-pill" data-tag="#behavioral-economics" onclick="setTagFilter(this.getAttribute('data-tag'))">#behavioral-economics <span class="pill-count">2</span></button>
@@ -887,6 +886,7 @@
       <button type="button" class="tag-pill" data-tag="#institutions" onclick="setTagFilter(this.getAttribute('data-tag'))">#institutions <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#international-relations" onclick="setTagFilter(this.getAttribute('data-tag'))">#international-relations <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#judgment" onclick="setTagFilter(this.getAttribute('data-tag'))">#judgment <span class="pill-count">1</span></button>
+      <button type="button" class="tag-pill" data-tag="#leverage" onclick="setTagFilter(this.getAttribute('data-tag'))">#leverage <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#moats" onclick="setTagFilter(this.getAttribute('data-tag'))">#moats <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#modularity" onclick="setTagFilter(this.getAttribute('data-tag'))">#modularity <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#monetary-policy" onclick="setTagFilter(this.getAttribute('data-tag'))">#monetary-policy <span class="pill-count">1</span></button>
@@ -911,14 +911,91 @@
       <button type="button" class="tag-pill" data-tag="#synthetic-biology" onclick="setTagFilter(this.getAttribute('data-tag'))">#synthetic-biology <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#talent" onclick="setTagFilter(this.getAttribute('data-tag'))">#talent <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#tech-business-models" onclick="setTagFilter(this.getAttribute('data-tag'))">#tech-business-models <span class="pill-count">1</span></button>
+      <button type="button" class="tag-pill" data-tag="#tech-economics" onclick="setTagFilter(this.getAttribute('data-tag'))">#tech-economics <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#tech-governance" onclick="setTagFilter(this.getAttribute('data-tag'))">#tech-governance <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#venture-capital" onclick="setTagFilter(this.getAttribute('data-tag'))">#venture-capital <span class="pill-count">1</span></button>
+      <button type="button" class="tag-pill" data-tag="#wealth-creation" onclick="setTagFilter(this.getAttribute('data-tag'))">#wealth-creation <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#wealth-inequality" onclick="setTagFilter(this.getAttribute('data-tag'))">#wealth-inequality <span class="pill-count">1</span></button>
       </div>
     </div>
 
     <!-- Posts Feed -->
     <main id="postsContainer" class="grid-1">
+      <article id="post-2026-12-22-naval-permissionless-leverage" class="wiki-card post-card" data-post-id="2026-12-22-naval-permissionless-leverage" data-tags="#leverage,#wealth-creation,#tech-economics,#strategy,#reader-pick" data-book="The Almanack of Naval Ravikant: A Guide to Wealth and Happiness" data-search="2026-12-22 permissionless leverage decouples wealth from hours worked the almanack of naval ravikant: a guide to wealth and happiness eric jorgenson reader pick · 2020 #leverage #wealth-creation #tech-economics #strategy #reader-pick two people can put in the exact same sixty-hour week and walk away with outcomes a thousand times apart—not because one works a thousand times harder, but because one is pulling a longer lever. in *the almanack of naval ravikant* (compiled by eric jorgenson), angellist co-founder and investor naval ravikant argues that you will never get rich renting out your time. lasting wealth requires owning equity paired with leverage—force multipliers that decouple what you earn from the hours you work.
+
+ravikant divides leverage into three broad classes—contrasting old, &quot;permissioned&quot; levers with modern, &quot;permissionless&quot; ones. picture a sharp financial analyst trying to scale a single great investing insight:
+
+- **labor (permissioned):** hiring people to work for you—the oldest and messiest lever. our analyst can build a 50-person advisory firm, but every employee has to choose to follow them, dragging them into constant management friction.
+- **capital (permissioned):** deploying money to amplify decisions—the defining lever of 20th-century fortunes. our analyst can launch a hedge fund, but only after persuading outside investors to trust them with millions.
+- **code &amp; media (permissionless):** products with zero marginal cost of replication—software, podcasts, books, and videos. our analyst can launch an investing newsletter or ship a portfolio-screening app tonight from a laptop, needing nobody’s permission to reach millions while they sleep. in part i (&quot;find a position of leverage&quot;), ravikant illustrates this shift by contrasting two generations of fortunes. in the last generation, wealth came from capital leverage—exemplified by warren buffett, who spent decades building enough public credibility and trust for people to put vast pools of capital behind his judgment.
+
+today’s breakout fortunes come from permissionless leverage. on the media side, ravikant points to podcaster joe rogan—reaching a massive audience and earning $50 million to $100 million a year from his podcast (a scale underscored when spotify signed his exclusive licensing deal in 2020). on the code side, he cites jeff bezos, mark zuckerberg, larry page, sergey brin, bill gates, and steve jobs, whose empires compounded through software running around the clock—what ravikant calls an &quot;army of robots&quot; already packed into data centers, waiting for anyone who can write code to command them. permissionless leverage is the great equalizer of the internet era: for the first time, a solo builder with a laptop commands distribution and computing scale that once required a fortune 500 balance sheet or a television network. because code and media replicate at near-zero marginal cost, they reward &quot;specific knowledge&quot;—idiosyncratic skills built through genuine curiosity rather than standardized credentials—and turn small advantages in insight into compounding returns without the overhead of managing thousands of employees. generative ai only sharpens the thesis, lowering the technical barrier to commanding that software &quot;army of robots.&quot; zero marginal cost cuts both ways: when anyone can launch a podcast or ship an app without permission, supply explodes into winner-take-all noise. for every joe rogan or billionaire founder, tens of thousands of creators and indie developers earn almost nothing—and permissionless tools do not abolish gatekeepers so much as swap old ones (banks, publishers) for algorithmic ones (apple’s app store, youtube, spotify, x).
+
+ravikant anticipates a related danger in the book, warning that &quot;leverage is a force multiplier for your judgment&quot;—meaning bad judgment under high leverage simply accelerates a crash. that caveat holds up well on downside risk, yet it still leaves two blind spots: heavy survivorship bias (celebrating rare breakouts while underplaying timing and luck) and the reality that much of the physical economy—hospitals, power grids, childcare, semiconductor fabs—still depends on permissioned capital and human labor that code cannot replicate away. code and media are permissionless leverage. they’re the leverage behind the newly rich. you can create software and media that works for you while you sleep.">
+        <div class="flex items-start justify-between gap-3 post-header" tabindex="0" role="button" aria-expanded="true" aria-controls="body-2026-12-22-naval-permissionless-leverage" onclick="togglePost(this.closest('.post-card').getAttribute('data-post-id'))" onkeydown="handlePostKeydown(event, this.closest('.post-card').getAttribute('data-post-id'))">
+          <div class="min-w-0 flex-1">
+            <div class="kicker-line">LEVERAGE · READER PICK · 2020</div>
+            <div class="flex items-center gap-2">
+              <span id="arrow-2026-12-22-naval-permissionless-leverage" class="chevron-wrap open">
+                <svg class="chevron-svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"></path>
+                </svg>
+              </span>
+              <h2 class="post-title">Permissionless leverage decouples wealth from hours worked</h2>
+            </div>
+            <div class="post-subline muted-text">
+              <span><strong>The Almanack of Naval Ravikant: A Guide to Wealth and Happiness</strong> · Eric Jorgenson</span>
+            </div>
+            <div class="flex items-center gap-1-5 flex-wrap post-tags-row" onclick="event.stopPropagation()">
+              <button type="button" class="category-tag" data-tag="#leverage" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #leverage">#leverage</button> <button type="button" class="category-tag" data-tag="#wealth-creation" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #wealth-creation">#wealth-creation</button> <button type="button" class="category-tag" data-tag="#tech-economics" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #tech-economics">#tech-economics</button> <button type="button" class="category-tag" data-tag="#strategy" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #strategy">#strategy</button> <button type="button" class="category-tag" data-tag="#reader-pick" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #reader-pick">#reader-pick</button>
+            </div>
+          </div>
+          <div class="muted-text shrink-0 post-meta-right" onclick="event.stopPropagation()">
+            <div class="flex items-center justify-end gap-1">
+              <span class="font-mono">2026-12-22</span>
+              <a class="more-pill" href="entries/2026-12-22-naval-permissionless-leverage.html" title="Open standalone entry page">Entry ↗</a>
+              <button type="button" class="more-pill" onclick="copyPostHashLink(this.closest('.post-card').getAttribute('data-post-id'), event)" title="Copy deep link (#post=2026-12-22-naval-permissionless-leverage)">#</button>
+            </div>
+            <div class="post-word-count">616 words</div>
+          </div>
+        </div>
+        <div id="body-2026-12-22-naval-permissionless-leverage" class="markdown-body post-body">
+          <div class="idea-section">
+            <h4 class="md-h2">Core Idea</h4>
+            <p class="md-p">Two people can put in the exact same sixty-hour week and walk away with outcomes a thousand times apart—not because one works a thousand times harder, but because one is pulling a longer lever. In *The Almanack of Naval Ravikant* (compiled by Eric Jorgenson), AngelList co-founder and investor Naval Ravikant argues that you will never get rich renting out your time. Lasting wealth requires owning equity paired with leverage—force multipliers that decouple what you earn from the hours you work.</p>
+<p class="md-p">Ravikant divides leverage into three broad classes—contrasting old, &quot;permissioned&quot; levers with modern, &quot;permissionless&quot; ones. Picture a sharp financial analyst trying to scale a single great investing insight:</p>
+<ul class="md-ul">
+              <li><strong>Labor (permissioned):</strong> Hiring people to work for you—the oldest and messiest lever. Our analyst can build a 50-person advisory firm, but every employee has to choose to follow them, dragging them into constant management friction.</li>
+              <li><strong>Capital (permissioned):</strong> Deploying money to amplify decisions—the defining lever of 20th-century fortunes. Our analyst can launch a hedge fund, but only after persuading outside investors to trust them with millions.</li>
+              <li><strong>Code &amp; media (permissionless):</strong> Products with zero marginal cost of replication—software, podcasts, books, and videos. Our analyst can launch an investing newsletter or ship a portfolio-screening app tonight from a laptop, needing nobody’s permission to reach millions while they sleep.</li>
+            </ul>
+          </div>
+
+          <div class="idea-section">
+            <h4 class="md-h2">Example from the Book</h4>
+            <p class="md-p">In Part I (&quot;Find a Position of Leverage&quot;), Ravikant illustrates this shift by contrasting two generations of fortunes. In the last generation, wealth came from capital leverage—exemplified by Warren Buffett, who spent decades building enough public credibility and trust for people to put vast pools of capital behind his judgment.</p>
+<p class="md-p">Today’s breakout fortunes come from permissionless leverage. On the media side, Ravikant points to podcaster Joe Rogan—reaching a massive audience and earning $50 million to $100 million a year from his podcast (a scale underscored when Spotify signed his exclusive licensing deal in 2020). On the code side, he cites Jeff Bezos, Mark Zuckerberg, Larry Page, Sergey Brin, Bill Gates, and Steve Jobs, whose empires compounded through software running around the clock—what Ravikant calls an &quot;army of robots&quot; already packed into data centers, waiting for anyone who can write code to command them.</p>
+          </div>
+          <div class="idea-grid">
+            <div class="idea-box idea-box-for">
+              <h4 class="md-h2">Argue For</h4>
+              <p class="md-p">Permissionless leverage is the great equalizer of the internet era: for the first time, a solo builder with a laptop commands distribution and computing scale that once required a Fortune 500 balance sheet or a television network. Because code and media replicate at near-zero marginal cost, they reward &quot;specific knowledge&quot;—idiosyncratic skills built through genuine curiosity rather than standardized credentials—and turn small advantages in insight into compounding returns without the overhead of managing thousands of employees. Generative AI only sharpens the thesis, lowering the technical barrier to commanding that software &quot;army of robots.&quot;</p>
+            </div>
+            <div class="idea-box idea-box-against">
+              <h4 class="md-h2">Argue Against</h4>
+              <p class="md-p">Zero marginal cost cuts both ways: when anyone can launch a podcast or ship an app without permission, supply explodes into winner-take-all noise. For every Joe Rogan or billionaire founder, tens of thousands of creators and indie developers earn almost nothing—and permissionless tools do not abolish gatekeepers so much as swap old ones (banks, publishers) for algorithmic ones (Apple’s App Store, YouTube, Spotify, X).</p>
+<p class="md-p">Ravikant anticipates a related danger in the book, warning that &quot;leverage is a force multiplier for your judgment&quot;—meaning bad judgment under high leverage simply accelerates a crash. That caveat holds up well on downside risk, yet it still leaves two blind spots: heavy survivorship bias (celebrating rare breakouts while underplaying timing and luck) and the reality that much of the physical economy—hospitals, power grids, childcare, semiconductor fabs—still depends on permissioned capital and human labor that code cannot replicate away.</p>
+            </div>
+          </div>
+          <blockquote class="quote-block">
+            <p>“Code and media are permissionless leverage. They’re the leverage behind the newly rich. You can create software and media that works for you while you sleep.”</p>
+            <footer>— Naval Ravikant, in Eric Jorgenson, The Almanack of Naval Ravikant (2020), Part I: Wealth — &quot;Find a Position of Leverage&quot;</footer>
+          </blockquote>
+          <div class="post-footer flex items-center justify-end gap-2 muted-text">
+            <span class="font-mono" style="font-size: 11px;">#2026-12-22-naval-permissionless-leverage</span>
+          </div>
+        </div>
+      </article>
       <article id="post-2026-12-21-big-short-cdo-alchemy" class="wiki-card post-card" data-post-id="2026-12-21-big-short-cdo-alchemy" data-tags="#corporate-finance,#capital-allocation,#risk-management,#securitization,#economist-2010" data-book="The Big Short: Inside the Doomsday Machine" data-search="2026-12-21 financial alchemy turns correlated junk into &#x27;aaa&#x27; debt the big short: inside the doomsday machine michael lewis economist 2010 book of the year #corporate-finance #capital-allocation #risk-management #securitization #economist-2010 if you stuff a hundred shaky subprime mortgages into one box, you still own a hundred shaky mortgages. yet before 2008, wall street convinced the world&#x27;s largest pension funds, insurers, and banks that repackaging risky home loans through layers of financial engineering somehow erased the underlying risk. in *the big short*, michael lewis exposes how a lethal mix of flawed correlation models and fee-driven incentives turned wall street&#x27;s securitization machine into a &quot;doomsday machine.&quot;
 
 the trick was not hiding bad loans in the dark—it was laundering their credit ratings in plain sight across three steps:
@@ -936,11 +1013,11 @@ eisman realized the market was not merely mispricing risk; it had built a fee-fu
 equally sharp is the modeling lesson: diversification only works when failure modes are independent. treating geographically scattered mortgages as uncorrelated ignored a shared macro driver—a nationwide housing bubble fueled by identical loose lending standards. whenever a financial structure promises higher yield at &quot;zero&quot; extra risk, the risk has not vanished; it has been concentrated into an unmodeled tail event. securitization itself is not a scam. pooling mortgages, auto loans, or corporate loans into tranched securities legitimately spreads credit risk, deepens capital markets, and lowers borrowing costs when underwriting is disciplined and issuers retain skin in the game. even today, prime mortgage-backed securities and corporate clos—whose aaa tranches suffered zero defaults before, during, or since 2008—function without repeating the subprime collapse.
 
 critics also note that lewis&#x27;s vivid focus on wall street&#x27;s cdo alchemy underplays broader macroeconomic forces—such as global savings gluts, low interest rates, and housing policy—that inflated the bubble. lewis anticipates part of this defense by noting that many bankers and analysts genuinely trusted their own historical models rather than conspiring in bad faith—keeping tens of billions of &quot;super-senior&quot; aaa cdo exposure on their own books. that rebuttal holds up on intent, yet still leaves a gap: flawed models alone rarely sink an economy unless cheap credit and thin bank capital buffers turn a pricing error into a systemic firestorm. somehow, roughly 80 percent of what had been risky triple-b-rated bonds now looked like triple-a-rated bonds. the other 20 percent, bearing lower credit ratings, generally were more difficult to sell, but they could, incredibly, simply be piled up in yet another heap and reprocessed yet again, into more triple-a bonds.">
-        <div class="flex items-start justify-between gap-3 post-header" tabindex="0" role="button" aria-expanded="true" aria-controls="body-2026-12-21-big-short-cdo-alchemy" onclick="togglePost(this.closest('.post-card').getAttribute('data-post-id'))" onkeydown="handlePostKeydown(event, this.closest('.post-card').getAttribute('data-post-id'))">
+        <div class="flex items-start justify-between gap-3 post-header" tabindex="0" role="button" aria-expanded="false" aria-controls="body-2026-12-21-big-short-cdo-alchemy" onclick="togglePost(this.closest('.post-card').getAttribute('data-post-id'))" onkeydown="handlePostKeydown(event, this.closest('.post-card').getAttribute('data-post-id'))">
           <div class="min-w-0 flex-1">
             <div class="kicker-line">CORPORATE FINANCE · ECONOMIST 2010 BOOK OF THE YEAR</div>
             <div class="flex items-center gap-2">
-              <span id="arrow-2026-12-21-big-short-cdo-alchemy" class="chevron-wrap open">
+              <span id="arrow-2026-12-21-big-short-cdo-alchemy" class="chevron-wrap">
                 <svg class="chevron-svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
                   <path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"></path>
                 </svg>
@@ -963,7 +1040,7 @@ critics also note that lewis&#x27;s vivid focus on wall street&#x27;s cdo alchem
             <div class="post-word-count">789 words</div>
           </div>
         </div>
-        <div id="body-2026-12-21-big-short-cdo-alchemy" class="markdown-body post-body">
+        <div id="body-2026-12-21-big-short-cdo-alchemy" class="hidden markdown-body post-body">
           <div class="idea-section">
             <h4 class="md-h2">Core Idea</h4>
             <p class="md-p">If you stuff a hundred shaky subprime mortgages into one box, you still own a hundred shaky mortgages. Yet before 2008, Wall Street convinced the world&#x27;s largest pension funds, insurers, and banks that repackaging risky home loans through layers of financial engineering somehow erased the underlying risk. In *The Big Short*, Michael Lewis exposes how a lethal mix of flawed correlation models and fee-driven incentives turned Wall Street&#x27;s securitization machine into a &quot;doomsday machine.&quot;</p>

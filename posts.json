@@ -1,8 +1,6 @@
 {
-  "updated_at": "2026-12-21",
-  "queue": [
-    "The Almanack of Naval Ravikant — Eric Jorgenson"
-  ],
+  "updated_at": "2026-12-22",
+  "queue": [],
   "posts": [
     {
       "id": "2026-11-19-chip-war-chokepoints",
@@ -909,6 +907,28 @@
       "argument_against": "Securitization itself is not a scam. Pooling mortgages, auto loans, or corporate loans into tranched securities legitimately spreads credit risk, deepens capital markets, and lowers borrowing costs when underwriting is disciplined and issuers retain skin in the game. Even today, prime mortgage-backed securities and corporate CLOs—whose AAA tranches suffered zero defaults before, during, or since 2008—function without repeating the subprime collapse.\n\nCritics also note that Lewis's vivid focus on Wall Street's CDO alchemy underplays broader macroeconomic forces—such as global savings gluts, low interest rates, and housing policy—that inflated the bubble. Lewis anticipates part of this defense by noting that many bankers and analysts genuinely trusted their own historical models rather than conspiring in bad faith—keeping tens of billions of \"super-senior\" AAA CDO exposure on their own books. That rebuttal holds up on intent, yet still leaves a gap: flawed models alone rarely sink an economy unless cheap credit and thin bank capital buffers turn a pricing error into a systemic firestorm.",
       "quote": "Somehow, roughly 80 percent of what had been risky triple-B-rated bonds now looked like triple-A-rated bonds. The other 20 percent, bearing lower credit ratings, generally were more difficult to sell, but they could, incredibly, simply be piled up in yet another heap and reprocessed yet again, into more triple-A bonds.",
       "quote_source": "Michael Lewis, The Big Short: Inside the Doomsday Machine (2010), Chapter 3",
+      "fact_checked": true
+    },
+    {
+      "id": "2026-12-22-naval-permissionless-leverage",
+      "date": "2026-12-22",
+      "title": "Permissionless leverage decouples wealth from hours worked",
+      "book": "The Almanack of Naval Ravikant: A Guide to Wealth and Happiness",
+      "author": "Eric Jorgenson",
+      "award": "Reader Pick · 2020",
+      "tags": [
+        "#leverage",
+        "#wealth-creation",
+        "#tech-economics",
+        "#strategy",
+        "#reader-pick"
+      ],
+      "core_idea": "Two people can put in the exact same sixty-hour week and walk away with outcomes a thousand times apart—not because one works a thousand times harder, but because one is pulling a longer lever. In *The Almanack of Naval Ravikant* (compiled by Eric Jorgenson), AngelList co-founder and investor Naval Ravikant argues that you will never get rich renting out your time. Lasting wealth requires owning equity paired with leverage—force multipliers that decouple what you earn from the hours you work.\n\nRavikant divides leverage into three broad classes—contrasting old, \"permissioned\" levers with modern, \"permissionless\" ones. Picture a sharp financial analyst trying to scale a single great investing insight:\n\n- **Labor (permissioned):** Hiring people to work for you—the oldest and messiest lever. Our analyst can build a 50-person advisory firm, but every employee has to choose to follow them, dragging them into constant management friction.\n- **Capital (permissioned):** Deploying money to amplify decisions—the defining lever of 20th-century fortunes. Our analyst can launch a hedge fund, but only after persuading outside investors to trust them with millions.\n- **Code & media (permissionless):** Products with zero marginal cost of replication—software, podcasts, books, and videos. Our analyst can launch an investing newsletter or ship a portfolio-screening app tonight from a laptop, needing nobody’s permission to reach millions while they sleep.",
+      "example": "In Part I (\"Find a Position of Leverage\"), Ravikant illustrates this shift by contrasting two generations of fortunes. In the last generation, wealth came from capital leverage—exemplified by Warren Buffett, who spent decades building enough public credibility and trust for people to put vast pools of capital behind his judgment.\n\nToday’s breakout fortunes come from permissionless leverage. On the media side, Ravikant points to podcaster Joe Rogan—reaching a massive audience and earning $50 million to $100 million a year from his podcast (a scale underscored when Spotify signed his exclusive licensing deal in 2020). On the code side, he cites Jeff Bezos, Mark Zuckerberg, Larry Page, Sergey Brin, Bill Gates, and Steve Jobs, whose empires compounded through software running around the clock—what Ravikant calls an \"army of robots\" already packed into data centers, waiting for anyone who can write code to command them.",
+      "argument_for": "Permissionless leverage is the great equalizer of the internet era: for the first time, a solo builder with a laptop commands distribution and computing scale that once required a Fortune 500 balance sheet or a television network. Because code and media replicate at near-zero marginal cost, they reward \"specific knowledge\"—idiosyncratic skills built through genuine curiosity rather than standardized credentials—and turn small advantages in insight into compounding returns without the overhead of managing thousands of employees. Generative AI only sharpens the thesis, lowering the technical barrier to commanding that software \"army of robots.\"",
+      "argument_against": "Zero marginal cost cuts both ways: when anyone can launch a podcast or ship an app without permission, supply explodes into winner-take-all noise. For every Joe Rogan or billionaire founder, tens of thousands of creators and indie developers earn almost nothing—and permissionless tools do not abolish gatekeepers so much as swap old ones (banks, publishers) for algorithmic ones (Apple’s App Store, YouTube, Spotify, X).\n\nRavikant anticipates a related danger in the book, warning that \"leverage is a force multiplier for your judgment\"—meaning bad judgment under high leverage simply accelerates a crash. That caveat holds up well on downside risk, yet it still leaves two blind spots: heavy survivorship bias (celebrating rare breakouts while underplaying timing and luck) and the reality that much of the physical economy—hospitals, power grids, childcare, semiconductor fabs—still depends on permissioned capital and human labor that code cannot replicate away.",
+      "quote": "Code and media are permissionless leverage. They’re the leverage behind the newly rich. You can create software and media that works for you while you sleep.",
+      "quote_source": "Naval Ravikant, in Eric Jorgenson, The Almanack of Naval Ravikant (2020), Part I: Wealth — \"Find a Position of Leverage\"",
       "fact_checked": true
     }
   ]
