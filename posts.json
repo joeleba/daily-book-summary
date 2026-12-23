@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "queue": [],
   "posts": [
     {
@@ -929,6 +929,28 @@
       "argument_against": "Zero marginal cost cuts both ways: when anyone can launch a podcast or ship an app without permission, supply explodes into winner-take-all noise. For every Joe Rogan or billionaire founder, tens of thousands of creators and indie developers earn almost nothing—and permissionless tools do not abolish gatekeepers so much as swap old ones (banks, publishers) for algorithmic ones (Apple’s App Store, YouTube, Spotify, X).\n\nRavikant anticipates a related danger in the book, warning that \"leverage is a force multiplier for your judgment\"—meaning bad judgment under high leverage simply accelerates a crash. That caveat holds up well on downside risk, yet it still leaves two blind spots: heavy survivorship bias (celebrating rare breakouts while underplaying timing and luck) and the reality that much of the physical economy—hospitals, power grids, childcare, semiconductor fabs—still depends on permissioned capital and human labor that code cannot replicate away.",
       "quote": "Code and media are permissionless leverage. They’re the leverage behind the newly rich. You can create software and media that works for you while you sleep.",
       "quote_source": "Naval Ravikant, in Eric Jorgenson, The Almanack of Naval Ravikant (2020), Part I: Wealth — \"Find a Position of Leverage\"",
+      "fact_checked": true
+    },
+    {
+      "id": "2026-12-23-the-box-containerization",
+      "date": "2026-12-23",
+      "title": "A standardized metal box built globalization more than trade treaties did",
+      "book": "The Box: How the Shipping Container Made the World Smaller and the World Economy Bigger",
+      "author": "Marc Levinson",
+      "award": "FT 2006 Shortlist",
+      "tags": [
+        "#geopolitics",
+        "#trade",
+        "#supply-chains",
+        "#economic-history",
+        "#ft-2006-shortlist"
+      ],
+      "core_idea": "In 1961, ocean freight alone ate up 12% of the value of U.S. exports and 10% of U.S. imports—a hidden barrier steeper than most tariffs. In *The Box*, economist and historian Marc Levinson argues that modern globalization wasn't primarily unlocked by trade treaties or tariff cuts; it was unlocked by the standardized intermodal shipping container.\n\nThe breakthrough was never the metal box itself—boxes had existed for centuries. It was **intermodal standardization**: designing a single locked unit whose dimensions and corner fittings snapped seamlessly onto ships, railcars, truck chassis, and port cranes without ever being unpacked. Before containerization, break-bulk shipping meant armies of dockworkers hoisting individual sacks, barrels, and crates at every transfer point, racking up weeks in port, crushing labor costs, and rampant theft. Once standardized boxes slashed freight costs and made delivery times predictable, factories no longer had to hug ports or customers. Supply chains could be sliced across continents, turning East Asia into the world's workshop and redrawing the economic map of the globe.",
+      "example": "On April 26, 1956, North Carolina trucking entrepreneur Malcom McLean watched a crane at Port Newark, New Jersey hoist 58 aluminum truck bodies onto the deck of a converted World War II oil tanker, the *Ideal-X*, bound for Houston. Loading loose cargo onto a conventional ship cost **$5.83 per ton**; loading the *Ideal-X* cost **$0.158 (less than 16 cents) per ton**—a 97% collapse overnight.\n\nYet for a decade, union resistance, incompatible box sizes, and skeptical shipowners kept containerization mostly confined to U.S. coastal routes. What made it global was an unlikely geopolitical catalyst: the **Vietnam War**. In 1965, U.S. military supply ships were backed up for weeks off South Vietnam's primitive ports. In March 1967, McLean's Sea-Land Service won a $70 million Pentagon contract to run containerized supply ships to Cam Ranh Bay, clearing the logjam. Rather than sail empty ships back across the Pacific, McLean began routing his return leg through Japan in 1968—filling Pentagon-subsidized boxes with Japanese electronics, textiles, and cameras at rock-bottom backhaul rates and kickstarting East Asia's export boom.",
+      "argument_for": "Treating physical logistics as a first-order force in geopolitics explains shifts that tariff schedules alone cannot. Economists long puzzled over why international trade exploded faster than tariff reductions in the late twentieth century; Levinson shows that cutting door-to-door freight costs and transit uncertainty acted like a massive, silent tariff cut on every physical good at once.\n\nContainerization also made **just-in-time global manufacturing** possible. When parts could cross oceans on clockwork schedules for pennies per unit, firms stopped vertically integrating inside one country and began assembling products from specialized suppliers across dozens of borders—powering the industrial rise of Japan, South Korea, Taiwan, and eventually China while delivering dramatically cheaper consumer goods worldwide.",
+      "argument_against": "Frictionless trade is never free, and its gains are neither permanent nor evenly shared. Levinson himself documents the brutal creative destruction: containerization required vast, automated deepwater terminals far from downtown piers, wiping out hundreds of thousands of longshoremen jobs and gutting historic working-class port districts in New York, San Francisco, and London within two decades.\n\nMoreover, Levinson notes that the container's revolutionary effect was largely a one-time structural leap—once ships, ports, and standards converged, further freight-cost reductions plateaued. Critics also point out that hyper-optimized container networks trade resilience for efficiency: when a single megaship blocks the Suez Canal, pandemics scramble empty-box positioning, or great-power tariffs and Red Sea attacks reroute sea lanes, the very clockwork precision that made global supply chains cheap turns into a fragile geopolitical choke point.",
+      "quote": "The container is at the core of a highly automated system for moving goods from anywhere, to anywhere, with a minimum of cost and complication on the way. The container made shipping cheap, and by doing so changed the shape of the world economy.",
+      "quote_source": "Marc Levinson, The Box (2006), Chapter 1",
       "fact_checked": true
     }
   ]

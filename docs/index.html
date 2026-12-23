@@ -757,17 +757,17 @@
         <div class="flex items-center gap-2 flex-wrap" style="margin-bottom: 5px;">
           <span class="econ-brand-pill">Reading Brief</span>
           <div class="stat-strip" aria-label="Reading log counts">
-            <span class="stat-item">Posts <strong id="hdrPostsCount">31</strong></span>
+            <span class="stat-item">Posts <strong id="hdrPostsCount">32</strong></span>
             <span class="muted-text">·</span>
-            <span class="stat-item">Books <strong>31</strong></span>
+            <span class="stat-item">Books <strong>32</strong></span>
             <span class="muted-text">·</span>
-            <span class="stat-item">Tags <strong>98</strong></span>
+            <span class="stat-item">Tags <strong>100</strong></span>
 
           </div>
         </div>
         <h1 class="masthead-title">Daily Book Ideas</h1>
         <div style="font-size: 12.5px; margin-top: 3px;" class="muted-text">
-          One distilled book idea every day · updated <code>2026-12-22</code>
+          One distilled book idea every day · updated <code>2026-12-23</code>
         </div>
       </div>
       <div class="flex items-center gap-2 flex-wrap">
@@ -801,7 +801,7 @@
         <button type="button" class="action-btn" onclick="expandCollapseAll(false)">Collapse All</button>
         <button type="button" class="action-btn" onclick="resetFilters()">Reset</button>
       </div>
-      <div id="visibleCountLabel" class="muted-text" style="font-size: 12px;">Showing 31 of 31</div>
+      <div id="visibleCountLabel" class="muted-text" style="font-size: 12px;">Showing 32 of 32</div>
     </div>
 
     <!-- Hashtag Filter Bar (collapsible on mobile) -->
@@ -810,17 +810,17 @@
         <span class="flex items-center gap-2">
           <span>Filter by tag</span>
           <span id="tagToggleActive" class="tag-toggle-active">#all</span>
-          <span class="pill-count">98</span>
+          <span class="pill-count">100</span>
         </span>
         <span class="tag-toggle-chevron" aria-hidden="true">▾</span>
       </button>
       <div id="tagFilterBar" class="tag-filter-bar" role="group" aria-label="Filter by hashtag">
         <button type="button" class="tag-pill active" data-tag="all" onclick="setTagFilter('all')">
-          #all <span class="pill-count">31</span>
+          #all <span class="pill-count">32</span>
         </button>
+      <button type="button" class="tag-pill" data-tag="#geopolitics" onclick="setTagFilter(this.getAttribute('data-tag'))">#geopolitics <span class="pill-count">9</span></button>
       <button type="button" class="tag-pill" data-tag="#macroeconomics" onclick="setTagFilter(this.getAttribute('data-tag'))">#macroeconomics <span class="pill-count">9</span></button>
-      <button type="button" class="tag-pill" data-tag="#geopolitics" onclick="setTagFilter(this.getAttribute('data-tag'))">#geopolitics <span class="pill-count">8</span></button>
-      <button type="button" class="tag-pill" data-tag="#economic-history" onclick="setTagFilter(this.getAttribute('data-tag'))">#economic-history <span class="pill-count">5</span></button>
+      <button type="button" class="tag-pill" data-tag="#economic-history" onclick="setTagFilter(this.getAttribute('data-tag'))">#economic-history <span class="pill-count">6</span></button>
       <button type="button" class="tag-pill" data-tag="#leadership" onclick="setTagFilter(this.getAttribute('data-tag'))">#leadership <span class="pill-count">5</span></button>
       <button type="button" class="tag-pill" data-tag="#reader-pick" onclick="setTagFilter(this.getAttribute('data-tag'))">#reader-pick <span class="pill-count">5</span></button>
       <button type="button" class="tag-pill" data-tag="#strategy" onclick="setTagFilter(this.getAttribute('data-tag'))">#strategy <span class="pill-count">5</span></button>
@@ -829,6 +829,7 @@
       <button type="button" class="tag-pill" data-tag="#innovation" onclick="setTagFilter(this.getAttribute('data-tag'))">#innovation <span class="pill-count">4</span></button>
       <button type="button" class="tag-pill" data-tag="#cognitive-bias" onclick="setTagFilter(this.getAttribute('data-tag'))">#cognitive-bias <span class="pill-count">3</span></button>
       <button type="button" class="tag-pill" data-tag="#ft-2023-shortlist" onclick="setTagFilter(this.getAttribute('data-tag'))">#ft-2023-shortlist <span class="pill-count">3</span></button>
+      <button type="button" class="tag-pill" data-tag="#supply-chains" onclick="setTagFilter(this.getAttribute('data-tag'))">#supply-chains <span class="pill-count">3</span></button>
       <button type="button" class="tag-pill" data-tag="#behavioral-economics" onclick="setTagFilter(this.getAttribute('data-tag'))">#behavioral-economics <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#capital-allocation" onclick="setTagFilter(this.getAttribute('data-tag'))">#capital-allocation <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#communication" onclick="setTagFilter(this.getAttribute('data-tag'))">#communication <span class="pill-count">2</span></button>
@@ -840,7 +841,6 @@
       <button type="button" class="tag-pill" data-tag="#productivity" onclick="setTagFilter(this.getAttribute('data-tag'))">#productivity <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#risk" onclick="setTagFilter(this.getAttribute('data-tag'))">#risk <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#semiconductors" onclick="setTagFilter(this.getAttribute('data-tag'))">#semiconductors <span class="pill-count">2</span></button>
-      <button type="button" class="tag-pill" data-tag="#supply-chains" onclick="setTagFilter(this.getAttribute('data-tag'))">#supply-chains <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#tech-strategy" onclick="setTagFilter(this.getAttribute('data-tag'))">#tech-strategy <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#arbitrage" onclick="setTagFilter(this.getAttribute('data-tag'))">#arbitrage <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#behavioral-psychology" onclick="setTagFilter(this.getAttribute('data-tag'))">#behavioral-psychology <span class="pill-count">1</span></button>
@@ -867,6 +867,7 @@
       <button type="button" class="tag-pill" data-tag="#financial-crises" onclick="setTagFilter(this.getAttribute('data-tag'))">#financial-crises <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#flywheel" onclick="setTagFilter(this.getAttribute('data-tag'))">#flywheel <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#forecasting" onclick="setTagFilter(this.getAttribute('data-tag'))">#forecasting <span class="pill-count">1</span></button>
+      <button type="button" class="tag-pill" data-tag="#ft-2006-shortlist" onclick="setTagFilter(this.getAttribute('data-tag'))">#ft-2006-shortlist <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#ft-2011-shortlist" onclick="setTagFilter(this.getAttribute('data-tag'))">#ft-2011-shortlist <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#ft-2012-shortlist" onclick="setTagFilter(this.getAttribute('data-tag'))">#ft-2012-shortlist <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#ft-2014-winner" onclick="setTagFilter(this.getAttribute('data-tag'))">#ft-2014-winner <span class="pill-count">1</span></button>
@@ -913,6 +914,7 @@
       <button type="button" class="tag-pill" data-tag="#tech-business-models" onclick="setTagFilter(this.getAttribute('data-tag'))">#tech-business-models <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#tech-economics" onclick="setTagFilter(this.getAttribute('data-tag'))">#tech-economics <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#tech-governance" onclick="setTagFilter(this.getAttribute('data-tag'))">#tech-governance <span class="pill-count">1</span></button>
+      <button type="button" class="tag-pill" data-tag="#trade" onclick="setTagFilter(this.getAttribute('data-tag'))">#trade <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#venture-capital" onclick="setTagFilter(this.getAttribute('data-tag'))">#venture-capital <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#wealth-creation" onclick="setTagFilter(this.getAttribute('data-tag'))">#wealth-creation <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#wealth-inequality" onclick="setTagFilter(this.getAttribute('data-tag'))">#wealth-inequality <span class="pill-count">1</span></button>
@@ -921,6 +923,75 @@
 
     <!-- Posts Feed -->
     <main id="postsContainer" class="grid-1">
+      <article id="post-2026-12-23-the-box-containerization" class="wiki-card post-card" data-post-id="2026-12-23-the-box-containerization" data-tags="#geopolitics,#trade,#supply-chains,#economic-history,#ft-2006-shortlist" data-book="The Box: How the Shipping Container Made the World Smaller and the World Economy Bigger" data-search="2026-12-23 a standardized metal box built globalization more than trade treaties did the box: how the shipping container made the world smaller and the world economy bigger marc levinson ft 2006 shortlist #geopolitics #trade #supply-chains #economic-history #ft-2006-shortlist in 1961, ocean freight alone ate up 12% of the value of u.s. exports and 10% of u.s. imports—a hidden barrier steeper than most tariffs. in *the box*, economist and historian marc levinson argues that modern globalization wasn&#x27;t primarily unlocked by trade treaties or tariff cuts; it was unlocked by the standardized intermodal shipping container.
+
+the breakthrough was never the metal box itself—boxes had existed for centuries. it was **intermodal standardization**: designing a single locked unit whose dimensions and corner fittings snapped seamlessly onto ships, railcars, truck chassis, and port cranes without ever being unpacked. before containerization, break-bulk shipping meant armies of dockworkers hoisting individual sacks, barrels, and crates at every transfer point, racking up weeks in port, crushing labor costs, and rampant theft. once standardized boxes slashed freight costs and made delivery times predictable, factories no longer had to hug ports or customers. supply chains could be sliced across continents, turning east asia into the world&#x27;s workshop and redrawing the economic map of the globe. on april 26, 1956, north carolina trucking entrepreneur malcom mclean watched a crane at port newark, new jersey hoist 58 aluminum truck bodies onto the deck of a converted world war ii oil tanker, the *ideal-x*, bound for houston. loading loose cargo onto a conventional ship cost **$5.83 per ton**; loading the *ideal-x* cost **$0.158 (less than 16 cents) per ton**—a 97% collapse overnight.
+
+yet for a decade, union resistance, incompatible box sizes, and skeptical shipowners kept containerization mostly confined to u.s. coastal routes. what made it global was an unlikely geopolitical catalyst: the **vietnam war**. in 1965, u.s. military supply ships were backed up for weeks off south vietnam&#x27;s primitive ports. in march 1967, mclean&#x27;s sea-land service won a $70 million pentagon contract to run containerized supply ships to cam ranh bay, clearing the logjam. rather than sail empty ships back across the pacific, mclean began routing his return leg through japan in 1968—filling pentagon-subsidized boxes with japanese electronics, textiles, and cameras at rock-bottom backhaul rates and kickstarting east asia&#x27;s export boom. treating physical logistics as a first-order force in geopolitics explains shifts that tariff schedules alone cannot. economists long puzzled over why international trade exploded faster than tariff reductions in the late twentieth century; levinson shows that cutting door-to-door freight costs and transit uncertainty acted like a massive, silent tariff cut on every physical good at once.
+
+containerization also made **just-in-time global manufacturing** possible. when parts could cross oceans on clockwork schedules for pennies per unit, firms stopped vertically integrating inside one country and began assembling products from specialized suppliers across dozens of borders—powering the industrial rise of japan, south korea, taiwan, and eventually china while delivering dramatically cheaper consumer goods worldwide. frictionless trade is never free, and its gains are neither permanent nor evenly shared. levinson himself documents the brutal creative destruction: containerization required vast, automated deepwater terminals far from downtown piers, wiping out hundreds of thousands of longshoremen jobs and gutting historic working-class port districts in new york, san francisco, and london within two decades.
+
+moreover, levinson notes that the container&#x27;s revolutionary effect was largely a one-time structural leap—once ships, ports, and standards converged, further freight-cost reductions plateaued. critics also point out that hyper-optimized container networks trade resilience for efficiency: when a single megaship blocks the suez canal, pandemics scramble empty-box positioning, or great-power tariffs and red sea attacks reroute sea lanes, the very clockwork precision that made global supply chains cheap turns into a fragile geopolitical choke point. the container is at the core of a highly automated system for moving goods from anywhere, to anywhere, with a minimum of cost and complication on the way. the container made shipping cheap, and by doing so changed the shape of the world economy.">
+        <div class="flex items-start justify-between gap-3 post-header" tabindex="0" role="button" aria-expanded="true" aria-controls="body-2026-12-23-the-box-containerization" onclick="togglePost(this.closest('.post-card').getAttribute('data-post-id'))" onkeydown="handlePostKeydown(event, this.closest('.post-card').getAttribute('data-post-id'))">
+          <div class="min-w-0 flex-1">
+            <div class="kicker-line">GEOPOLITICS · FT 2006 SHORTLIST</div>
+            <div class="flex items-center gap-2">
+              <span id="arrow-2026-12-23-the-box-containerization" class="chevron-wrap open">
+                <svg class="chevron-svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"></path>
+                </svg>
+              </span>
+              <h2 class="post-title">A standardized metal box built globalization more than trade treaties did</h2>
+            </div>
+            <div class="post-subline muted-text">
+              <span><strong>The Box: How the Shipping Container Made the World Smaller and the World Economy Bigger</strong> · Marc Levinson</span>
+            </div>
+            <div class="flex items-center gap-1-5 flex-wrap post-tags-row" onclick="event.stopPropagation()">
+              <button type="button" class="category-tag" data-tag="#geopolitics" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #geopolitics">#geopolitics</button> <button type="button" class="category-tag" data-tag="#trade" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #trade">#trade</button> <button type="button" class="category-tag" data-tag="#supply-chains" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #supply-chains">#supply-chains</button> <button type="button" class="category-tag" data-tag="#economic-history" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #economic-history">#economic-history</button> <button type="button" class="category-tag" data-tag="#ft-2006-shortlist" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #ft-2006-shortlist">#ft-2006-shortlist</button>
+            </div>
+          </div>
+          <div class="muted-text shrink-0 post-meta-right" onclick="event.stopPropagation()">
+            <div class="flex items-center justify-end gap-1">
+              <span class="font-mono">2026-12-23</span>
+              <a class="more-pill" href="entries/2026-12-23-the-box-containerization.html" title="Open standalone entry page">Entry ↗</a>
+              <button type="button" class="more-pill" onclick="copyPostHashLink(this.closest('.post-card').getAttribute('data-post-id'), event)" title="Copy deep link (#post=2026-12-23-the-box-containerization)">#</button>
+            </div>
+            <div class="post-word-count">623 words</div>
+          </div>
+        </div>
+        <div id="body-2026-12-23-the-box-containerization" class="markdown-body post-body">
+          <div class="idea-section">
+            <h4 class="md-h2">Core Idea</h4>
+            <p class="md-p">In 1961, ocean freight alone ate up 12% of the value of U.S. exports and 10% of U.S. imports—a hidden barrier steeper than most tariffs. In *The Box*, economist and historian Marc Levinson argues that modern globalization wasn&#x27;t primarily unlocked by trade treaties or tariff cuts; it was unlocked by the standardized intermodal shipping container.</p>
+<p class="md-p">The breakthrough was never the metal box itself—boxes had existed for centuries. It was <strong>intermodal standardization</strong>: designing a single locked unit whose dimensions and corner fittings snapped seamlessly onto ships, railcars, truck chassis, and port cranes without ever being unpacked. Before containerization, break-bulk shipping meant armies of dockworkers hoisting individual sacks, barrels, and crates at every transfer point, racking up weeks in port, crushing labor costs, and rampant theft. Once standardized boxes slashed freight costs and made delivery times predictable, factories no longer had to hug ports or customers. Supply chains could be sliced across continents, turning East Asia into the world&#x27;s workshop and redrawing the economic map of the globe.</p>
+          </div>
+
+          <div class="idea-section">
+            <h4 class="md-h2">Example from the Book</h4>
+            <p class="md-p">On April 26, 1956, North Carolina trucking entrepreneur Malcom McLean watched a crane at Port Newark, New Jersey hoist 58 aluminum truck bodies onto the deck of a converted World War II oil tanker, the *Ideal-X*, bound for Houston. Loading loose cargo onto a conventional ship cost <strong>$5.83 per ton</strong>; loading the *Ideal-X* cost <strong>$0.158 (less than 16 cents) per ton</strong>—a 97% collapse overnight.</p>
+<p class="md-p">Yet for a decade, union resistance, incompatible box sizes, and skeptical shipowners kept containerization mostly confined to U.S. coastal routes. What made it global was an unlikely geopolitical catalyst: the <strong>Vietnam War</strong>. In 1965, U.S. military supply ships were backed up for weeks off South Vietnam&#x27;s primitive ports. In March 1967, McLean&#x27;s Sea-Land Service won a $70 million Pentagon contract to run containerized supply ships to Cam Ranh Bay, clearing the logjam. Rather than sail empty ships back across the Pacific, McLean began routing his return leg through Japan in 1968—filling Pentagon-subsidized boxes with Japanese electronics, textiles, and cameras at rock-bottom backhaul rates and kickstarting East Asia&#x27;s export boom.</p>
+          </div>
+          <div class="idea-grid">
+            <div class="idea-box idea-box-for">
+              <h4 class="md-h2">Argue For</h4>
+              <p class="md-p">Treating physical logistics as a first-order force in geopolitics explains shifts that tariff schedules alone cannot. Economists long puzzled over why international trade exploded faster than tariff reductions in the late twentieth century; Levinson shows that cutting door-to-door freight costs and transit uncertainty acted like a massive, silent tariff cut on every physical good at once.</p>
+<p class="md-p">Containerization also made <strong>just-in-time global manufacturing</strong> possible. When parts could cross oceans on clockwork schedules for pennies per unit, firms stopped vertically integrating inside one country and began assembling products from specialized suppliers across dozens of borders—powering the industrial rise of Japan, South Korea, Taiwan, and eventually China while delivering dramatically cheaper consumer goods worldwide.</p>
+            </div>
+            <div class="idea-box idea-box-against">
+              <h4 class="md-h2">Argue Against</h4>
+              <p class="md-p">Frictionless trade is never free, and its gains are neither permanent nor evenly shared. Levinson himself documents the brutal creative destruction: containerization required vast, automated deepwater terminals far from downtown piers, wiping out hundreds of thousands of longshoremen jobs and gutting historic working-class port districts in New York, San Francisco, and London within two decades.</p>
+<p class="md-p">Moreover, Levinson notes that the container&#x27;s revolutionary effect was largely a one-time structural leap—once ships, ports, and standards converged, further freight-cost reductions plateaued. Critics also point out that hyper-optimized container networks trade resilience for efficiency: when a single megaship blocks the Suez Canal, pandemics scramble empty-box positioning, or great-power tariffs and Red Sea attacks reroute sea lanes, the very clockwork precision that made global supply chains cheap turns into a fragile geopolitical choke point.</p>
+            </div>
+          </div>
+          <blockquote class="quote-block">
+            <p>“The container is at the core of a highly automated system for moving goods from anywhere, to anywhere, with a minimum of cost and complication on the way. The container made shipping cheap, and by doing so changed the shape of the world economy.”</p>
+            <footer>— Marc Levinson, The Box (2006), Chapter 1</footer>
+          </blockquote>
+          <div class="post-footer flex items-center justify-end gap-2 muted-text">
+            <span class="font-mono" style="font-size: 11px;">#2026-12-23-the-box-containerization</span>
+          </div>
+        </div>
+      </article>
       <article id="post-2026-12-22-naval-permissionless-leverage" class="wiki-card post-card" data-post-id="2026-12-22-naval-permissionless-leverage" data-tags="#leverage,#wealth-creation,#tech-economics,#strategy,#reader-pick" data-book="The Almanack of Naval Ravikant: A Guide to Wealth and Happiness" data-search="2026-12-22 permissionless leverage decouples wealth from hours worked the almanack of naval ravikant: a guide to wealth and happiness eric jorgenson reader pick · 2020 #leverage #wealth-creation #tech-economics #strategy #reader-pick two people can put in the exact same sixty-hour week and walk away with outcomes a thousand times apart—not because one works a thousand times harder, but because one is pulling a longer lever. in *the almanack of naval ravikant* (compiled by eric jorgenson), angellist co-founder and investor naval ravikant argues that you will never get rich renting out your time. lasting wealth requires owning equity paired with leverage—force multipliers that decouple what you earn from the hours you work.
 
 ravikant divides leverage into three broad classes—contrasting old, &quot;permissioned&quot; levers with modern, &quot;permissionless&quot; ones. picture a sharp financial analyst trying to scale a single great investing insight:
@@ -932,11 +1003,11 @@ ravikant divides leverage into three broad classes—contrasting old, &quot;perm
 today’s breakout fortunes come from permissionless leverage. on the media side, ravikant points to podcaster joe rogan—reaching a massive audience and earning $50 million to $100 million a year from his podcast (a scale underscored when spotify signed his exclusive licensing deal in 2020). on the code side, he cites jeff bezos, mark zuckerberg, larry page, sergey brin, bill gates, and steve jobs, whose empires compounded through software running around the clock—what ravikant calls an &quot;army of robots&quot; already packed into data centers, waiting for anyone who can write code to command them. permissionless leverage is the great equalizer of the internet era: for the first time, a solo builder with a laptop commands distribution and computing scale that once required a fortune 500 balance sheet or a television network. because code and media replicate at near-zero marginal cost, they reward &quot;specific knowledge&quot;—idiosyncratic skills built through genuine curiosity rather than standardized credentials—and turn small advantages in insight into compounding returns without the overhead of managing thousands of employees. generative ai only sharpens the thesis, lowering the technical barrier to commanding that software &quot;army of robots.&quot; zero marginal cost cuts both ways: when anyone can launch a podcast or ship an app without permission, supply explodes into winner-take-all noise. for every joe rogan or billionaire founder, tens of thousands of creators and indie developers earn almost nothing—and permissionless tools do not abolish gatekeepers so much as swap old ones (banks, publishers) for algorithmic ones (apple’s app store, youtube, spotify, x).
 
 ravikant anticipates a related danger in the book, warning that &quot;leverage is a force multiplier for your judgment&quot;—meaning bad judgment under high leverage simply accelerates a crash. that caveat holds up well on downside risk, yet it still leaves two blind spots: heavy survivorship bias (celebrating rare breakouts while underplaying timing and luck) and the reality that much of the physical economy—hospitals, power grids, childcare, semiconductor fabs—still depends on permissioned capital and human labor that code cannot replicate away. code and media are permissionless leverage. they’re the leverage behind the newly rich. you can create software and media that works for you while you sleep.">
-        <div class="flex items-start justify-between gap-3 post-header" tabindex="0" role="button" aria-expanded="true" aria-controls="body-2026-12-22-naval-permissionless-leverage" onclick="togglePost(this.closest('.post-card').getAttribute('data-post-id'))" onkeydown="handlePostKeydown(event, this.closest('.post-card').getAttribute('data-post-id'))">
+        <div class="flex items-start justify-between gap-3 post-header" tabindex="0" role="button" aria-expanded="false" aria-controls="body-2026-12-22-naval-permissionless-leverage" onclick="togglePost(this.closest('.post-card').getAttribute('data-post-id'))" onkeydown="handlePostKeydown(event, this.closest('.post-card').getAttribute('data-post-id'))">
           <div class="min-w-0 flex-1">
             <div class="kicker-line">LEVERAGE · READER PICK · 2020</div>
             <div class="flex items-center gap-2">
-              <span id="arrow-2026-12-22-naval-permissionless-leverage" class="chevron-wrap open">
+              <span id="arrow-2026-12-22-naval-permissionless-leverage" class="chevron-wrap">
                 <svg class="chevron-svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
                   <path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"></path>
                 </svg>
@@ -959,7 +1030,7 @@ ravikant anticipates a related danger in the book, warning that &quot;leverage i
             <div class="post-word-count">616 words</div>
           </div>
         </div>
-        <div id="body-2026-12-22-naval-permissionless-leverage" class="markdown-body post-body">
+        <div id="body-2026-12-22-naval-permissionless-leverage" class="hidden markdown-body post-body">
           <div class="idea-section">
             <h4 class="md-h2">Core Idea</h4>
             <p class="md-p">Two people can put in the exact same sixty-hour week and walk away with outcomes a thousand times apart—not because one works a thousand times harder, but because one is pulling a longer lever. In *The Almanack of Naval Ravikant* (compiled by Eric Jorgenson), AngelList co-founder and investor Naval Ravikant argues that you will never get rich renting out your time. Lasting wealth requires owning equity paired with leverage—force multipliers that decouple what you earn from the hours you work.</p>
