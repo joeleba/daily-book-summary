@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "queue": [],
   "posts": [
     {
@@ -951,6 +951,28 @@
       "argument_against": "Frictionless trade is never free, and its gains are neither permanent nor evenly shared. Levinson himself documents the brutal creative destruction: containerization required vast, automated deepwater terminals far from downtown piers, wiping out hundreds of thousands of longshoremen jobs and gutting historic working-class port districts in New York, San Francisco, and London within two decades.\n\nMoreover, Levinson notes that the container's revolutionary effect was largely a one-time structural leap—once ships, ports, and standards converged, further freight-cost reductions plateaued. Critics also point out that hyper-optimized container networks trade resilience for efficiency: when a single megaship blocks the Suez Canal, pandemics scramble empty-box positioning, or great-power tariffs and Red Sea attacks reroute sea lanes, the very clockwork precision that made global supply chains cheap turns into a fragile geopolitical choke point.",
       "quote": "The container is at the core of a highly automated system for moving goods from anywhere, to anywhere, with a minimum of cost and complication on the way. The container made shipping cheap, and by doing so changed the shape of the world economy.",
       "quote_source": "Marc Levinson, The Box (2006), Chapter 1",
+      "fact_checked": true
+    },
+    {
+      "id": "2026-12-24-getting-to-yes-interests",
+      "date": "2026-12-24",
+      "title": "Behind every deadlocked demand sits an unspoken interest",
+      "book": "Getting to Yes: Negotiating Agreement Without Giving In",
+      "author": "Roger Fisher and William Ury",
+      "award": "Reader Pick · 1981",
+      "tags": [
+        "#negotiation",
+        "#decision-making",
+        "#conflict-resolution",
+        "#persuasion",
+        "#reader-pick"
+      ],
+      "core_idea": "Two people sit in a quiet library, locked in an argument over a single window: one demands it open, the other demands it shut. Splitting the difference—cracking it halfway—leaves both miserable, until the librarian asks *why* and opens a window in the next room instead: fresh air, no draft.\n\nIn *Getting to Yes* (born out of the Harvard Negotiation Project), Roger Fisher and William Ury argue that most negotiations stall because both sides haggle over rigid stances instead of uncovering the motivations underneath. Their method of \"principled negotiation\" rests on separating two concepts that people routinely conflate:\n\n- **Positions:** What you *say* you want—a specific demand, price, or line in the sand (e.g., *\"Keep this window shut\"* or *\"We need a 15% discount\"*). Arguing over positions locks your ego to a single answer and turns every concession into a defeat.\n- **Interests:** *Why* you want it—the underlying needs, fears, and priorities driving that stance (e.g., *avoiding a cold draft* or *protecting quarterly cash flow*). Behind clashing positions often sit compatible—or even shared—interests that allow solutions neither side saw at the outset.",
+      "example": "In Chapter 3, Fisher and Ury point to the 1978 Camp David negotiations between Egypt’s Anwar Sadat and Israel’s Menachem Begin, mediated by U.S. President Jimmy Carter. Israel had occupied the Sinai Peninsula since the 1967 Six-Day War, and the two nations’ opening positions were deadlocked: Israel insisted on keeping part of the Sinai, while Egypt insisted on reclaiming every inch. Drawing map line after map line went nowhere—any territorial split felt like surrender to Cairo and exposure to Jerusalem.\n\nBreakthrough came only when negotiators looked behind the map to each side’s core interest. Israel didn’t care about owning desert sand; its interest was **security**—making sure Egyptian tanks could never sit poised on its border. Egypt’s interest was **sovereignty**—reclaiming land held since the time of the Pharaohs after centuries of foreign rule. Once framed around interests rather than borders, the puzzle dissolved: the Sinai returned completely to Egyptian sovereignty, while large zones were demilitarized. The Egyptian flag flew everywhere, yet Egyptian tanks stayed far from Israel’s border.",
+      "argument_for": "Shifting from positions to interests breaks the false choice between \"hard\" bargaining (which triggers brinkmanship and poisons relationships) and \"soft\" bargaining (which rewards bullies). Because any single interest can usually be satisfied in several ways, surfacing the *why* expands the pie before anyone fights over slices.\n\nIn business, the payoff shows up wherever talks appear stuck on a single number. A vendor demanding a higher unit price may actually need predictable multi-year volume; a senior hire pushing for a higher base salary may actually value equity upside, flexible scope, or title. Asking \"Why?\" and \"Why not?\" turns a zero-sum tug-of-war into joint problem-solving—preserving trust with partners you still have to work with after the ink dries.",
+      "argument_against": "The sharpest critique—famously articulated by University of Michigan law professor James J. White in a 1984 *Journal of Legal Education* review—is that *Getting to Yes* glosses over genuinely distributive, zero-sum fights. When two strangers haggle over a one-off asset price or a fixed litigation settlement, interests truly collide: every dollar you gain is a dollar the other side loses. Worse, volunteering your real interests to a ruthless, bad-faith counterpart can hand them ammunition to exploit your openness.\n\nFisher and Ury directly anticipate these limits in later chapters, prescribing a strong **BATNA** (Best Alternative to a Negotiated Agreement) as your walk-away floor against power imbalances, **objective criteria** (market benchmarks or legal precedent) to settle pure price splits, and \"negotiation jujitsu\" to redirect positional attacks back onto interests. Their BATNA defense holds up well—walk-away power is real leverage—but White’s warning still bites on \"objective criteria\": in hard distributive battles, both sides routinely cherry-pick rival benchmarks, meaning principled persuasion still has to be paired with disciplined value-claiming.",
+      "quote": "Your position is something you have decided upon. Your interests are what caused you to so decide.",
+      "quote_source": "Roger Fisher and William Ury, Getting to Yes (1981), Chapter 3",
       "fact_checked": true
     }
   ]
