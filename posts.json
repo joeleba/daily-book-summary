@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "queue": [],
   "posts": [
     {
@@ -973,6 +973,28 @@
       "argument_against": "The sharpest critique—famously articulated by University of Michigan law professor James J. White in a 1984 *Journal of Legal Education* review—is that *Getting to Yes* glosses over genuinely distributive, zero-sum fights. When two strangers haggle over a one-off asset price or a fixed litigation settlement, interests truly collide: every dollar you gain is a dollar the other side loses. Worse, volunteering your real interests to a ruthless, bad-faith counterpart can hand them ammunition to exploit your openness.\n\nFisher and Ury directly anticipate these limits in later chapters, prescribing a strong **BATNA** (Best Alternative to a Negotiated Agreement) as your walk-away floor against power imbalances, **objective criteria** (market benchmarks or legal precedent) to settle pure price splits, and \"negotiation jujitsu\" to redirect positional attacks back onto interests. Their BATNA defense holds up well—walk-away power is real leverage—but White’s warning still bites on \"objective criteria\": in hard distributive battles, both sides routinely cherry-pick rival benchmarks, meaning principled persuasion still has to be paired with disciplined value-claiming.",
       "quote": "Your position is something you have decided upon. Your interests are what caused you to so decide.",
       "quote_source": "Roger Fisher and William Ury, Getting to Yes (1981), Chapter 3",
+      "fact_checked": true
+    },
+    {
+      "id": "2026-12-25-bounty-and-spread",
+      "date": "2026-12-25",
+      "title": "Digital tech creates massive 'bounty'—and stark 'spread'",
+      "book": "The Second Machine Age: Work, Progress, and Prosperity in a Time of Brilliant Technologies",
+      "author": "Erik Brynjolfsson and Andrew McAfee",
+      "award": "FT 2014 Shortlist",
+      "tags": [
+        "#ai",
+        "#tech-economics",
+        "#future-of-work",
+        "#winner-take-all",
+        "#ft-2014-shortlist"
+      ],
+      "core_idea": "For nearly two centuries, technological progress followed a reassuring bargain: machines boosted productivity, and workers' wages climbed right alongside it. In *The Second Machine Age*, MIT Sloan researchers Erik Brynjolfsson and Andrew McAfee argue that digital technologies and artificial intelligence break that automatic link. Because software and algorithms can be copied globally at near-zero marginal cost, the best digital product no longer just beats the second-best—it can serve the entire market, generating two opposing forces at once:\n\n- **Bounty:** The surge in overall economic value, quality, and abundance—often free or dirt-cheap. When a household buys $49 tax-prep software like TurboTax instead of paying a neighborhood accountant, millions of consumers save time, money, and errors.\n- **Spread:** The widening gulf between top winners and everyone else. That same tax-prep software turns a small team of engineers and executives into multimillionaires (and Intuit co-founder Scott Cook into a billionaire) while automating away routine work for tens of thousands of local tax preparers.\n\nThe result is what the authors call the \"Great Decoupling\": productivity and total wealth keep climbing even as median wages stagnate.",
+      "example": "To show how drastically digital economics rewires value creation, Brynjolfsson and McAfee point to a stunning three-month stretch in 2012. In January, Eastman Kodak—the 19th-century photography pioneer headquartered in Rochester, New York, that employed 145,300 people at its peak and anchored generations of solid middle-class livelihoods—filed for bankruptcy. Less than three months later, in April 2012, Facebook agreed to buy Instagram, a photo-sharing app serving tens of millions of users for free, for roughly $1 billion.\n\nThe punchline wasn't just that digital photos beat film; it was the headcount. Instagram had 13 employees at the time of the deal. Consumers enjoyed extraordinary *bounty*—instant, free photography and sharing on every smartphone—yet the economic rewards went not to a 145,000-person workforce, but to 13 insiders and a handful of early investors. When bits replace atoms, a tiny team can serve a global audience that once required an industrial city.",
+      "argument_for": "The authors ground this pattern in economist Sherwin Rosen's 1981 theory of \"superstar\" markets. Whenever technology lets a single top performer or product reach millions simultaneously—first with phonographs and radio, now with software and AI models—tiny differences in quality produce massive differences in payoff. Why hire the hundredth-best tax preparer or coding assistant when the best digital version costs almost nothing to replicate?\n\nMacroeconomic data backs the warning. From the end of World War II through the 1970s, U.S. labor productivity and median family income marched upward in lockstep. Since then—and especially since the late 1990s—productivity and corporate profits have surged to record highs while median household incomes have lagged far behind. As generative AI scales cognitive work, the same zero-marginal-cost dynamics are moving from photography and tax prep into law, software, and analysis.",
+      "argument_against": "Economic historians push back with the \"Luddite fallacy\": for two hundred years, every major automation wave—from power looms to tractors to spreadsheets—destroyed old jobs yet ultimately created new, higher-paying ones and raised broad living standards. Even in the digital era, critics note that U.S. unemployment hit multi-decade lows in the late 2010s and early 2020s, suggesting labor markets adapt faster than pessimists fear.\n\nBrynjolfsson and McAfee explicitly anticipate this objection. They do not predict permanent mass unemployment, and they argue humans can still thrive by \"racing *with* the machines\"—combining human creativity, judgment, and interpersonal skill with AI. Yet they counter that employment numbers miss the deeper risk: wages can stagnate for generations during technological transitions, just as British workers endured decades of flat pay during the early Industrial Revolution before institutions caught up. That rebuttal holds up well on wage inequality, though it can underplay how strongly non-technological forces—tax policy, weakening unions, housing costs, and global trade—also drove the Great Decoupling.",
+      "quote": "Rapid advances in our digital tools are creating unprecedented wealth, but there is no economic law that says all workers, or even a majority of workers, will benefit from these advances.",
+      "quote_source": "Erik Brynjolfsson and Andrew McAfee, The Second Machine Age (2014), Chapter 9",
       "fact_checked": true
     }
   ]
