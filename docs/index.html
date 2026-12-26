@@ -757,17 +757,17 @@
         <div class="flex items-center gap-2 flex-wrap" style="margin-bottom: 5px;">
           <span class="econ-brand-pill">Reading Brief</span>
           <div class="stat-strip" aria-label="Reading log counts">
-            <span class="stat-item">Posts <strong id="hdrPostsCount">34</strong></span>
+            <span class="stat-item">Posts <strong id="hdrPostsCount">35</strong></span>
             <span class="muted-text">·</span>
-            <span class="stat-item">Books <strong>34</strong></span>
+            <span class="stat-item">Books <strong>35</strong></span>
             <span class="muted-text">·</span>
-            <span class="stat-item">Tags <strong>104</strong></span>
+            <span class="stat-item">Tags <strong>105</strong></span>
 
           </div>
         </div>
         <h1 class="masthead-title">Daily Book Ideas</h1>
         <div style="font-size: 12.5px; margin-top: 3px;" class="muted-text">
-          One distilled book idea every day · updated <code>2026-12-25</code>
+          One distilled book idea every day · updated <code>2026-12-26</code>
         </div>
       </div>
       <div class="flex items-center gap-2 flex-wrap">
@@ -801,7 +801,7 @@
         <button type="button" class="action-btn" onclick="expandCollapseAll(false)">Collapse All</button>
         <button type="button" class="action-btn" onclick="resetFilters()">Reset</button>
       </div>
-      <div id="visibleCountLabel" class="muted-text" style="font-size: 12px;">Showing 34 of 34</div>
+      <div id="visibleCountLabel" class="muted-text" style="font-size: 12px;">Showing 35 of 35</div>
     </div>
 
     <!-- Hashtag Filter Bar (collapsible on mobile) -->
@@ -810,17 +810,17 @@
         <span class="flex items-center gap-2">
           <span>Filter by tag</span>
           <span id="tagToggleActive" class="tag-toggle-active">#all</span>
-          <span class="pill-count">104</span>
+          <span class="pill-count">105</span>
         </span>
         <span class="tag-toggle-chevron" aria-hidden="true">▾</span>
       </button>
       <div id="tagFilterBar" class="tag-filter-bar" role="group" aria-label="Filter by hashtag">
         <button type="button" class="tag-pill active" data-tag="all" onclick="setTagFilter('all')">
-          #all <span class="pill-count">34</span>
+          #all <span class="pill-count">35</span>
         </button>
+      <button type="button" class="tag-pill" data-tag="#macroeconomics" onclick="setTagFilter(this.getAttribute('data-tag'))">#macroeconomics <span class="pill-count">10</span></button>
       <button type="button" class="tag-pill" data-tag="#geopolitics" onclick="setTagFilter(this.getAttribute('data-tag'))">#geopolitics <span class="pill-count">9</span></button>
-      <button type="button" class="tag-pill" data-tag="#macroeconomics" onclick="setTagFilter(this.getAttribute('data-tag'))">#macroeconomics <span class="pill-count">9</span></button>
-      <button type="button" class="tag-pill" data-tag="#economic-history" onclick="setTagFilter(this.getAttribute('data-tag'))">#economic-history <span class="pill-count">6</span></button>
+      <button type="button" class="tag-pill" data-tag="#economic-history" onclick="setTagFilter(this.getAttribute('data-tag'))">#economic-history <span class="pill-count">7</span></button>
       <button type="button" class="tag-pill" data-tag="#reader-pick" onclick="setTagFilter(this.getAttribute('data-tag'))">#reader-pick <span class="pill-count">6</span></button>
       <button type="button" class="tag-pill" data-tag="#ai" onclick="setTagFilter(this.getAttribute('data-tag'))">#ai <span class="pill-count">5</span></button>
       <button type="button" class="tag-pill" data-tag="#leadership" onclick="setTagFilter(this.getAttribute('data-tag'))">#leadership <span class="pill-count">5</span></button>
@@ -832,12 +832,14 @@
       <button type="button" class="tag-pill" data-tag="#supply-chains" onclick="setTagFilter(this.getAttribute('data-tag'))">#supply-chains <span class="pill-count">3</span></button>
       <button type="button" class="tag-pill" data-tag="#behavioral-economics" onclick="setTagFilter(this.getAttribute('data-tag'))">#behavioral-economics <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#capital-allocation" onclick="setTagFilter(this.getAttribute('data-tag'))">#capital-allocation <span class="pill-count">2</span></button>
+      <button type="button" class="tag-pill" data-tag="#central-banks" onclick="setTagFilter(this.getAttribute('data-tag'))">#central-banks <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#communication" onclick="setTagFilter(this.getAttribute('data-tag'))">#communication <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#corporate-finance" onclick="setTagFilter(this.getAttribute('data-tag'))">#corporate-finance <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#corporate-strategy" onclick="setTagFilter(this.getAttribute('data-tag'))">#corporate-strategy <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#decision-making" onclick="setTagFilter(this.getAttribute('data-tag'))">#decision-making <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#future-of-work" onclick="setTagFilter(this.getAttribute('data-tag'))">#future-of-work <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#history" onclick="setTagFilter(this.getAttribute('data-tag'))">#history <span class="pill-count">2</span></button>
+      <button type="button" class="tag-pill" data-tag="#monetary-policy" onclick="setTagFilter(this.getAttribute('data-tag'))">#monetary-policy <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#negotiation" onclick="setTagFilter(this.getAttribute('data-tag'))">#negotiation <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#org-design" onclick="setTagFilter(this.getAttribute('data-tag'))">#org-design <span class="pill-count">2</span></button>
       <button type="button" class="tag-pill" data-tag="#platforms" onclick="setTagFilter(this.getAttribute('data-tag'))">#platforms <span class="pill-count">2</span></button>
@@ -850,7 +852,6 @@
       <button type="button" class="tag-pill" data-tag="#behavioral-psychology" onclick="setTagFilter(this.getAttribute('data-tag'))">#behavioral-psychology <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#business-strategy" onclick="setTagFilter(this.getAttribute('data-tag'))">#business-strategy <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#capital-markets" onclick="setTagFilter(this.getAttribute('data-tag'))">#capital-markets <span class="pill-count">1</span></button>
-      <button type="button" class="tag-pill" data-tag="#central-banks" onclick="setTagFilter(this.getAttribute('data-tag'))">#central-banks <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#choice-architecture" onclick="setTagFilter(this.getAttribute('data-tag'))">#choice-architecture <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#commodities" onclick="setTagFilter(this.getAttribute('data-tag'))">#commodities <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#conflict-resolution" onclick="setTagFilter(this.getAttribute('data-tag'))">#conflict-resolution <span class="pill-count">1</span></button>
@@ -894,7 +895,7 @@
       <button type="button" class="tag-pill" data-tag="#leverage" onclick="setTagFilter(this.getAttribute('data-tag'))">#leverage <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#moats" onclick="setTagFilter(this.getAttribute('data-tag'))">#moats <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#modularity" onclick="setTagFilter(this.getAttribute('data-tag'))">#modularity <span class="pill-count">1</span></button>
-      <button type="button" class="tag-pill" data-tag="#monetary-policy" onclick="setTagFilter(this.getAttribute('data-tag'))">#monetary-policy <span class="pill-count">1</span></button>
+      <button type="button" class="tag-pill" data-tag="#nyt-2009-best-book" onclick="setTagFilter(this.getAttribute('data-tag'))">#nyt-2009-best-book <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#nyt-2013-notable" onclick="setTagFilter(this.getAttribute('data-tag'))">#nyt-2013-notable <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#nyt-2015-notable" onclick="setTagFilter(this.getAttribute('data-tag'))">#nyt-2015-notable <span class="pill-count">1</span></button>
       <button type="button" class="tag-pill" data-tag="#nyt-2016-notable" onclick="setTagFilter(this.getAttribute('data-tag'))">#nyt-2016-notable <span class="pill-count">1</span></button>
@@ -927,6 +928,85 @@
 
     <!-- Posts Feed -->
     <main id="postsContainer" class="grid-1">
+      <article id="post-2026-12-26-gold-standard-golden-fetters" class="wiki-card post-card" data-post-id="2026-12-26-gold-standard-golden-fetters" data-tags="#macroeconomics,#monetary-policy,#economic-history,#central-banks,#nyt-2009-best-book" data-book="Lords of Finance: The Bankers Who Broke the World" data-search="2026-12-26 rigid currency pegs turn recessions into depressions lords of finance: the bankers who broke the world liaquat ahamed nyt 2009 best book #macroeconomics #monetary-policy #economic-history #central-banks #nyt-2009-best-book all the gold ever mined in human history up to 1914 was barely enough to fill a modest two-story town house—yet fifty-nine nations had wired their entire economies to it. in lords of finance, investment manager and historian liaquat ahamed shows that the great depression was not an unstoppable act of nature or a mere wall street hangover. it was a man-made monetary catastrophe engineered by the four most powerful central bankers of the interwar era—montagu norman (bank of england), benjamin strong jr. (new york fed), émile moreau (banque de france), and hjalmar schacht (reichsbank)—whose devotion to restoring the gold standard turned a normal downturn into a global collapse.
+
+in theory, tying currencies to gold enforces automatic balance; in practice, the interwar gold standard operated as an asymmetric deflationary machine—what economic historian barry eichengreen later popularized as &quot;golden fetters&quot; (adapting keynes’s 1931 remark on &quot;gold fetters&quot;):
+
+- **deficit countries (forced squeeze):** when gold drains out of a country—say, because its exports are overpriced or investors panic—its central bank has no choice but to hike interest rates and tighten credit to defend the peg, crushing jobs and wages right in the middle of a slump.
+- **surplus countries (optional expansion—and sterilization):** countries absorbing gold are supposed to let their money supply expand and domestic prices rise so trade rebalances. instead, surplus powers like the united states and france feared inflation and &quot;sterilized&quot; their inflows—locking incoming gold in vaults rather than letting it fuel credit.
+
+put both sides on the same shock, and the rulebook breaks: deficit nations had to deflate to survive while surplus nations refused to inflate, starving the world economy of liquidity. on march 17, 1925, chancellor of the exchequer winston churchill hosted a tense dinner at 11 downing street to decide whether britain should return the pound sterling to gold at its prestigious prewar parity of $4.86. churchill sat in the middle while treasury controller of finance sir otto niemeyer and former treasury permanent secretary lord bradbury—arguing bank of england governor montagu norman’s corner—squared off against skeptics john maynard keynes and former chancellor reginald mckenna. keynes warned that $4.86 overvalued the pound by roughly 10%, instantly making british exports uncompetitive and forcing brutal domestic wage cuts.
+
+swayed by prestige and city of london orthodoxy, churchill announced the return to $4.86 on april 28, 1925. keynes’s forecast played out almost to the letter: british coal and manufacturing were priced out of foreign markets, unemployment stayed stubbornly high, and mine owners’ demands for wage cuts helped ignite the 1926 general strike. churchill later privately called the move the biggest blunder of his life. only when a run on reserves finally forced britain off gold on september 21, 1931 did the pound depreciate, deflation ease, and recovery begin—years ahead of nations that clung to the peg. viewing the great depression through monetary plumbing explains a puzzle that stock-crash narratives miss: why an american downturn spread worldwide and lasted a decade. because the united states—and soon france—accumulated and sterilized the majority of the world’s monetary gold, other nations were trapped at what ahamed likens to a poker table where one player has scooped up all the chips and the game cannot get back into play. across the 1930s, the clearest predictor of when a country began recovering was not its fiscal stimulus or industrial mix—it was how quickly it abandoned gold.
+
+the lesson outlived gold itself. whenever countries lock into rigid exchange-rate pegs without a shared fiscal backstop—from 1990s emerging-market currency crises to the eurozone’s 2010–2012 sovereign debt squeeze—the exact same asymmetry resurfaces: debtor economies must endure painful internal deflation while creditor nations resist letting domestic prices rise. critics of pure discretionary fiat money argue that gold’s defenders were not simply dogmatic. before 1914, the classical gold standard had anchored decades of low inflation, stable exchange rates, and expanding global trade—and central bankers in the 1920s were freshly scarred by weimar germany’s 1923 hyperinflation, which wiped out an entire middle class. abandoning gold also removes a hard external check on chronic fiscal deficits and politically driven money printing.
+
+ahamed explicitly anticipates this defense: he portrays norman, strong, moreau, and schacht not as villains, but as conscientious technocrats fighting the last war—inflation—with the only proven anchor they knew. his rebuttal is that the pre-1914 system depended on conditions that war had destroyed: flexible wages, modest debts, and cooperative central banks. that historical verdict holds up well, though it leaves open the modern corollary: once you discard an external anchor like gold, keeping inflation in check depends entirely on the fragile political independence of central banks. the gold standard was incapable of preventing the sort of financial booms and busts that were, and continue to be, such a feature of the economic landscape. these bubbles and crises seem to be deep-rooted in human nature and inherent to the capitalist system.">
+        <div class="flex items-start justify-between gap-3 post-header" tabindex="0" role="button" aria-expanded="true" aria-controls="body-2026-12-26-gold-standard-golden-fetters" onclick="togglePost(this.closest('.post-card').getAttribute('data-post-id'))" onkeydown="handlePostKeydown(event, this.closest('.post-card').getAttribute('data-post-id'))">
+          <div class="min-w-0 flex-1">
+            <div class="kicker-line">MACROECONOMICS · NYT 2009 BEST BOOK</div>
+            <div class="flex items-center gap-2">
+              <span id="arrow-2026-12-26-gold-standard-golden-fetters" class="chevron-wrap open">
+                <svg class="chevron-svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"></path>
+                </svg>
+              </span>
+              <h2 class="post-title">Rigid currency pegs turn recessions into depressions</h2>
+            </div>
+            <div class="post-subline muted-text">
+              <span><strong>Lords of Finance: The Bankers Who Broke the World</strong> · Liaquat Ahamed</span>
+            </div>
+            <div class="flex items-center gap-1-5 flex-wrap post-tags-row" onclick="event.stopPropagation()">
+              <button type="button" class="category-tag" data-tag="#macroeconomics" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #macroeconomics">#macroeconomics</button> <button type="button" class="category-tag" data-tag="#monetary-policy" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #monetary-policy">#monetary-policy</button> <button type="button" class="category-tag" data-tag="#economic-history" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #economic-history">#economic-history</button> <button type="button" class="category-tag" data-tag="#central-banks" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #central-banks">#central-banks</button> <button type="button" class="category-tag" data-tag="#nyt-2009-best-book" onclick="filterByTag(this.getAttribute('data-tag'), event)" title="Filter #nyt-2009-best-book">#nyt-2009-best-book</button>
+            </div>
+          </div>
+          <div class="muted-text shrink-0 post-meta-right" onclick="event.stopPropagation()">
+            <div class="flex items-center justify-end gap-1">
+              <span class="font-mono">2026-12-26</span>
+              <a class="more-pill" href="entries/2026-12-26-gold-standard-golden-fetters.html" title="Open standalone entry page">Entry ↗</a>
+              <button type="button" class="more-pill" onclick="copyPostHashLink(this.closest('.post-card').getAttribute('data-post-id'), event)" title="Copy deep link (#post=2026-12-26-gold-standard-golden-fetters)">#</button>
+            </div>
+            <div class="post-word-count">804 words</div>
+          </div>
+        </div>
+        <div id="body-2026-12-26-gold-standard-golden-fetters" class="markdown-body post-body">
+          <div class="idea-section">
+            <h4 class="md-h2">Core Idea</h4>
+            <p class="md-p">All the gold ever mined in human history up to 1914 was barely enough to fill a modest two-story town house—yet fifty-nine nations had wired their entire economies to it. In Lords of Finance, investment manager and historian Liaquat Ahamed shows that the Great Depression was not an unstoppable act of nature or a mere Wall Street hangover. It was a man-made monetary catastrophe engineered by the four most powerful central bankers of the interwar era—Montagu Norman (Bank of England), Benjamin Strong Jr. (New York Fed), Émile Moreau (Banque de France), and Hjalmar Schacht (Reichsbank)—whose devotion to restoring the gold standard turned a normal downturn into a global collapse.</p>
+<p class="md-p">In theory, tying currencies to gold enforces automatic balance; in practice, the interwar gold standard operated as an asymmetric deflationary machine—what economic historian Barry Eichengreen later popularized as &quot;golden fetters&quot; (adapting Keynes’s 1931 remark on &quot;gold fetters&quot;):</p>
+<ul class="md-ul">
+              <li><strong>Deficit countries (forced squeeze):</strong> When gold drains out of a country—say, because its exports are overpriced or investors panic—its central bank has no choice but to hike interest rates and tighten credit to defend the peg, crushing jobs and wages right in the middle of a slump.</li>
+              <li><strong>Surplus countries (optional expansion—and sterilization):</strong> Countries absorbing gold are supposed to let their money supply expand and domestic prices rise so trade rebalances. Instead, surplus powers like the United States and France feared inflation and &quot;sterilized&quot; their inflows—locking incoming gold in vaults rather than letting it fuel credit.</li>
+            </ul>
+<p class="md-p">Put both sides on the same shock, and the rulebook breaks: deficit nations had to deflate to survive while surplus nations refused to inflate, starving the world economy of liquidity.</p>
+          </div>
+
+          <div class="idea-section">
+            <h4 class="md-h2">Example from the Book</h4>
+            <p class="md-p">On March 17, 1925, Chancellor of the Exchequer Winston Churchill hosted a tense dinner at 11 Downing Street to decide whether Britain should return the pound sterling to gold at its prestigious prewar parity of $4.86. Churchill sat in the middle while Treasury Controller of Finance Sir Otto Niemeyer and former Treasury permanent secretary Lord Bradbury—arguing Bank of England Governor Montagu Norman’s corner—squared off against skeptics John Maynard Keynes and former chancellor Reginald McKenna. Keynes warned that $4.86 overvalued the pound by roughly 10%, instantly making British exports uncompetitive and forcing brutal domestic wage cuts.</p>
+<p class="md-p">Swayed by prestige and City of London orthodoxy, Churchill announced the return to $4.86 on April 28, 1925. Keynes’s forecast played out almost to the letter: British coal and manufacturing were priced out of foreign markets, unemployment stayed stubbornly high, and mine owners’ demands for wage cuts helped ignite the 1926 General Strike. Churchill later privately called the move the biggest blunder of his life. Only when a run on reserves finally forced Britain off gold on September 21, 1931 did the pound depreciate, deflation ease, and recovery begin—years ahead of nations that clung to the peg.</p>
+          </div>
+          <div class="idea-grid">
+            <div class="idea-box idea-box-for">
+              <h4 class="md-h2">Argue For</h4>
+              <p class="md-p">Viewing the Great Depression through monetary plumbing explains a puzzle that stock-crash narratives miss: why an American downturn spread worldwide and lasted a decade. Because the United States—and soon France—accumulated and sterilized the majority of the world’s monetary gold, other nations were trapped at what Ahamed likens to a poker table where one player has scooped up all the chips and the game cannot get back into play. Across the 1930s, the clearest predictor of when a country began recovering was not its fiscal stimulus or industrial mix—it was how quickly it abandoned gold.</p>
+<p class="md-p">The lesson outlived gold itself. Whenever countries lock into rigid exchange-rate pegs without a shared fiscal backstop—from 1990s emerging-market currency crises to the eurozone’s 2010–2012 sovereign debt squeeze—the exact same asymmetry resurfaces: debtor economies must endure painful internal deflation while creditor nations resist letting domestic prices rise.</p>
+            </div>
+            <div class="idea-box idea-box-against">
+              <h4 class="md-h2">Argue Against</h4>
+              <p class="md-p">Critics of pure discretionary fiat money argue that gold’s defenders were not simply dogmatic. Before 1914, the classical gold standard had anchored decades of low inflation, stable exchange rates, and expanding global trade—and central bankers in the 1920s were freshly scarred by Weimar Germany’s 1923 hyperinflation, which wiped out an entire middle class. Abandoning gold also removes a hard external check on chronic fiscal deficits and politically driven money printing.</p>
+<p class="md-p">Ahamed explicitly anticipates this defense: he portrays Norman, Strong, Moreau, and Schacht not as villains, but as conscientious technocrats fighting the last war—inflation—with the only proven anchor they knew. His rebuttal is that the pre-1914 system depended on conditions that war had destroyed: flexible wages, modest debts, and cooperative central banks. That historical verdict holds up well, though it leaves open the modern corollary: once you discard an external anchor like gold, keeping inflation in check depends entirely on the fragile political independence of central banks.</p>
+            </div>
+          </div>
+          <blockquote class="quote-block">
+            <p>“The gold standard was incapable of preventing the sort of financial booms and busts that were, and continue to be, such a feature of the economic landscape. These bubbles and crises seem to be deep-rooted in human nature and inherent to the capitalist system.”</p>
+            <footer>— Liaquat Ahamed, Lords of Finance (2009), Introduction</footer>
+          </blockquote>
+          <div class="post-footer flex items-center justify-end gap-2 muted-text">
+            <span class="font-mono" style="font-size: 11px;">#2026-12-26-gold-standard-golden-fetters</span>
+          </div>
+        </div>
+      </article>
       <article id="post-2026-12-25-bounty-and-spread" class="wiki-card post-card" data-post-id="2026-12-25-bounty-and-spread" data-tags="#ai,#tech-economics,#future-of-work,#winner-take-all,#ft-2014-shortlist" data-book="The Second Machine Age: Work, Progress, and Prosperity in a Time of Brilliant Technologies" data-search="2026-12-25 digital tech creates massive &#x27;bounty&#x27;—and stark &#x27;spread&#x27; the second machine age: work, progress, and prosperity in a time of brilliant technologies erik brynjolfsson and andrew mcafee ft 2014 shortlist #ai #tech-economics #future-of-work #winner-take-all #ft-2014-shortlist for nearly two centuries, technological progress followed a reassuring bargain: machines boosted productivity, and workers&#x27; wages climbed right alongside it. in *the second machine age*, mit sloan researchers erik brynjolfsson and andrew mcafee argue that digital technologies and artificial intelligence break that automatic link. because software and algorithms can be copied globally at near-zero marginal cost, the best digital product no longer just beats the second-best—it can serve the entire market, generating two opposing forces at once:
 
 - **bounty:** the surge in overall economic value, quality, and abundance—often free or dirt-cheap. when a household buys $49 tax-prep software like turbotax instead of paying a neighborhood accountant, millions of consumers save time, money, and errors.
@@ -939,11 +1019,11 @@ the punchline wasn&#x27;t just that digital photos beat film; it was the headcou
 macroeconomic data backs the warning. from the end of world war ii through the 1970s, u.s. labor productivity and median family income marched upward in lockstep. since then—and especially since the late 1990s—productivity and corporate profits have surged to record highs while median household incomes have lagged far behind. as generative ai scales cognitive work, the same zero-marginal-cost dynamics are moving from photography and tax prep into law, software, and analysis. economic historians push back with the &quot;luddite fallacy&quot;: for two hundred years, every major automation wave—from power looms to tractors to spreadsheets—destroyed old jobs yet ultimately created new, higher-paying ones and raised broad living standards. even in the digital era, critics note that u.s. unemployment hit multi-decade lows in the late 2010s and early 2020s, suggesting labor markets adapt faster than pessimists fear.
 
 brynjolfsson and mcafee explicitly anticipate this objection. they do not predict permanent mass unemployment, and they argue humans can still thrive by &quot;racing *with* the machines&quot;—combining human creativity, judgment, and interpersonal skill with ai. yet they counter that employment numbers miss the deeper risk: wages can stagnate for generations during technological transitions, just as british workers endured decades of flat pay during the early industrial revolution before institutions caught up. that rebuttal holds up well on wage inequality, though it can underplay how strongly non-technological forces—tax policy, weakening unions, housing costs, and global trade—also drove the great decoupling. rapid advances in our digital tools are creating unprecedented wealth, but there is no economic law that says all workers, or even a majority of workers, will benefit from these advances.">
-        <div class="flex items-start justify-between gap-3 post-header" tabindex="0" role="button" aria-expanded="true" aria-controls="body-2026-12-25-bounty-and-spread" onclick="togglePost(this.closest('.post-card').getAttribute('data-post-id'))" onkeydown="handlePostKeydown(event, this.closest('.post-card').getAttribute('data-post-id'))">
+        <div class="flex items-start justify-between gap-3 post-header" tabindex="0" role="button" aria-expanded="false" aria-controls="body-2026-12-25-bounty-and-spread" onclick="togglePost(this.closest('.post-card').getAttribute('data-post-id'))" onkeydown="handlePostKeydown(event, this.closest('.post-card').getAttribute('data-post-id'))">
           <div class="min-w-0 flex-1">
             <div class="kicker-line">AI · FT 2014 SHORTLIST</div>
             <div class="flex items-center gap-2">
-              <span id="arrow-2026-12-25-bounty-and-spread" class="chevron-wrap open">
+              <span id="arrow-2026-12-25-bounty-and-spread" class="chevron-wrap">
                 <svg class="chevron-svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
                   <path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"></path>
                 </svg>
@@ -966,7 +1046,7 @@ brynjolfsson and mcafee explicitly anticipate this objection. they do not predic
             <div class="post-word-count">652 words</div>
           </div>
         </div>
-        <div id="body-2026-12-25-bounty-and-spread" class="markdown-body post-body">
+        <div id="body-2026-12-25-bounty-and-spread" class="hidden markdown-body post-body">
           <div class="idea-section">
             <h4 class="md-h2">Core Idea</h4>
             <p class="md-p">For nearly two centuries, technological progress followed a reassuring bargain: machines boosted productivity, and workers&#x27; wages climbed right alongside it. In *The Second Machine Age*, MIT Sloan researchers Erik Brynjolfsson and Andrew McAfee argue that digital technologies and artificial intelligence break that automatic link. Because software and algorithms can be copied globally at near-zero marginal cost, the best digital product no longer just beats the second-best—it can serve the entire market, generating two opposing forces at once:</p>
